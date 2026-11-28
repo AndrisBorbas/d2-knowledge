@@ -24637,7 +24637,7 @@
 			"alternateDescriptions": [
 				{
 					"sourceId": "ddc",
-					"text": "On Weapon Kill:\nGrants 1 [2] stacks of High Ground.\n\nUpon dealing damage while 2? [5 on Primaries | 2 on Special and Power weapons] meters above an enemy, while grounded:\nGrants 3 [1 on Primary Weapons | 3 on others] stacks of High Ground. \nThe shot that triggers High Ground does receive the damage increase.\n\nHigh Ground:\n10% [5%] | 17.5% [10%] | 25% [15%] Increased Damage for 7 seconds.\nDealing additional damage while above an enemy, or scoring a kill refreshes the buff duration.\nBuff persists through stow.\n\n↑Passively grants +5 Reload Speed.",
+					"text": "On Weapon Kill:\nGrants 1 [2] stacks of High Ground.\n\nUpon dealing damage while 2 [5 Primary | 2 Special/Power] meters above an enemy, while grounded:\nGrants 3 [1 Primary| 3 Special/Power] stacks of High Ground. \nThe shot that triggers High Ground does receive the damage increase.\n\nHigh Ground:\n10% [5%] | 17.5% [10%] | 25% [15%] Increased Damage for 7 seconds.\nDealing additional damage while above an enemy, or scoring a kill refreshes the buff duration.\nBuff persists through stow.\n\n↑Passively grants +5 Reload Speed.",
 					"descriptionSegments": [
 						{
 							"source": {
@@ -24646,7 +24646,7 @@
 								"column": 2
 							},
 							"start": 0,
-							"length": 549
+							"length": 520
 						}
 					],
 					"annotations": [
@@ -24673,200 +24673,228 @@
 						{
 							"keywordId": "sheet-color:Weapon Perks:117:2:79:79",
 							"start": 79,
-							"end": 81,
-							"text": "2?",
+							"end": 80,
+							"text": "2",
 							"color": "rgb(164, 194, 244)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:82:82",
-							"start": 82,
-							"end": 88,
-							"text": "[5 on ",
+							"keywordId": "sheet-color:Weapon Perks:117:2:81:81",
+							"start": 81,
+							"end": 84,
+							"text": "[5 ",
 							"color": "rgb(234, 153, 153)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:88:88",
-							"start": 88,
-							"end": 98,
-							"text": "Primaries ",
+							"keywordId": "sheet-color:Weapon Perks:117:2:84:84",
+							"start": 84,
+							"end": 92,
+							"text": "Primary ",
 							"color": "rgb(153, 153, 153)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:98:98",
-							"start": 98,
-							"end": 105,
-							"text": "| 2 on ",
+							"keywordId": "sheet-color:Weapon Perks:117:2:92:92",
+							"start": 92,
+							"end": 96,
+							"text": "| 2 ",
 							"color": "rgb(234, 153, 153)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:105:105",
-							"start": 105,
-							"end": 113,
-							"text": "Special ",
+							"keywordId": "sheet-color:Weapon Perks:117:2:96:96",
+							"start": 96,
+							"end": 103,
+							"text": "Special",
 							"color": "rgb(99, 210, 117)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:113:113",
-							"start": 113,
-							"end": 117,
-							"text": "and ",
+							"keywordId": "sheet-color:Weapon Perks:117:2:103:103",
+							"start": 103,
+							"end": 104,
+							"text": "/",
 							"color": "rgb(234, 153, 153)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:117:117",
-							"start": 117,
-							"end": 123,
-							"text": "Power ",
+							"keywordId": "sheet-color:Weapon Perks:117:2:104:104",
+							"start": 104,
+							"end": 109,
+							"text": "Power",
 							"color": "rgb(164, 129, 225)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:123:123",
-							"start": 123,
-							"end": 131,
-							"text": "weapons]",
+							"keywordId": "sheet-color:Weapon Perks:117:2:109:109",
+							"start": 109,
+							"end": 110,
+							"text": "]",
 							"color": "rgb(234, 153, 153)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:178:178",
-							"start": 178,
-							"end": 179,
+							"keywordId": "sheet-color:Weapon Perks:117:2:157:157",
+							"start": 157,
+							"end": 158,
 							"text": "3",
 							"color": "rgb(164, 194, 244)"
 						},
 						{
+							"keywordId": "sheet-color:Weapon Perks:117:2:159:159",
+							"start": 159,
+							"end": 162,
+							"text": "[1 ",
+							"color": "rgb(234, 153, 153)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:117:2:162:162",
+							"start": 162,
+							"end": 169,
+							"text": "Primary",
+							"color": "rgb(153, 153, 153)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:117:2:169:169",
+							"start": 169,
+							"end": 173,
+							"text": "| 3 ",
+							"color": "rgb(234, 153, 153)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:117:2:173:173",
+							"start": 173,
+							"end": 180,
+							"text": "Special",
+							"color": "rgb(99, 210, 117)"
+						},
+						{
 							"keywordId": "sheet-color:Weapon Perks:117:2:180:180",
 							"start": 180,
-							"end": 186,
-							"text": "[1 on ",
+							"end": 181,
+							"text": "/",
 							"color": "rgb(234, 153, 153)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:117:2:181:181",
+							"start": 181,
+							"end": 186,
+							"text": "Power",
+							"color": "rgb(164, 129, 225)"
 						},
 						{
 							"keywordId": "sheet-color:Weapon Perks:117:2:186:186",
 							"start": 186,
-							"end": 201,
-							"text": "Primary Weapons",
-							"color": "rgb(153, 153, 153)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:201:201",
-							"start": 201,
-							"end": 216,
-							"text": " | 3 on others]",
+							"end": 187,
+							"text": "]",
 							"color": "rgb(234, 153, 153)"
 						},
 						{
 							"keywordId": "high-ground",
-							"start": 227,
-							"end": 238,
+							"start": 198,
+							"end": 209,
 							"text": "High Ground"
 						},
 						{
 							"keywordId": "high-ground",
-							"start": 264,
-							"end": 275,
+							"start": 235,
+							"end": 246,
 							"text": "High Ground"
 						},
 						{
 							"keywordId": "high-ground",
-							"start": 311,
-							"end": 322,
+							"start": 282,
+							"end": 293,
 							"text": "High Ground"
 						},
 						{
 							"keywordId": "pattern:text-pve-damage",
-							"start": 324,
-							"end": 327,
+							"start": 295,
+							"end": 298,
 							"text": "10%",
 							"colorClass": "text-pve-damage"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:324:327",
-							"start": 327,
-							"end": 328,
+							"keywordId": "sheet-color:Weapon Perks:117:2:295:298",
+							"start": 298,
+							"end": 299,
 							"text": " ",
 							"color": "rgb(164, 194, 244)"
 						},
 						{
 							"keywordId": "pattern:text-pvp-damage",
-							"start": 328,
-							"end": 332,
+							"start": 299,
+							"end": 303,
 							"text": "[5%]",
 							"colorClass": "text-pvp-damage"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:332:332",
-							"start": 332,
-							"end": 333,
+							"keywordId": "sheet-color:Weapon Perks:117:2:303:303",
+							"start": 303,
+							"end": 304,
 							"text": " ",
 							"color": "rgb(164, 194, 244)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:334:334",
-							"start": 334,
-							"end": 335,
+							"keywordId": "sheet-color:Weapon Perks:117:2:305:305",
+							"start": 305,
+							"end": 306,
 							"text": " ",
 							"color": "rgb(164, 194, 244)"
 						},
 						{
 							"keywordId": "pattern:text-pve-damage",
-							"start": 335,
-							"end": 340,
+							"start": 306,
+							"end": 311,
 							"text": "17.5%",
 							"colorClass": "text-pve-damage"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:334:340",
-							"start": 340,
-							"end": 341,
+							"keywordId": "sheet-color:Weapon Perks:117:2:305:311",
+							"start": 311,
+							"end": 312,
 							"text": " ",
 							"color": "rgb(164, 194, 244)"
 						},
 						{
 							"keywordId": "pattern:text-pvp-damage",
-							"start": 341,
-							"end": 346,
+							"start": 312,
+							"end": 317,
 							"text": "[10%]",
 							"colorClass": "text-pvp-damage"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:346:346",
-							"start": 346,
-							"end": 347,
+							"keywordId": "sheet-color:Weapon Perks:117:2:317:317",
+							"start": 317,
+							"end": 318,
 							"text": " ",
 							"color": "rgb(164, 194, 244)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:348:348",
-							"start": 348,
-							"end": 349,
+							"keywordId": "sheet-color:Weapon Perks:117:2:319:319",
+							"start": 319,
+							"end": 320,
 							"text": " ",
 							"color": "rgb(164, 194, 244)"
 						},
 						{
 							"keywordId": "pattern:text-pve-damage",
-							"start": 349,
-							"end": 352,
+							"start": 320,
+							"end": 323,
 							"text": "25%",
 							"colorClass": "text-pve-damage"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:352:352",
-							"start": 352,
-							"end": 353,
+							"keywordId": "sheet-color:Weapon Perks:117:2:323:323",
+							"start": 323,
+							"end": 324,
 							"text": " ",
 							"color": "rgb(234, 153, 153)"
 						},
 						{
 							"keywordId": "pattern:text-pvp-damage",
-							"start": 353,
-							"end": 358,
+							"start": 324,
+							"end": 329,
 							"text": "[15%]",
 							"colorClass": "text-pvp-damage"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:117:2:515:515",
-							"start": 515,
-							"end": 549,
+							"keywordId": "sheet-color:Weapon Perks:117:2:486:486",
+							"start": 486,
+							"end": 520,
 							"text": "↑Passively grants +5 Reload Speed.",
 							"color": "rgb(255, 217, 102)"
 						}
@@ -48300,7 +48328,7 @@
 				"column": 1
 			},
 			"title": "Unravel",
-			"description": "Unraveled Enemies release 3 seeking threads towards enemies within ? metres 0.25 seconds after receiving 40 damage.\nEach Thread deals 26 [4] damage and applies Unravel on hit.\nUnravel has a 1.2 second cooldown between thread releases. \n\n Thread hits refresh the duration of Unravel, up to its original duration. \n(If the Unravel source applied a 9 second debuff, thread hits will reapply it to 9 seconds)",
+			"description": "Unraveled Enemies release 3 seeking threads towards enemies within ? metres 0.25 seconds after receiving 40 damage for 4.5 seconds.\nEach Thread deals 26 [4] damage and inflicts Unravel on hit.\nUnravel has a 1.2 second cooldown between thread releases. \n\n Thread hits refresh the duration of Unravel, up to its original duration. \n(If the Unravel source applied a 9 second debuff, thread hits will reapply it to 9 seconds)",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -48309,7 +48337,7 @@
 						"column": 3
 					},
 					"start": 0,
-					"length": 404
+					"length": 421
 				}
 			],
 			"officialDescription": "The target is permeated with destructive 0 Strand matter. As they take additional damage, they create unraveled projectiles that seek out nearby targets.\n\nUnraveling Rounds from your 1 Strand weapons pierce the shields of 2 Barrier Champions and stun them.\n\nUnraveled targets unwind into a Tangle when defeated.",
@@ -48375,133 +48403,133 @@
 				},
 				{
 					"keywordId": "unravel",
-					"start": 121,
-					"end": 127,
+					"start": 137,
+					"end": 143,
 					"text": "Thread"
 				},
 				{
-					"keywordId": "sheet-color:Strand:11:3:121:127",
-					"start": 127,
-					"end": 128,
+					"keywordId": "sheet-color:Strand:11:3:137:143",
+					"start": 143,
+					"end": 144,
 					"text": " ",
 					"color": "rgb(147, 196, 125)"
 				},
 				{
 					"keywordId": "pattern:text-pve-damage",
-					"start": 134,
-					"end": 136,
+					"start": 150,
+					"end": 152,
 					"text": "26",
 					"colorClass": "text-pve-damage"
 				},
 				{
-					"keywordId": "sheet-color:Strand:11:3:136:136",
-					"start": 136,
-					"end": 137,
+					"keywordId": "sheet-color:Strand:11:3:152:152",
+					"start": 152,
+					"end": 153,
 					"text": " ",
 					"color": "rgb(234, 153, 153)"
 				},
 				{
 					"keywordId": "pattern:text-pvp-damage",
-					"start": 137,
-					"end": 140,
+					"start": 153,
+					"end": 156,
 					"text": "[4]",
 					"colorClass": "text-pvp-damage"
 				},
 				{
-					"keywordId": "sheet-color:Strand:11:3:140:140",
-					"start": 140,
-					"end": 141,
+					"keywordId": "sheet-color:Strand:11:3:156:156",
+					"start": 156,
+					"end": 157,
 					"text": " ",
 					"color": "rgb(180, 167, 214)"
 				},
 				{
 					"keywordId": "unravel",
-					"start": 160,
-					"end": 167,
+					"start": 177,
+					"end": 184,
 					"text": "Unravel"
 				},
 				{
-					"keywordId": "sheet-color:Strand:11:3:160:167",
-					"start": 167,
-					"end": 168,
+					"keywordId": "sheet-color:Strand:11:3:177:184",
+					"start": 184,
+					"end": 185,
 					"text": " ",
 					"color": "rgb(106, 168, 79)"
 				},
 				{
 					"keywordId": "unravel",
-					"start": 176,
-					"end": 183,
+					"start": 193,
+					"end": 200,
 					"text": "Unravel"
 				},
 				{
-					"keywordId": "sheet-color:Strand:11:3:176:183",
-					"start": 183,
-					"end": 184,
+					"keywordId": "sheet-color:Strand:11:3:193:200",
+					"start": 200,
+					"end": 201,
 					"text": " ",
 					"color": "rgb(106, 168, 79)"
 				},
 				{
-					"keywordId": "sheet-color:Strand:11:3:190:190",
-					"start": 190,
-					"end": 209,
+					"keywordId": "sheet-color:Strand:11:3:207:207",
+					"start": 207,
+					"end": 226,
 					"text": "1.2 second cooldown",
 					"color": "rgb(221, 126, 107)"
 				},
 				{
 					"keywordId": "unravel",
-					"start": 218,
-					"end": 224,
+					"start": 235,
+					"end": 241,
 					"text": "thread"
 				},
 				{
-					"keywordId": "sheet-color:Strand:11:3:218:224",
-					"start": 224,
-					"end": 225,
+					"keywordId": "sheet-color:Strand:11:3:235:241",
+					"start": 241,
+					"end": 242,
 					"text": " ",
 					"color": "rgb(147, 196, 125)"
 				},
 				{
 					"keywordId": "unravel",
-					"start": 238,
-					"end": 244,
+					"start": 255,
+					"end": 261,
 					"text": "Thread"
 				},
 				{
-					"keywordId": "sheet-color:Strand:11:3:238:244",
-					"start": 244,
-					"end": 245,
+					"keywordId": "sheet-color:Strand:11:3:255:261",
+					"start": 261,
+					"end": 262,
 					"text": " ",
 					"color": "rgb(147, 196, 125)"
 				},
 				{
 					"keywordId": "unravel",
-					"start": 274,
-					"end": 281,
+					"start": 291,
+					"end": 298,
 					"text": "Unravel"
 				},
 				{
 					"keywordId": "unravel",
-					"start": 321,
-					"end": 328,
+					"start": 338,
+					"end": 345,
 					"text": "Unravel"
 				},
 				{
-					"keywordId": "sheet-color:Strand:11:3:321:328",
-					"start": 328,
-					"end": 329,
+					"keywordId": "sheet-color:Strand:11:3:338:345",
+					"start": 345,
+					"end": 346,
 					"text": " ",
 					"color": "rgb(106, 168, 79)"
 				},
 				{
 					"keywordId": "unravel",
-					"start": 363,
-					"end": 369,
+					"start": 380,
+					"end": 386,
 					"text": "thread"
 				},
 				{
-					"keywordId": "sheet-color:Strand:11:3:363:369",
-					"start": 369,
-					"end": 370,
+					"keywordId": "sheet-color:Strand:11:3:380:386",
+					"start": 386,
+					"end": 387,
 					"text": " ",
 					"color": "rgb(147, 196, 125)"
 				}
@@ -51297,7 +51325,7 @@
 				"column": 1
 			},
 			"title": "Void Breach",
-			"description": "Void Elemental Pickup.\n\nGrants 11.25% Class Ability Energy on Pickup. Allies do not receive Void Breaches created by the user.\nLasts 25 seconds before disappearing. Incurs a 5 second cooldown between Void Breach spawns.",
+			"description": "Void Elemental Pickup.\n\nGrants 12.5% Class Ability Energy on Pickup. Allies do not receive Void Breaches created by the user.\nLasts 25 seconds before disappearing. Incurs a 5 second cooldown between Void Breach spawns.",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -51306,7 +51334,7 @@
 						"column": 3
 					},
 					"start": 0,
-					"length": 219
+					"length": 218
 				}
 			],
 			"officialDescription": "A dimensional rupture teeming with 0 Void energy. When picked up, Void Breaches grant class ability energy.",
@@ -51346,47 +51374,47 @@
 				{
 					"keywordId": "sheet-color:Void:8:3:30:30",
 					"start": 30,
-					"end": 38,
-					"text": " 11.25% ",
+					"end": 37,
+					"text": " 12.5% ",
 					"color": "rgb(180, 167, 214)"
 				},
 				{
 					"keywordId": "pattern:text-energy-class",
-					"start": 38,
-					"end": 58,
+					"start": 37,
+					"end": 57,
 					"text": "Class Ability Energy",
 					"colorClass": "text-energy-class"
 				},
 				{
-					"keywordId": "sheet-color:Void:8:3:70:70",
-					"start": 70,
-					"end": 77,
+					"keywordId": "sheet-color:Void:8:3:69:69",
+					"start": 69,
+					"end": 76,
 					"text": "Allies ",
 					"color": "rgb(164, 194, 244)"
 				},
 				{
 					"keywordId": "void-breach",
-					"start": 92,
-					"end": 105,
+					"start": 91,
+					"end": 104,
 					"text": "Void Breaches"
 				},
 				{
-					"keywordId": "sheet-color:Void:8:3:165:165",
-					"start": 165,
-					"end": 200,
+					"keywordId": "sheet-color:Void:8:3:164:164",
+					"start": 164,
+					"end": 199,
 					"text": "Incurs a 5 second cooldown between ",
 					"color": "rgb(224, 102, 102)"
 				},
 				{
 					"keywordId": "void-breach",
-					"start": 200,
-					"end": 211,
+					"start": 199,
+					"end": 210,
 					"text": "Void Breach"
 				},
 				{
-					"keywordId": "sheet-color:Void:8:3:165:211",
-					"start": 211,
-					"end": 219,
+					"keywordId": "sheet-color:Void:8:3:164:210",
+					"start": 210,
+					"end": 218,
 					"text": " spawns.",
 					"color": "rgb(224, 102, 102)"
 				}
@@ -51422,7 +51450,7 @@
 				"column": 1
 			},
 			"title": "Ionic Trace",
-			"description": "Arc Elemental Pickup.\n\nEnergizing Seekers that home in towards the user at a speed of 6m/s.\nGrants 11.25% Grenade, and Melee Ability Energy, and 13.5% Class Ability Energy on pickup. Allies do not receive Ionic Traces created by the user.",
+			"description": "Arc Elemental Pickup.\n\nEnergizing Seekers that home in towards the user at a speed of 6m/s.\nGrants 12.5% Grenade, and Melee Ability Energy, and 15% Class Ability Energy on pickup. Allies do not receive Ionic Traces created by the user.",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -51431,7 +51459,7 @@
 						"column": 3
 					},
 					"start": 0,
-					"length": 238
+					"length": 235
 				}
 			],
 			"officialDescription": "A bolt of pure 0 Arc energy that travels along the ground, seeking toward its creator. When picked up, Ionic Traces grant ability energy.",
@@ -51470,50 +51498,50 @@
 				},
 				{
 					"keywordId": "pattern:text-energy-grenade",
-					"start": 106,
-					"end": 113,
+					"start": 105,
+					"end": 112,
 					"text": "Grenade",
 					"colorClass": "text-energy-grenade"
 				},
 				{
 					"keywordId": "pattern:text-energy-melee",
-					"start": 119,
-					"end": 139,
+					"start": 118,
+					"end": 138,
 					"text": "Melee Ability Energy",
 					"colorClass": "text-energy-melee"
 				},
 				{
-					"keywordId": "sheet-color:Arc:7:3:145:145",
-					"start": 145,
-					"end": 151,
-					"text": "13.5% ",
+					"keywordId": "sheet-color:Arc:7:3:144:144",
+					"start": 144,
+					"end": 148,
+					"text": "15% ",
 					"color": "rgb(180, 167, 214)"
 				},
 				{
 					"keywordId": "pattern:text-energy-class",
-					"start": 151,
-					"end": 171,
+					"start": 148,
+					"end": 168,
 					"text": "Class Ability Energy",
 					"colorClass": "text-energy-class"
 				},
 				{
-					"keywordId": "sheet-color:Arc:7:3:145:171",
-					"start": 171,
-					"end": 172,
+					"keywordId": "sheet-color:Arc:7:3:144:168",
+					"start": 168,
+					"end": 169,
 					"text": " ",
 					"color": "rgb(180, 167, 214)"
 				},
 				{
-					"keywordId": "sheet-color:Arc:7:3:183:183",
-					"start": 183,
-					"end": 190,
+					"keywordId": "sheet-color:Arc:7:3:180:180",
+					"start": 180,
+					"end": 187,
 					"text": "Allies ",
 					"color": "rgb(164, 194, 244)"
 				},
 				{
 					"keywordId": "ionic-trace",
-					"start": 205,
-					"end": 217,
+					"start": 202,
+					"end": 214,
 					"text": "Ionic Traces"
 				}
 			],
@@ -51548,7 +51576,7 @@
 				"column": 1
 			},
 			"title": "Stasis Shard",
-			"description": "Stasis Subclass Intrinsic:\nShattering a Stasis Crystal or Frozen Enemy, or killing an enemy affected by a Stasis Debuff (Slow, Freeze) spawns a Stasis Shard. \nSmall Stasis Shard = Rank-And-File\nLarge Stasis Shard = Elites, Minibosses, Bosses, and Guardians.\n\nStasis Elemental Pickup:\nStasis Shards grant Melee Ability Energy on pickup. \nShards last for 20 seconds. Allies receive a copy of all Shards created by the user.\nSmall Stasis Shards grant 10% Melee Energy, and Large Stasis Shards grant 50% Melee Energy.\n\nWhile Glacial, Grim or Tectonic Harvest is equipped:\nSmall Stasis Shards restore 10 HP and grant x1 Frost Armor.\nLarge Stasis Shards restore 20 HP and x3 Frost Armor.",
+			"description": "Stasis Subclass Intrinsic:\nShattering a Stasis Crystal or Frozen Enemy, or killing an enemy affected by a Stasis Debuff (Slow, Freeze) spawns a Stasis Shard. \nSmall Stasis Shard = Rank-And-File\nLarge Stasis Shard = Elites, Minibosses, Bosses, and Guardians.\n\nStasis Elemental Pickup:\nStasis Shards grant Melee Ability Energy on pickup and last for 20 seconds. Allies receive a copy of all Shards created by the user.\nSmall Stasis Shards grant 10% Melee Energy.\nLarge Stasis Shards grant 50% Melee Energy.\n\nWhile Glacial, Grim or Tectonic Harvest is equipped:\nSmall Stasis Shards restore 10 HP and grant x1 Frost Armor.\nLarge Stasis Shards restore 20 HP and x3 Frost Armor.",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -51557,7 +51585,7 @@
 						"column": 3
 					},
 					"start": 0,
-					"length": 681
+					"length": 672
 				}
 			],
 			"officialDescription": "A small shard of 0 Stasis matter that can be collected to restore melee energy.",
@@ -51761,164 +51789,157 @@
 					"colorClass": "text-energy-melee"
 				},
 				{
-					"keywordId": "sheet-color:Stasis:5:3:337:337",
-					"start": 337,
-					"end": 344,
-					"text": "Shards ",
-					"color": "rgb(159, 197, 232)"
-				},
-				{
-					"keywordId": "sheet-color:Stasis:5:3:365:365",
-					"start": 365,
-					"end": 372,
+					"keywordId": "sheet-color:Stasis:5:3:360:360",
+					"start": 360,
+					"end": 367,
 					"text": "Allies ",
 					"color": "rgb(164, 194, 244)"
 				},
 				{
-					"keywordId": "sheet-color:Stasis:5:3:394:394",
-					"start": 394,
-					"end": 401,
+					"keywordId": "sheet-color:Stasis:5:3:389:389",
+					"start": 389,
+					"end": 396,
 					"text": "Shards ",
 					"color": "rgb(159, 197, 232)"
 				},
 				{
-					"keywordId": "sheet-color:Stasis:5:3:422:422",
-					"start": 422,
-					"end": 428,
+					"keywordId": "sheet-color:Stasis:5:3:417:417",
+					"start": 417,
+					"end": 423,
 					"text": "Small ",
 					"color": "rgb(159, 197, 232)"
 				},
 				{
 					"keywordId": "stasis-shard",
-					"start": 428,
-					"end": 441,
+					"start": 423,
+					"end": 436,
 					"text": "Stasis Shards"
 				},
 				{
-					"keywordId": "sheet-color:Stasis:5:3:448:448",
-					"start": 448,
-					"end": 452,
+					"keywordId": "sheet-color:Stasis:5:3:443:443",
+					"start": 443,
+					"end": 447,
 					"text": "10% ",
 					"color": "rgb(121, 190, 195)"
 				},
 				{
 					"keywordId": "pattern:text-energy-melee",
-					"start": 452,
-					"end": 464,
+					"start": 447,
+					"end": 459,
 					"text": "Melee Energy",
 					"colorClass": "text-energy-melee"
 				},
 				{
-					"keywordId": "sheet-color:Stasis:5:3:470:470",
-					"start": 470,
-					"end": 476,
+					"keywordId": "sheet-color:Stasis:5:3:461:461",
+					"start": 461,
+					"end": 467,
 					"text": "Large ",
 					"color": "rgb(159, 197, 232)"
 				},
 				{
 					"keywordId": "stasis-shard",
-					"start": 476,
-					"end": 489,
+					"start": 467,
+					"end": 480,
 					"text": "Stasis Shards"
 				},
 				{
-					"keywordId": "sheet-color:Stasis:5:3:496:496",
-					"start": 496,
-					"end": 500,
+					"keywordId": "sheet-color:Stasis:5:3:487:487",
+					"start": 487,
+					"end": 491,
 					"text": "50% ",
 					"color": "rgb(121, 190, 195)"
 				},
 				{
 					"keywordId": "pattern:text-energy-melee",
-					"start": 500,
-					"end": 512,
+					"start": 491,
+					"end": 503,
 					"text": "Melee Energy",
 					"colorClass": "text-energy-melee"
 				},
 				{
-					"keywordId": "sheet-color:Stasis:5:3:521:521",
-					"start": 521,
-					"end": 528,
+					"keywordId": "sheet-color:Stasis:5:3:512:512",
+					"start": 512,
+					"end": 519,
 					"text": "Glacial",
 					"color": "rgb(111, 168, 220)"
 				},
 				{
-					"keywordId": "sheet-color:Stasis:5:3:529:529",
-					"start": 529,
-					"end": 534,
+					"keywordId": "sheet-color:Stasis:5:3:520:520",
+					"start": 520,
+					"end": 525,
 					"text": " Grim",
 					"color": "rgb(111, 168, 220)"
 				},
 				{
 					"keywordId": "tectonic-harvest",
-					"start": 538,
-					"end": 554,
+					"start": 529,
+					"end": 545,
 					"text": "Tectonic Harvest"
 				},
 				{
-					"keywordId": "sheet-color:Stasis:5:3:568:568",
-					"start": 568,
-					"end": 574,
+					"keywordId": "sheet-color:Stasis:5:3:559:559",
+					"start": 559,
+					"end": 565,
 					"text": "Small ",
 					"color": "rgb(159, 197, 232)"
 				},
 				{
 					"keywordId": "stasis-shard",
-					"start": 574,
-					"end": 587,
+					"start": 565,
+					"end": 578,
 					"text": "Stasis Shards"
 				},
 				{
-					"keywordId": "sheet-color:Stasis:5:3:588:588",
-					"start": 588,
-					"end": 601,
+					"keywordId": "sheet-color:Stasis:5:3:579:579",
+					"start": 579,
+					"end": 592,
 					"text": "restore 10 HP",
 					"color": "rgb(221, 126, 107)"
 				},
 				{
-					"keywordId": "sheet-color:Stasis:5:3:612:612",
-					"start": 612,
-					"end": 615,
+					"keywordId": "sheet-color:Stasis:5:3:603:603",
+					"start": 603,
+					"end": 606,
 					"text": "x1 ",
 					"color": "rgb(111, 168, 220)"
 				},
 				{
 					"keywordId": "frost-armor",
-					"start": 615,
-					"end": 626,
+					"start": 606,
+					"end": 617,
 					"text": "Frost Armor"
 				},
 				{
-					"keywordId": "sheet-color:Stasis:5:3:628:628",
-					"start": 628,
-					"end": 634,
+					"keywordId": "sheet-color:Stasis:5:3:619:619",
+					"start": 619,
+					"end": 625,
 					"text": "Large ",
 					"color": "rgb(159, 197, 232)"
 				},
 				{
 					"keywordId": "stasis-shard",
-					"start": 634,
-					"end": 647,
+					"start": 625,
+					"end": 638,
 					"text": "Stasis Shards"
 				},
 				{
-					"keywordId": "sheet-color:Stasis:5:3:648:648",
-					"start": 648,
-					"end": 661,
+					"keywordId": "sheet-color:Stasis:5:3:639:639",
+					"start": 639,
+					"end": 652,
 					"text": "restore 20 HP",
 					"color": "rgb(221, 126, 107)"
 				},
 				{
-					"keywordId": "sheet-color:Stasis:5:3:666:666",
-					"start": 666,
-					"end": 669,
+					"keywordId": "sheet-color:Stasis:5:3:657:657",
+					"start": 657,
+					"end": 660,
 					"text": "x3 ",
 					"color": "rgb(111, 168, 220)"
 				},
 				{
 					"keywordId": "frost-armor",
-					"start": 669,
-					"end": 680,
+					"start": 660,
+					"end": 671,
 					"text": "Frost Armor"
 				}
 			],
@@ -52203,7 +52224,7 @@
 				"column": 1
 			},
 			"title": "Firesprite",
-			"description": "Solar Elemental Pickup\n\nGrants 11.25% Grenade Ability Energy on Pickup. Allies do not receive Firesprites created by the user.\nLasts 25 seconds before disappearing. Incurs a 5 second cooldown between Firesprite spawns.",
+			"description": "Solar Elemental Pickup\n\nGrants 12.5% Grenade Ability Energy on Pickup. Allies do not receive Firesprites created by the user.\nLasts 25 seconds before disappearing. Incurs a 5 second cooldown between Firesprite spawns.",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -52212,7 +52233,7 @@
 						"column": 3
 					},
 					"start": 0,
-					"length": 218
+					"length": 217
 				}
 			],
 			"officialDescription": "A luminous concentration of 0 Solar energy. When picked up, Firesprites grant grenade energy.",
@@ -52245,47 +52266,47 @@
 				{
 					"keywordId": "sheet-color:Solar:6:3:31:31",
 					"start": 31,
-					"end": 38,
-					"text": "11.25% ",
+					"end": 37,
+					"text": "12.5% ",
 					"color": "rgb(246, 178, 107)"
 				},
 				{
 					"keywordId": "pattern:text-energy-grenade",
-					"start": 38,
-					"end": 60,
+					"start": 37,
+					"end": 59,
 					"text": "Grenade Ability Energy",
 					"colorClass": "text-energy-grenade"
 				},
 				{
-					"keywordId": "sheet-color:Solar:6:3:72:72",
-					"start": 72,
-					"end": 79,
+					"keywordId": "sheet-color:Solar:6:3:71:71",
+					"start": 71,
+					"end": 78,
 					"text": "Allies ",
 					"color": "rgb(164, 194, 244)"
 				},
 				{
 					"keywordId": "firesprite",
-					"start": 94,
-					"end": 105,
+					"start": 93,
+					"end": 104,
 					"text": "Firesprites"
 				},
 				{
-					"keywordId": "sheet-color:Solar:6:3:165:165",
-					"start": 165,
-					"end": 200,
+					"keywordId": "sheet-color:Solar:6:3:164:164",
+					"start": 164,
+					"end": 199,
 					"text": "Incurs a 5 second cooldown between ",
 					"color": "rgb(224, 102, 102)"
 				},
 				{
 					"keywordId": "firesprite",
-					"start": 200,
-					"end": 210,
+					"start": 199,
+					"end": 209,
 					"text": "Firesprite"
 				},
 				{
-					"keywordId": "sheet-color:Solar:6:3:165:210",
-					"start": 210,
-					"end": 218,
+					"keywordId": "sheet-color:Solar:6:3:164:209",
+					"start": 209,
+					"end": 217,
 					"text": " spawns.",
 					"color": "rgb(224, 102, 102)"
 				}
@@ -66366,7 +66387,7 @@
 			"alternateDescriptions": [
 				{
 					"sourceId": "ddc",
-					"text": "While within 15 metres of 3 enemies: \nGrants Biotic Enhancements.\nBuff lingers for 5 seconds.\n\nBiotic Enhancements:\n50% Increased Super Damage.\n165% [100%] Increased Melee Damage.\n+35? Handling and +35 Reload Speed.",
+					"text": "While within 15 metres of 3 enemies: \nGrants Biotic Enhancements.\nBuff lingers for 5 seconds.\n\nBiotic Enhancements:\n50% Increased Super Damage.\n165% [100%] Increased Melee Damage.\n+35 Handling, 0.8x Handling Duration Multiplier, and +35 Reload Speed.",
 					"descriptionSegments": [
 						{
 							"source": {
@@ -66375,7 +66396,7 @@
 								"column": 5
 							},
 							"start": 0,
-							"length": 215
+							"length": 250
 						}
 					],
 					"annotations": [
@@ -79893,7 +79914,7 @@
 			"alternateDescriptions": [
 				{
 					"sourceId": "ddc",
-					"text": "On Super Cast:\nGrants Amplified for 15 seconds.\n\nWhile Stormtrance Super Ability is equipped:\nStormtrance Hits and Kills grant a stack of Ascending Amplitude, up to 30 stacks.\nDecreases the Super Cost of Stormtrance's Ionic Blink by 50%, to 3.125%.\n\nAscending Amplitude:\n 6.7?% Increased Stormtrance Damage per stack, up to 200% at 30 Stacks.\n\nRefunds up to 30% Stormdancer Super Energy based on the amount of Enemy Kills.\n\nWhile Amplified:\nArc Ability Hits grant x1 Bolt Charge up to once every 0.6 seconds.",
+					"text": "On Super Cast:\nGrants Amplified for 15 seconds.\n\nWhile Amplified:\nArc Ability Hits grant x1 Bolt Charge up to once every 0.6 seconds.\n\nStormtrance Hits and Kills grant a stack of Ascending Amplitude, up to 30 stacks.\nDecreases the Super Cost of Stormtrance's Ionic Blink by 50%, to 3.125%.\n\nGrants increased Stormtrance Damage per stack, up to 200% at 30 Stacks.\nx5 = 13.6% | x10 = 32.6% | x15 = 57.8% | x20 = 90.6% | x25 = 133.6%\n\nRefunds up to 30% Stormtrance Super Energy after 5 [10] Kills.\n0.75% | 3.84% | 8.88% | 16.56% | 30%\n- | 0.75% | 2.04% | 3.84% | 6% | 8.88% | 12.45% | 16.56% | 22.26% | 30%",
 					"descriptionSegments": [
 						{
 							"source": {
@@ -79902,7 +79923,7 @@
 								"column": 8
 							},
 							"start": 0,
-							"length": 508
+							"length": 603
 						}
 					],
 					"annotations": [
@@ -79934,219 +79955,227 @@
 							"color": "rgb(137, 205, 209)"
 						},
 						{
-							"keywordId": "stormtrance",
-							"start": 55,
-							"end": 66,
-							"text": "Stormtrance"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:55:66",
-							"start": 66,
-							"end": 67,
-							"text": " ",
-							"color": "rgb(137, 205, 209)"
-						},
-						{
-							"keywordId": "pattern:text-energy-super",
-							"start": 67,
-							"end": 80,
-							"text": "Super Ability",
-							"colorClass": "text-energy-super"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:80:80",
-							"start": 80,
-							"end": 81,
-							"text": " ",
-							"color": "rgb(137, 205, 209)"
-						},
-						{
-							"keywordId": "stormtrance",
-							"start": 94,
-							"end": 105,
-							"text": "Stormtrance"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:94:105",
-							"start": 105,
-							"end": 120,
-							"text": " Hits and Kills",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "ascending-amplitude",
-							"start": 138,
-							"end": 157,
-							"text": "Ascending Amplitude"
-						},
-						{
-							"keywordId": "pattern:text-energy-super",
-							"start": 190,
-							"end": 195,
-							"text": "Super",
-							"colorClass": "text-energy-super"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:190:195",
-							"start": 195,
-							"end": 200,
-							"text": " Cost",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "stormtrance",
-							"start": 204,
-							"end": 215,
-							"text": "Stormtrance"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:204:215",
-							"start": 215,
-							"end": 217,
-							"text": "'s",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:218:218",
-							"start": 218,
-							"end": 224,
-							"text": "Ionic ",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "blink",
-							"start": 224,
-							"end": 229,
-							"text": "Blink"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:218:229",
-							"start": 229,
-							"end": 230,
-							"text": " ",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:241:241",
-							"start": 241,
-							"end": 247,
-							"text": "3.125%",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:249:249",
-							"start": 249,
-							"end": 250,
-							"text": "\n",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "ascending-amplitude",
-							"start": 250,
-							"end": 269,
-							"text": "Ascending Amplitude"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:249:269",
-							"start": 269,
-							"end": 271,
-							"text": ":\n",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:271:271",
-							"start": 271,
-							"end": 272,
-							"text": " ",
-							"color": "rgb(159, 197, 232)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:272:272",
-							"start": 272,
-							"end": 288,
-							"text": "6.7?% Increased ",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "stormtrance",
-							"start": 288,
-							"end": 299,
-							"text": "Stormtrance"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:272:299",
-							"start": 299,
-							"end": 307,
-							"text": " Damage ",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:311:311",
-							"start": 311,
-							"end": 316,
-							"text": "stack",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:324:324",
-							"start": 324,
-							"end": 341,
-							"text": "200% at 30 Stacks",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:344:344",
-							"start": 344,
-							"end": 374,
-							"text": "Refunds up to 30% Stormdancer ",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "pattern:text-energy-super",
-							"start": 374,
-							"end": 386,
-							"text": "Super Energy",
-							"colorClass": "text-energy-super"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:344:386",
-							"start": 386,
-							"end": 424,
-							"text": " based on the amount of Enemy Kills.\n\n",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
 							"keywordId": "amplified",
-							"start": 430,
-							"end": 439,
+							"start": 55,
+							"end": 64,
 							"text": "Amplified"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:441:441",
-							"start": 441,
-							"end": 457,
+							"keywordId": "sheet-color:Exotic Armors:114:8:66:66",
+							"start": 66,
+							"end": 82,
 							"text": "Arc Ability Hits",
 							"color": "rgb(137, 205, 209)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:464:464",
-							"start": 464,
-							"end": 467,
+							"keywordId": "sheet-color:Exotic Armors:114:8:89:89",
+							"start": 89,
+							"end": 92,
 							"text": "x1 ",
 							"color": "rgb(137, 205, 209)"
 						},
 						{
 							"keywordId": "bolt-charge",
-							"start": 467,
-							"end": 478,
+							"start": 92,
+							"end": 103,
 							"text": "Bolt Charge"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:114:8:485:485",
-							"start": 485,
-							"end": 507,
+							"keywordId": "sheet-color:Exotic Armors:114:8:110:110",
+							"start": 110,
+							"end": 132,
 							"text": "once every 0.6 seconds",
 							"color": "rgb(224, 102, 102)"
+						},
+						{
+							"keywordId": "stormtrance",
+							"start": 135,
+							"end": 146,
+							"text": "Stormtrance"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:135:146",
+							"start": 146,
+							"end": 161,
+							"text": " Hits and Kills",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "ascending-amplitude",
+							"start": 179,
+							"end": 198,
+							"text": "Ascending Amplitude"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:206:206",
+							"start": 206,
+							"end": 215,
+							"text": "30 stacks",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "pattern:text-energy-super",
+							"start": 231,
+							"end": 236,
+							"text": "Super",
+							"colorClass": "text-energy-super"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:231:236",
+							"start": 236,
+							"end": 241,
+							"text": " Cost",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "stormtrance",
+							"start": 245,
+							"end": 256,
+							"text": "Stormtrance"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:245:256",
+							"start": 256,
+							"end": 258,
+							"text": "'s",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:259:259",
+							"start": 259,
+							"end": 265,
+							"text": "Ionic ",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "blink",
+							"start": 265,
+							"end": 270,
+							"text": "Blink"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:259:270",
+							"start": 270,
+							"end": 271,
+							"text": " ",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:282:282",
+							"start": 282,
+							"end": 288,
+							"text": "3.125%",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:298:298",
+							"start": 298,
+							"end": 308,
+							"text": "increased ",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "stormtrance",
+							"start": 308,
+							"end": 319,
+							"text": "Stormtrance"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:298:319",
+							"start": 319,
+							"end": 327,
+							"text": " Damage ",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:331:331",
+							"start": 331,
+							"end": 336,
+							"text": "stack",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:344:344",
+							"start": 344,
+							"end": 349,
+							"text": "200% ",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:352:352",
+							"start": 352,
+							"end": 361,
+							"text": "30 Stacks",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:363:363",
+							"start": 363,
+							"end": 440,
+							"text": "x5 = 13.6% | x10 = 32.6% | x15 = 57.8% | x20 = 90.6% | x25 = 133.6%\n\nRefunds ",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:445:445",
+							"start": 445,
+							"end": 450,
+							"text": " 30% ",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "stormtrance",
+							"start": 450,
+							"end": 461,
+							"text": "Stormtrance"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:445:461",
+							"start": 461,
+							"end": 462,
+							"text": " ",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "pattern:text-energy-super",
+							"start": 462,
+							"end": 474,
+							"text": "Super Energy",
+							"colorClass": "text-energy-super"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:445:474",
+							"start": 474,
+							"end": 475,
+							"text": " ",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "pattern:text-pve-damage",
+							"start": 481,
+							"end": 482,
+							"text": "5",
+							"colorClass": "text-pve-damage"
+						},
+						{
+							"keywordId": "pattern:text-pvp-damage",
+							"start": 483,
+							"end": 487,
+							"text": "[10]",
+							"colorClass": "text-pvp-damage"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:495:495",
+							"start": 495,
+							"end": 532,
+							"text": "0.75% | 3.84% | 8.88% | 16.56% | 30%\n",
+							"color": "rgb(164, 194, 244)"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:114:8:532:532",
+							"start": 532,
+							"end": 603,
+							"text": "- | 0.75% | 2.04% | 3.84% | 6% | 8.88% | 12.45% | 16.56% | 22.26% | 30%",
+							"color": "rgb(234, 153, 153)"
 						}
 					]
 				}
@@ -80352,7 +80381,7 @@
 			"alternateDescriptions": [
 				{
 					"sourceId": "ddc",
-					"text": "Grants an additional Frenzied Blade Melee Ability Charge.\n\nUpon scoring a Frenzied Blade or Flechette Storm hit:\nGrants a stack of Wish-Dragon's Talons for 2.75 seconds, up to 3 stacks.\nCan only grant 1 stack per Ability Usage.\n\nWish-Dragon's Talons:\n25% | 60% | 120% Increased Flechette Storm and Frenzied Blade damage.\n\nBanner of War's Pulses grant 5% Frenzied Blade Melee Ability Energy per ally within 10 meters.\nWearer counts as an ally.",
+					"text": "Grants an additional Frenzied Blade Melee Ability Charge.\n\nUpon scoring a Frenzied Blade or Flechette Storm hit:\nGrants a stack of Wish-Dragon's Talons for 2.4 seconds, up to 3 stacks.\nCan only grant 1 stack every 0.3 seconds, preventing multihits from granting more.\n\nWish-Dragon's Talons:\n24% | 60% | 120% Increased Flechette Storm and Frenzied Blade Combatant Damage.\n20% | 50% | 100% Increased Frenzied Blade Damage.\n10% | 25% | 50% Increased Flechette Storm Damage.\n\nBanner of War's Pulses grant 5% Frenzied Blade Melee Ability Energy per ally within 10 meters.\nWearer counts as an ally.",
 					"descriptionSegments": [
 						{
 							"source": {
@@ -80361,7 +80390,7 @@
 								"column": 5
 							},
 							"start": 0,
-							"length": 442
+							"length": 592
 						}
 					],
 					"annotations": [
@@ -80411,109 +80440,156 @@
 							"text": "Wish-Dragon's Talons"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:5:176:176",
-							"start": 176,
-							"end": 184,
+							"keywordId": "sheet-color:Exotic Armors:132:5:175:175",
+							"start": 175,
+							"end": 183,
 							"text": "3 stacks",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:5:186:186",
-							"start": 186,
-							"end": 228,
-							"text": "Can only grant 1 stack per Ability Usage.\n",
+							"keywordId": "sheet-color:Exotic Armors:132:5:185:185",
+							"start": 185,
+							"end": 268,
+							"text": "Can only grant 1 stack every 0.3 seconds, preventing multihits from granting more.\n",
 							"color": "rgb(224, 102, 102)"
 						},
 						{
 							"keywordId": "wish-dragon-s-talons",
-							"start": 229,
-							"end": 249,
+							"start": 269,
+							"end": 289,
 							"text": "Wish-Dragon's Talons"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:5:229:249",
-							"start": 249,
-							"end": 251,
+							"keywordId": "sheet-color:Exotic Armors:132:5:269:289",
+							"start": 289,
+							"end": 291,
 							"text": ":\n",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:5:251:251",
-							"start": 251,
-							"end": 268,
-							"text": "25% | 60% | 120% ",
-							"color": "rgb(137, 205, 209)"
+							"keywordId": "sheet-color:Exotic Armors:132:5:291:291",
+							"start": 291,
+							"end": 318,
+							"text": "24% | 60% | 120% Increased ",
+							"color": "rgb(164, 194, 244)"
 						},
 						{
 							"keywordId": "flechette-storm",
-							"start": 278,
-							"end": 293,
+							"start": 318,
+							"end": 333,
 							"text": "Flechette Storm"
 						},
 						{
+							"keywordId": "sheet-color:Exotic Armors:132:5:291:333",
+							"start": 333,
+							"end": 338,
+							"text": " and ",
+							"color": "rgb(164, 194, 244)"
+						},
+						{
 							"keywordId": "frenzied-blade",
-							"start": 298,
-							"end": 312,
+							"start": 338,
+							"end": 352,
 							"text": "Frenzied Blade"
 						},
 						{
+							"keywordId": "sheet-color:Exotic Armors:132:5:291:352",
+							"start": 352,
+							"end": 371,
+							"text": " Combatant Damage.\n",
+							"color": "rgb(164, 194, 244)"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:132:5:371:371",
+							"start": 371,
+							"end": 398,
+							"text": "20% | 50% | 100% Increased ",
+							"color": "rgb(234, 153, 153)"
+						},
+						{
+							"keywordId": "frenzied-blade",
+							"start": 398,
+							"end": 412,
+							"text": "Frenzied Blade"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:132:5:371:412",
+							"start": 412,
+							"end": 447,
+							"text": " Damage.\n10% | 25% | 50% Increased ",
+							"color": "rgb(234, 153, 153)"
+						},
+						{
+							"keywordId": "flechette-storm",
+							"start": 447,
+							"end": 462,
+							"text": "Flechette Storm"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:132:5:371:462",
+							"start": 462,
+							"end": 471,
+							"text": " Damage.\n",
+							"color": "rgb(234, 153, 153)"
+						},
+						{
 							"keywordId": "banner-of-war",
-							"start": 322,
-							"end": 335,
+							"start": 472,
+							"end": 485,
 							"text": "Banner of War"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:5:322:335",
-							"start": 335,
-							"end": 344,
+							"keywordId": "sheet-color:Exotic Armors:132:5:472:485",
+							"start": 485,
+							"end": 494,
 							"text": "'s Pulses",
 							"color": "rgb(99, 210, 117)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:5:351:351",
-							"start": 351,
-							"end": 354,
+							"keywordId": "sheet-color:Exotic Armors:132:5:501:501",
+							"start": 501,
+							"end": 504,
 							"text": "5% ",
 							"color": "rgb(137, 205, 209)"
 						},
 						{
 							"keywordId": "frenzied-blade",
-							"start": 354,
-							"end": 368,
+							"start": 504,
+							"end": 518,
 							"text": "Frenzied Blade"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:5:368:368",
-							"start": 368,
-							"end": 369,
+							"keywordId": "sheet-color:Exotic Armors:132:5:518:518",
+							"start": 518,
+							"end": 519,
 							"text": " ",
 							"color": "rgb(137, 205, 209)"
 						},
 						{
 							"keywordId": "pattern:text-energy-melee",
-							"start": 369,
-							"end": 389,
+							"start": 519,
+							"end": 539,
 							"text": "Melee Ability Energy",
 							"colorClass": "text-energy-melee"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:5:394:394",
-							"start": 394,
-							"end": 399,
+							"keywordId": "sheet-color:Exotic Armors:132:5:544:544",
+							"start": 544,
+							"end": 549,
 							"text": "ally ",
 							"color": "rgb(164, 194, 244)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:5:417:417",
-							"start": 417,
-							"end": 424,
+							"keywordId": "sheet-color:Exotic Armors:132:5:567:567",
+							"start": 567,
+							"end": 574,
 							"text": "Wearer ",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:5:437:437",
-							"start": 437,
-							"end": 441,
+							"keywordId": "sheet-color:Exotic Armors:132:5:587:587",
+							"start": 587,
+							"end": 591,
 							"text": "ally",
 							"color": "rgb(164, 194, 244)"
 						}
@@ -80668,7 +80744,7 @@
 			"alternateDescriptions": [
 				{
 					"sourceId": "ddc",
-					"text": "On Super Cast, for the Caster and Allies within ? meters.\nFully restores Health, Grenade, Melee, and Class Ability Energy.\n\nOn Super End:\nGrants 66% Fixed Bonus Grenade and Melee Ability Energy per second for 8 seconds.",
+					"text": "On Super Cast:\nRestores 600 Health, and fully restores all Grenade, Melee, and Class Ability Energy.\nAllies within 15 meters share the same benefit.\n\nOn Super End:\nGrants 66% Fixed Bonus Grenade and Melee Ability Energy per second for 8 seconds.",
 					"descriptionSegments": [
 						{
 							"source": {
@@ -80677,7 +80753,7 @@
 								"column": 8
 							},
 							"start": 0,
-							"length": 219
+							"length": 245
 						}
 					],
 					"annotations": [
@@ -80696,79 +80772,72 @@
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:3:8:23:23",
-							"start": 23,
-							"end": 30,
-							"text": "Caster ",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:3:8:34:34",
-							"start": 34,
-							"end": 41,
-							"text": "Allies ",
-							"color": "rgb(164, 194, 244)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:3:8:73:73",
-							"start": 73,
-							"end": 79,
-							"text": "Health",
+							"keywordId": "sheet-color:Exotic Armors:3:8:24:24",
+							"start": 24,
+							"end": 34,
+							"text": "600 Health",
 							"color": "rgb(221, 126, 107)"
 						},
 						{
 							"keywordId": "pattern:text-energy-grenade",
-							"start": 81,
-							"end": 88,
+							"start": 59,
+							"end": 66,
 							"text": "Grenade",
 							"colorClass": "text-energy-grenade"
 						},
 						{
 							"keywordId": "pattern:text-energy-melee",
-							"start": 90,
-							"end": 95,
+							"start": 68,
+							"end": 73,
 							"text": "Melee",
 							"colorClass": "text-energy-melee"
 						},
 						{
 							"keywordId": "pattern:text-energy-class",
-							"start": 101,
-							"end": 121,
+							"start": 79,
+							"end": 99,
 							"text": "Class Ability Energy",
 							"colorClass": "text-energy-class"
 						},
 						{
+							"keywordId": "sheet-color:Exotic Armors:3:8:101:101",
+							"start": 101,
+							"end": 108,
+							"text": "Allies ",
+							"color": "rgb(164, 194, 244)"
+						},
+						{
 							"keywordId": "pattern:text-energy-super",
-							"start": 127,
-							"end": 132,
+							"start": 153,
+							"end": 158,
 							"text": "Super",
 							"colorClass": "text-energy-super"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:3:8:127:132",
-							"start": 132,
-							"end": 136,
+							"keywordId": "sheet-color:Exotic Armors:3:8:153:158",
+							"start": 158,
+							"end": 162,
 							"text": " End",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
 							"keywordId": "pattern:text-energy-grenade",
-							"start": 161,
-							"end": 168,
+							"start": 187,
+							"end": 194,
 							"text": "Grenade",
 							"colorClass": "text-energy-grenade"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:3:8:161:168",
-							"start": 168,
-							"end": 169,
+							"keywordId": "sheet-color:Exotic Armors:3:8:187:194",
+							"start": 194,
+							"end": 195,
 							"text": " ",
 							"color": "rgb(224, 162, 97)"
 						},
 						{
 							"keywordId": "pattern:text-energy-melee",
-							"start": 173,
-							"end": 193,
+							"start": 199,
+							"end": 219,
 							"text": "Melee Ability Energy",
 							"colorClass": "text-energy-melee"
 						}

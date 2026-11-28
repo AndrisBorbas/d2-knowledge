@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-11-24T18:06:14.881Z",
+	"generatedAt": "2026-11-28T17:38:13.086Z",
 	"sheetId": "1_5wtBjRYHHxuF4oJKDb_iOGZs-wTkzB6RYbnyNLbuz4",
 	"tabIds": {
 		"Weapons": 2139128689,
@@ -41,7 +41,7 @@
 				"other\nTicks",
 				"Modifiers",
 				"Boss",
-				"Wipe",
+				"Test",
 				"#",
 				"Full Modifiers",
 				"visual\nValue",
@@ -21578,7 +21578,7 @@
 			[
 				"20",
 				"Crota's End",
-				"Ir Yut",
+				"Ir Yût",
 				"288,027",
 				"288,027",
 				"",

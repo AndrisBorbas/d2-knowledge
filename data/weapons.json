@@ -1,7 +1,7 @@
 {
-	"generatedAt": "2026-11-24T18:06:26.899Z",
-	"endgameGeneratedAt": "2026-11-24T18:06:14.517Z",
-	"damageGeneratedAt": "2026-11-24T18:06:14.881Z",
+	"generatedAt": "2026-11-28T17:38:24.047Z",
+	"endgameGeneratedAt": "2026-11-28T17:38:12.695Z",
+	"damageGeneratedAt": "2026-11-28T17:38:13.086Z",
 	"categories": [
 		{
 			"slug": "auto-rifles",
@@ -93475,7 +93475,7 @@
 			"id": "boss:21",
 			"rank": 20,
 			"activity": "Crota's End",
-			"boss": "Ir Yut",
+			"boss": "Ir Yût",
 			"ingameHealth": {
 				"raw": "288,027",
 				"value": 288027
