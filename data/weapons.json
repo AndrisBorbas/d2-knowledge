@@ -1,7 +1,7 @@
 {
-	"generatedAt": "2026-11-28T17:38:24.047Z",
-	"endgameGeneratedAt": "2026-11-28T17:38:12.695Z",
-	"damageGeneratedAt": "2026-11-28T17:38:13.086Z",
+	"generatedAt": "2026-12-01T18:08:54.723Z",
+	"endgameGeneratedAt": "2026-12-01T18:08:43.694Z",
+	"damageGeneratedAt": "2026-12-01T18:08:44.154Z",
 	"categories": [
 		{
 			"slug": "auto-rifles",
@@ -73651,8 +73651,8 @@
 				"value": 674
 			},
 			"perk": {
-				"raw": "1.791",
-				"value": 1.791
+				"raw": "1.777",
+				"value": 1.777
 			},
 			"surge": {
 				"raw": "1.220",
@@ -73667,12 +73667,12 @@
 				"value": 1.3
 			},
 			"total": {
-				"raw": "77,313",
-				"value": 77313
+				"raw": "76,712",
+				"value": 76712
 			},
 			"dps": {
-				"raw": "5,636",
-				"value": 5636
+				"raw": "5,593",
+				"value": 5593
 			},
 			"iconPath": "https://www.bungie.net/common/destiny2_content/icons/c7fef3b2cd1832d11841b7f7e0b04604.jpg",
 			"watermarkPath": "https://www.bungie.net/common/destiny2_content/icons/95f7754d52d6016fdc445fb62aa7a31e.png",
@@ -92776,14 +92776,14 @@
 			"range": "Close",
 			"phase": "72",
 			"clearableDps": {
-				"raw": "116",
-				"value": 116
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "347",
 				"value": 347
 			},
-			"onePhaseDescription": "30s middle damage",
+			"onePhaseDescription": "24s middle damage",
 			"mods": [
 				"Transcendent Blessing",
 				"Riven's Curse"
@@ -92815,8 +92815,8 @@
 			"range": "Close to medium",
 			"phase": "12.883",
 			"clearableDps": {
-				"raw": "273",
-				"value": 273
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "273",
@@ -92854,8 +92854,8 @@
 			"range": "Close",
 			"phase": "30",
 			"clearableDps": {
-				"raw": "232",
-				"value": 232
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "695",
@@ -92893,12 +92893,12 @@
 			"range": "Close",
 			"phase": "14.95",
 			"clearableDps": {
-				"raw": "N/A",
+				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "1898",
-				"value": 1898
+				"raw": "1709",
+				"value": 1709
 			},
 			"onePhaseDescription": "bottom floor damage",
 			"mods": [
@@ -92932,8 +92932,8 @@
 			"range": "Close to medium",
 			"phase": "20.733",
 			"clearableDps": {
-				"raw": "411",
-				"value": 411
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "1234",
@@ -92968,8 +92968,8 @@
 			"range": "Far",
 			"phase": "17.417",
 			"clearableDps": {
-				"raw": "627",
-				"value": 627
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "1881",
@@ -93006,7 +93006,7 @@
 			"range": "Close",
 			"phase": "Variable",
 			"clearableDps": {
-				"raw": "N/A",
+				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
@@ -93043,12 +93043,12 @@
 			"range": "Close",
 			"phase": "2.3",
 			"clearableDps": {
-				"raw": "390",
-				"value": 390
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "4683",
-				"value": 4683
+				"raw": "4410",
+				"value": 4410
 			},
 			"onePhaseDescription": "one floor",
 			"mods": [
@@ -93081,14 +93081,14 @@
 			"range": "Medium",
 			"phase": "14",
 			"clearableDps": {
-				"raw": "104",
-				"value": 104
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "936",
-				"value": 936
+				"raw": "919",
+				"value": 919
 			},
-			"onePhaseDescription": "one boop",
+			"onePhaseDescription": "four core",
 			"mods": [
 				"No"
 			],
@@ -93118,7 +93118,7 @@
 			"range": "Close to medium",
 			"phase": "15",
 			"clearableDps": {
-				"raw": "N/A",
+				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
@@ -93156,8 +93156,8 @@
 			"range": "Close",
 			"phase": "30",
 			"clearableDps": {
-				"raw": "92",
-				"value": 92
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "275",
@@ -93193,12 +93193,12 @@
 			"range": "Close",
 			"phase": "7.5",
 			"clearableDps": {
-				"raw": "697",
-				"value": 697
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "6269",
-				"value": 6269
+				"raw": "6272",
+				"value": 6272
 			},
 			"onePhaseDescription": "constant pace one plate one floor",
 			"mods": [
@@ -93231,12 +93231,12 @@
 			"range": "Medium",
 			"phase": "36",
 			"clearableDps": {
-				"raw": "614",
-				"value": 614
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "1841",
-				"value": 1841
+				"raw": "1565",
+				"value": 1565
 			},
 			"mods": [
 				"Into the Light"
@@ -93268,14 +93268,13 @@
 			"range": "Close",
 			"phase": "45",
 			"clearableDps": {
-				"raw": "594",
-				"value": 594
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "4452",
-				"value": 4452
+				"raw": "1781",
+				"value": 1781
 			},
-			"onePhaseDescription": "zero knight",
 			"mods": [
 				"No"
 			],
@@ -93303,16 +93302,15 @@
 			"setup": "Long",
 			"adds": "Many\nVaries",
 			"range": "Close to medium",
-			"phase": "20",
+			"phase": "120",
 			"clearableDps": {
-				"raw": "189",
-				"value": 189
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "3410",
-				"value": 3410
+				"raw": "568",
+				"value": 568
 			},
-			"onePhaseDescription": "one bubble",
 			"mods": [
 				"No"
 			],
@@ -93343,7 +93341,7 @@
 			"range": "Medium",
 			"phase": "Variable",
 			"clearableDps": {
-				"raw": "N/A",
+				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
@@ -93379,12 +93377,12 @@
 			"range": "Far",
 			"phase": "24.783",
 			"clearableDps": {
-				"raw": "711",
-				"value": 711
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "2846",
-				"value": 2846
+				"raw": "2134",
+				"value": 2134
 			},
 			"mods": [
 				"No"
@@ -93416,14 +93414,13 @@
 			"range": "Close to medium",
 			"phase": "10",
 			"clearableDps": {
-				"raw": "547",
-				"value": 547
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "4926",
-				"value": 4926
+				"raw": "4189",
+				"value": 4189
 			},
-			"onePhaseDescription": "two plate",
 			"mods": [
 				"Focused Light",
 				"Focused Darkness"
@@ -93454,12 +93451,12 @@
 			"range": "Close",
 			"phase": "30",
 			"clearableDps": {
-				"raw": "485",
-				"value": 485
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "1456",
-				"value": 1456
+				"raw": "1240",
+				"value": 1240
 			},
 			"mods": [
 				"Focused Light",
@@ -93491,8 +93488,8 @@
 			"range": "Close to medium",
 			"phase": "45",
 			"clearableDps": {
-				"raw": "356",
-				"value": 356
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "1067",
@@ -93527,12 +93524,12 @@
 			"range": "Close to medium",
 			"phase": "30",
 			"clearableDps": {
-				"raw": "890",
-				"value": 890
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "2669",
-				"value": 2669
+				"raw": "2003",
+				"value": 2003
 			},
 			"mods": [
 				"No"
@@ -93564,12 +93561,12 @@
 			"range": "Close to medium",
 			"phase": "30",
 			"clearableDps": {
-				"raw": "724",
-				"value": 724
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "2173",
-				"value": 2173
+				"raw": "1848",
+				"value": 1848
 			},
 			"mods": [
 				"No"
@@ -93600,12 +93597,12 @@
 			"range": "Far",
 			"phase": "45",
 			"clearableDps": {
-				"raw": "671",
-				"value": 671
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "2013",
-				"value": 2013
+				"raw": "1712",
+				"value": 1712
 			},
 			"mods": [
 				"No"
@@ -93637,8 +93634,8 @@
 			"range": "Varies",
 			"phase": "91.5",
 			"clearableDps": {
-				"raw": "322",
-				"value": 322
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "966",
@@ -93673,8 +93670,8 @@
 			"range": "Close to medium",
 			"phase": "90.9",
 			"clearableDps": {
-				"raw": "328",
-				"value": 328
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "985",
@@ -93709,8 +93706,8 @@
 			"range": "Close to medium",
 			"phase": "45.65",
 			"clearableDps": {
-				"raw": "304",
-				"value": 304
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "913",
@@ -93746,12 +93743,12 @@
 			"range": "Close",
 			"phase": "80",
 			"clearableDps": {
-				"raw": "583",
-				"value": 583
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "1750",
-				"value": 1750
+				"raw": "1418",
+				"value": 1418
 			},
 			"mods": [
 				"No"
@@ -94082,6 +94079,7 @@
 			"mods": [
 				"No"
 			],
+			"notes": "20x damage buff at 101 stacks",
 			"ref": {
 				"tab": "Bosses",
 				"row": 37,
@@ -94180,8 +94178,8 @@
 			"range": "Close",
 			"phase": "30",
 			"clearableDps": {
-				"raw": "86",
-				"value": 86
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "257",
@@ -94217,8 +94215,8 @@
 			"range": "Close",
 			"phase": "45",
 			"clearableDps": {
-				"raw": "531",
-				"value": 531
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "1592",
@@ -94255,8 +94253,8 @@
 			"range": "Close",
 			"phase": "50",
 			"clearableDps": {
-				"raw": "137",
-				"value": 137
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "412",
@@ -94291,8 +94289,8 @@
 			"range": "Close",
 			"phase": "50",
 			"clearableDps": {
-				"raw": "110",
-				"value": 110
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "331",
@@ -94327,8 +94325,8 @@
 			"range": "Far",
 			"phase": "105",
 			"clearableDps": {
-				"raw": "112",
-				"value": 112
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "336",
@@ -94364,8 +94362,8 @@
 			"range": "Close to medium",
 			"phase": "30",
 			"clearableDps": {
-				"raw": "374",
-				"value": 374
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "1123",
@@ -94400,8 +94398,8 @@
 			"range": "Medium",
 			"phase": "28",
 			"clearableDps": {
-				"raw": "443",
-				"value": 443
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "1330",
@@ -94436,8 +94434,8 @@
 			"range": "Close",
 			"phase": "60",
 			"clearableDps": {
-				"raw": "247",
-				"value": 247
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "740",
@@ -94473,7 +94471,7 @@
 			"range": "Close",
 			"phase": "N/A",
 			"clearableDps": {
-				"raw": "N/A",
+				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
@@ -94510,8 +94508,8 @@
 			"range": "Close",
 			"phase": "12",
 			"clearableDps": {
-				"raw": "363",
-				"value": 363
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "3264",
@@ -94548,8 +94546,8 @@
 			"range": "Close to medium",
 			"phase": "27.817",
 			"clearableDps": {
-				"raw": "449",
-				"value": 449
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "1346",
@@ -94584,8 +94582,8 @@
 			"range": "Close to medium",
 			"phase": "22.967",
 			"clearableDps": {
-				"raw": "720",
-				"value": 720
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "2161",
@@ -94620,8 +94618,8 @@
 			"range": "Close to medium",
 			"phase": "40",
 			"clearableDps": {
-				"raw": "502",
-				"value": 502
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "1505",
@@ -94657,8 +94655,8 @@
 			"range": "Far",
 			"phase": "45",
 			"clearableDps": {
-				"raw": "357",
-				"value": 357
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "1070",
@@ -94694,8 +94692,8 @@
 			"range": "Close",
 			"phase": "20",
 			"clearableDps": {
-				"raw": "624",
-				"value": 624
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "1873",
@@ -94730,8 +94728,8 @@
 			"range": "Close to medium",
 			"phase": "15",
 			"clearableDps": {
-				"raw": "443",
-				"value": 443
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "5313",
@@ -94767,12 +94765,12 @@
 			"range": "Medium",
 			"phase": "20",
 			"clearableDps": {
-				"raw": "472",
-				"value": 472
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "4250",
-				"value": 4250
+				"raw": "3826",
+				"value": 3826
 			},
 			"onePhaseDescription": "one floor",
 			"mods": [
@@ -94804,8 +94802,8 @@
 			"range": "Close",
 			"phase": "15",
 			"clearableDps": {
-				"raw": "791",
-				"value": 791
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "2373",
@@ -94841,8 +94839,8 @@
 			"range": "Medium to far",
 			"phase": "95",
 			"clearableDps": {
-				"raw": "380",
-				"value": 380
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "1141",
@@ -94877,8 +94875,8 @@
 			"range": "Far",
 			"phase": "81.567",
 			"clearableDps": {
-				"raw": "280",
-				"value": 280
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "840",
@@ -94914,8 +94912,8 @@
 			"range": "Close to medium",
 			"phase": "45.2",
 			"clearableDps": {
-				"raw": "729",
-				"value": 729
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "2186",
@@ -94950,8 +94948,8 @@
 			"range": "Close",
 			"phase": "33.167",
 			"clearableDps": {
-				"raw": "693",
-				"value": 693
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "2080",
@@ -94987,8 +94985,8 @@
 			"range": "Close to medium",
 			"phase": "37.45",
 			"clearableDps": {
-				"raw": "427",
-				"value": 427
+				"raw": "",
+				"value": null
 			},
 			"onePhaseDps": {
 				"raw": "1281",
