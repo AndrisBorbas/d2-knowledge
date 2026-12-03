@@ -4,6 +4,11 @@ import type { DimIndex } from "../src/lib/dim/index-schema";
 import { DimLoadoutError, loadDimLoadout } from "../src/lib/dim/loadout";
 import { renderBuildMarkdown } from "../src/lib/dim/markdown";
 import { resolveBuild } from "../src/lib/dim/resolve";
+import {
+	fetchAssetJson,
+	markdownResponse,
+	type PagesContext,
+} from "../src/lib/site/pages-function";
 
 // Cloudflare Pages Function for `/build.md`: the Build Inspector's answer as
 // plain Markdown, for a reader that wants the whole build as text - an AI asked
@@ -12,16 +17,6 @@ import { resolveBuild } from "../src/lib/dim/resolve";
 //
 // The rest of the site is a static export, so this file is the one piece of
 // server code. Pages picks it up from this directory on its own.
-
-// The slice of Pages' event context the handler uses. Declared here instead of
-// pulling in the Cloudflare types package for two fields.
-type PagesContext = {
-	request: Request;
-	env: {
-		// Serves the site's static files, which is where the data lives.
-		ASSETS: { fetch: (request: Request) => Promise<Response> };
-	};
-};
 
 type InspectorData = {
 	index: DimIndex;
@@ -34,15 +29,6 @@ const DIM_INDEX_ASSET_PATH = "/assets/data/dim-index.min.json";
 // Kept for as long as the isolate lives, so only the first request after a cold
 // start pays to parse the compendium. A failed load is not kept.
 let cachedData: Promise<InspectorData> | null = null;
-
-async function fetchAssetJson<T>(context: PagesContext, path: string) {
-	const assetUrl = new URL(path, context.request.url);
-	const response = await context.env.ASSETS.fetch(new Request(assetUrl));
-	if (!response.ok) {
-		throw new Error(`${path} answered HTTP ${String(response.status)}`);
-	}
-	return (await response.json()) as T;
-}
 
 async function loadInspectorData(
 	context: PagesContext,
@@ -77,23 +63,6 @@ Add a DIM build link to read the whole build as Markdown:
 
 The link can also be a DIM link that carries a loadout, or the loadout JSON.
 `;
-
-function markdownResponse(body: string, status: number, cacheSeconds = 0) {
-	return new Response(body, {
-		status,
-		headers: {
-			"Content-Type": "text/markdown; charset=utf-8",
-			// A share id always points at the same loadout, so a good answer can be
-			// reused. An error should not stick.
-			"Cache-Control":
-				cacheSeconds > 0
-					? `public, max-age=${String(cacheSeconds)}`
-					: "no-store",
-			"Access-Control-Allow-Origin": "*",
-			"X-Robots-Tag": "noindex",
-		},
-	});
-}
 
 const ONE_HOUR_SECONDS = 3600;
 
