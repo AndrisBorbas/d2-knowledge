@@ -7,6 +7,12 @@ then `### Added` / `### Changed` / `### Fixed` / `### Removed` /
 `### Deprecated` / `### Security`, then plain `-` bullets. Inline `code`,
 **bold** and [links](https://owlsector.net) render; nothing else does.
 
+## [1.9.3] - 2026-12-03
+
+### Added
+
+- Add `.md` to the glossary address, as in `/glossary.md?q=reload+speed&g=Weapon+Perks`, to read matching entries as Markdown text, or use the **Open as Markdown** link above the list. It answers 25 entries at a time (up to 50 with `limit`), links to the next page, and lists every group when no search or group is given.
+
 ## [1.9.2] - 2026-11-26
 
 ### Fixed

@@ -65,6 +65,7 @@ export function CompendiumPreview({ seed }: CompendiumPreviewProps) {
 				searchInput={searchInput}
 				onSearchChange={handleSearchChange}
 				hasActiveQuery={hasActiveQuery}
+				searchQuery={effectiveQuery}
 				onClearSearch={() => void handleClearSearch()}
 				filterBarGroups={filterBarGroups}
 				activeGroups={activeGroups}

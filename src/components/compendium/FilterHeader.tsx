@@ -7,10 +7,23 @@ import type { CategorizedGroups } from "@/lib/compendium/groups";
 
 import { GroupFilterPopover } from "./GroupFilterPopover";
 
+// The same search and groups as the page, at the address that answers them as
+// Markdown. With neither, that address lists the groups to ask about.
+function buildMarkdownHref(searchQuery: string, activeGroups: string[]) {
+	const params = new URLSearchParams();
+	if (searchQuery.trim()) params.set("q", searchQuery.trim());
+	if (activeGroups.length > 0) params.set("g", activeGroups.join(","));
+
+	const queryString = params.toString();
+	return queryString ? `/glossary.md?${queryString}` : "/glossary.md";
+}
+
 type FilterHeaderProps = {
 	searchInput: string;
 	onSearchChange: (event: React.ChangeEvent<HTMLInputElement>) => void;
 	hasActiveQuery: boolean;
+	// The search the list is showing, which trails `searchInput` while typing.
+	searchQuery: string;
 	onClearSearch: () => void;
 	filterBarGroups: string[];
 	activeGroups: string[];
@@ -27,6 +40,7 @@ export function FilterHeader({
 	searchInput,
 	onSearchChange,
 	hasActiveQuery,
+	searchQuery,
 	onClearSearch,
 	filterBarGroups,
 	activeGroups,
@@ -99,6 +113,15 @@ export function FilterHeader({
 						);
 					})}
 				</div>
+
+				<a
+					href={buildMarkdownHref(searchQuery, activeGroups)}
+					target="_blank"
+					rel="noopener noreferrer"
+					className="decoration-masterwork/90 hover:text-masterwork ml-auto shrink-0 text-xs whitespace-nowrap text-white/70 underline underline-offset-2 transition-all hover:underline-offset-4"
+				>
+					Open as Markdown
+				</a>
 			</div>
 
 			<div className="mt-4 lg:hidden">
