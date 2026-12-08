@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-12-01T18:08:43.694Z",
+	"generatedAt": "2026-12-08T18:06:24.812Z",
 	"sheetId": "1JM-0SlxVDAi-C6rGVlLxa-J1WGewEeL8Qvq4htWZHhY",
 	"tabIds": {
 		"Status": 346832350,
@@ -39,17 +39,12 @@
 				"Shopping List",
 				"2026-08-19",
 				"updated",
-				"Taking a break to work on damage rotations."
+				"Mostly done, doing exotic armor soon."
 			],
 			[
 				"Archetypes",
 				"2026-07-20",
 				"updated"
-			],
-			[
-				"Experimental",
-				"2024-09-09",
-				"future"
 			],
 			[
 				"Autos",
@@ -162,11 +157,6 @@
 				"future"
 			],
 			[
-				"Builds",
-				"pre-TFS",
-				"future"
-			],
-			[
 				"Perks",
 				"2026-08-27",
 				"updated"
@@ -204,17 +194,7 @@
 			[
 				"Encounters",
 				"2026-01-12",
-				"in progress"
-			],
-			[
-				"Transitions",
-				"TBA",
-				"in progress"
-			],
-			[
-				"Raid Mods",
-				"TBA",
-				"in progress"
+				"updated"
 			],
 			[
 				"Note: perks are ordered from top to bottom in order of endgame applicability and aren't necessarily directly associated with their corresponding perk in the other column (i.e. top+top perk). Also, S tier is individual to each tier list (S tier glaive =/= S tier sniper in overall viability)."

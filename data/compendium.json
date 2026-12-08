@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-12-01T18:08:54.522Z",
+	"generatedAt": "2026-12-08T18:06:37.401Z",
 	"entries": [
 		{
 			"id": "ddc:accelerated-heatsink:5:0",
@@ -212,7 +212,7 @@
 			"alternateDescriptions": [
 				{
 					"sourceId": "ddc",
-					"text": "Scoring hits against Non-Matching Combatant Shields or Barrier Champion Shields grants a stacking Shield Damage Buff.\nShield Damage Buff scales up to 50% ↑70% at 15 stacks, with each Weapon Archetype granting different stacks per hit.\nBuff is removed upon hitting a Matching Shield or an Unshielded Combatant.\n\nDamage Buff per Hit | Stacking Behavior | Weapon Archetypes\n10% ↑14% | x3 Stacks or 5 Hits to Max | Auto Rifles, Machine Guns, Pulse Rifles, Trace Rifles\nFusion Rifles.\n10% ↑14% per hit, up to 50% ↑69.5%:  22% ↑31% per hit, up to 44.5% ↑61.5%: Linear Fusion Rifles.\n25% ↑34.5% per hit, up to 50% ↑69.5%: Bows, Glaives, Hand Cannons, and Scout Rifles.",
+					"text": "Scoring hits against Non-Matching Combatant Shields or Barrier Champion Shields grants a stacking Shield Damage Buff.\nShield Damage Buff scales up to 50% ↑70% at 15 stacks, with each Weapon Archetype granting different stacks per hit.\nBuff is removed upon hitting a Matching Shield or an Unshielded Combatant.\n\nDamage Buff per Hit | Stacking Behavior | Weapon Archetypes\n10% ↑14% | 5 Hits to Max | Auto Rifles, Fusion Rifles, Machine Guns, Pulse Rifles, Sidearm, Shotgun, SMG, Trace Rifles\n25% ↑35% | 2 Hits to Max | Bow, Glaive, Hand Cannon, Linear Fusion Rifle, Scout Rifle, Sniper Rifle, Sword",
 					"descriptionSegments": [
 						{
 							"source": {
@@ -221,7 +221,7 @@
 								"column": 2
 							},
 							"start": 0,
-							"length": 661
+							"length": 596
 						}
 					],
 					"annotations": [
@@ -338,151 +338,74 @@
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:424:424",
-							"start": 424,
-							"end": 436,
+							"keywordId": "sheet-color:Weapon Perks:7:2:411:411",
+							"start": 411,
+							"end": 424,
+							"text": "Fusion Rifles",
+							"color": "rgb(99, 210, 117)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:7:2:426:426",
+							"start": 426,
+							"end": 438,
 							"text": "Machine Guns",
 							"color": "rgb(164, 129, 225)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:452:452",
-							"start": 452,
-							"end": 465,
+							"keywordId": "sheet-color:Weapon Perks:7:2:463:463",
+							"start": 463,
+							"end": 470,
+							"text": "Shotgun",
+							"color": "rgb(99, 210, 117)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:7:2:477:477",
+							"start": 477,
+							"end": 490,
 							"text": "Trace Rifles\n",
-							"color": "rgb(147, 196, 125)"
+							"color": "rgb(99, 210, 117)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:465:465",
-							"start": 465,
-							"end": 478,
-							"text": "Fusion Rifles",
-							"color": "rgb(147, 196, 125)"
+							"keywordId": "sheet-color:Weapon Perks:7:2:490:490",
+							"start": 490,
+							"end": 494,
+							"text": "25% ",
+							"color": "rgb(164, 194, 244)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:480:480",
-							"start": 480,
-							"end": 484,
-							"text": "10% ",
-							"color": "rgb(213, 166, 189)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:484:484",
-							"start": 484,
-							"end": 488,
-							"text": "↑14%",
+							"keywordId": "sheet-color:Weapon Perks:7:2:494:494",
+							"start": 494,
+							"end": 498,
+							"text": "↑35%",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:488:488",
-							"start": 488,
-							"end": 508,
-							"text": " per hit, up to 50% ",
-							"color": "rgb(213, 166, 189)"
+							"keywordId": "sheet-color:Weapon Perks:7:2:522:522",
+							"start": 522,
+							"end": 528,
+							"text": "Glaive",
+							"color": "rgb(99, 210, 117)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:508:508",
-							"start": 508,
-							"end": 514,
-							"text": "↑69.5%",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:514:514",
-							"start": 514,
-							"end": 515,
-							"text": ":",
-							"color": "rgb(213, 166, 189)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:516:516",
-							"start": 516,
-							"end": 517,
-							"text": " ",
-							"color": "rgb(213, 166, 189)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:517:517",
-							"start": 517,
-							"end": 521,
-							"text": "22% ",
-							"color": "rgb(213, 166, 189)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:521:521",
-							"start": 521,
-							"end": 525,
-							"text": "↑31%",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:525:525",
-							"start": 525,
-							"end": 547,
-							"text": " per hit, up to 44.5% ",
-							"color": "rgb(213, 166, 189)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:547:547",
-							"start": 547,
-							"end": 553,
-							"text": "↑61.5%",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:553:553",
-							"start": 553,
-							"end": 554,
-							"text": ":",
-							"color": "rgb(213, 166, 189)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:555:555",
-							"start": 555,
-							"end": 575,
-							"text": "Linear Fusion Rifles",
+							"keywordId": "sheet-color:Weapon Perks:7:2:543:543",
+							"start": 543,
+							"end": 562,
+							"text": "Linear Fusion Rifle",
 							"color": "rgb(164, 129, 225)"
 						},
 						{
 							"keywordId": "sheet-color:Weapon Perks:7:2:577:577",
 							"start": 577,
-							"end": 581,
-							"text": "25% ",
-							"color": "rgb(213, 166, 189)"
+							"end": 589,
+							"text": "Sniper Rifle",
+							"color": "rgb(99, 210, 117)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:581:581",
-							"start": 581,
-							"end": 587,
-							"text": "↑34.5%",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:587:587",
-							"start": 587,
-							"end": 607,
-							"text": " per hit, up to 50% ",
-							"color": "rgb(213, 166, 189)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:607:607",
-							"start": 607,
-							"end": 613,
-							"text": "↑69.5%",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:613:613",
-							"start": 613,
-							"end": 614,
-							"text": ":",
-							"color": "rgb(213, 166, 189)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:7:2:621:621",
-							"start": 621,
-							"end": 628,
-							"text": "Glaives",
-							"color": "rgb(147, 196, 125)"
+							"keywordId": "sheet-color:Weapon Perks:7:2:591:591",
+							"start": 591,
+							"end": 596,
+							"text": "Sword",
+							"color": "rgb(164, 129, 225)"
 						}
 					]
 				}
@@ -11263,7 +11186,7 @@
 			"alternateDescriptions": [
 				{
 					"sourceId": "ddc",
-					"text": "Grants up to +20 ↑+22 Range, +50 ↑+55 Handling, 0.8x Handling Duration Multiplier, and -10% ↑-11% Accuracy Cone Size, and -10% ↑-11% Hipfire Accuracy Cone Size at 0% Heat.\nPerk strength decreases in steps of 10% for every 10% Heat generated, providing NO EFFECT at 50% Heat.\n\nSpecial Weapons receive halved benefits.",
+					"text": "Grants up to +20 ↑+22 Range, +50 ↑+55 Handling, 0.8x Handling Duration Multiplier, and -10% ↑-11% Accuracy Cone Size, and -10% ↑-11% Accuracy Cone Growth at 0% Heat.\nPerk strength decreases as Heat is generated, providing NO EFFECT beyond 50% Heat.\n0% = 1x | 10% = 1x | 15% = 0.76x | 20% = 0.723x | 25% = 0.686x | 30% = 0.648x | 35% = 0.611x | 40% = 0.574x | 45% = 0.537x | 49% = 0.5x\n\nSpecial Weapons receive halved benefits.",
 					"descriptionSegments": [
 						{
 							"source": {
@@ -11272,7 +11195,7 @@
 								"column": 2
 							},
 							"start": 0,
-							"length": 316
+							"length": 426
 						}
 					],
 					"annotations": [
@@ -11305,44 +11228,121 @@
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:62:2:163:163",
-							"start": 163,
-							"end": 170,
+							"keywordId": "sheet-color:Weapon Perks:62:2:157:157",
+							"start": 157,
+							"end": 164,
 							"text": "0% Heat",
 							"color": "rgb(252, 229, 205)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:62:2:186:186",
-							"start": 186,
-							"end": 195,
+							"keywordId": "sheet-color:Weapon Perks:62:2:180:180",
+							"start": 180,
+							"end": 189,
 							"text": "decreases",
 							"color": "rgb(246, 178, 107)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:62:2:222:222",
-							"start": 222,
-							"end": 230,
-							"text": "10% Heat",
+							"keywordId": "sheet-color:Weapon Perks:62:2:193:193",
+							"start": 193,
+							"end": 197,
+							"text": "Heat",
 							"color": "rgb(224, 162, 97)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:62:2:252:252",
-							"start": 252,
-							"end": 261,
+							"keywordId": "sheet-color:Weapon Perks:62:2:222:222",
+							"start": 222,
+							"end": 231,
 							"text": "NO EFFECT",
 							"color": "rgb(224, 102, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:62:2:265:265",
-							"start": 265,
-							"end": 273,
+							"keywordId": "sheet-color:Weapon Perks:62:2:239:239",
+							"start": 239,
+							"end": 247,
 							"text": "50% Heat",
 							"color": "rgb(255, 153, 0)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:62:2:276:276",
-							"start": 276,
-							"end": 316,
+							"keywordId": "sheet-color:Weapon Perks:62:2:249:249",
+							"start": 249,
+							"end": 251,
+							"text": "0%",
+							"color": "rgb(224, 162, 97)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:62:2:259:259",
+							"start": 259,
+							"end": 262,
+							"text": "10%",
+							"color": "rgb(224, 162, 97)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:62:2:270:270",
+							"start": 270,
+							"end": 273,
+							"text": "15%",
+							"color": "rgb(224, 162, 97)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:62:2:284:284",
+							"start": 284,
+							"end": 287,
+							"text": "20%",
+							"color": "rgb(224, 162, 97)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:62:2:299:299",
+							"start": 299,
+							"end": 302,
+							"text": "25%",
+							"color": "rgb(224, 162, 97)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:62:2:314:314",
+							"start": 314,
+							"end": 317,
+							"text": "30%",
+							"color": "rgb(224, 162, 97)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:62:2:329:329",
+							"start": 329,
+							"end": 332,
+							"text": "35%",
+							"color": "rgb(224, 162, 97)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:62:2:344:344",
+							"start": 344,
+							"end": 347,
+							"text": "40%",
+							"color": "rgb(224, 162, 97)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:62:2:359:359",
+							"start": 359,
+							"end": 362,
+							"text": "45%",
+							"color": "rgb(224, 162, 97)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:62:2:362:362",
+							"start": 362,
+							"end": 363,
+							"text": " ",
+							"color": "rgb(246, 178, 107)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:62:2:374:374",
+							"start": 374,
+							"end": 377,
+							"text": "49%",
+							"color": "rgb(224, 162, 97)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:62:2:386:386",
+							"start": 386,
+							"end": 426,
 							"text": "Special Weapons receive halved benefits.",
 							"color": "rgb(147, 196, 125)"
 						}
@@ -15240,7 +15240,7 @@
 			"alternateDescriptions": [
 				{
 					"sourceId": "ddc",
-					"text": "Upon scoring a hit:\nGrants stacks of Enlightened Action for 2 seconds, up to a maximum of 12 stacks.\nEnlightened Action grants +4.2 Handling, 0.95x Handling Duration Multipliers, and +4.2 Reload Speed per stack.\nScales up to +50 Handling and +50 Reload Speed at 12 stacks.\n\nHand Cannon hits grant 3 stacks. Bow hits grant ? stacks.\nAutomatic Weapons grant 1 stack per hit.",
+					"text": "Upon scoring a hit:\nGrants stacks of Enlightened Action for 2 seconds, up to a maximum of 12 stacks.\n\nEnlightened Action grants +4.2 Handling, 0.95x Handling Duration Multipliers, and +4.2 Reload Speed per stack.\nGrants up to +50 Handling and +50 Reload Speed at 12 stacks.\n\nStacking per Weapon Archetype:\n1 Stack x Hit = Auto Rifle, SMG, Machine Gun, Trace Rifle, Fusion Rifle.\n2 Stacks x Hit = Pulse Rifle, Sidearm\n3 Stacks x Hit = Bow, Glaive, Grenade Launcher, Hand Cannon, Linear Fusion Rifle, Rocket Launcher, Sniper Rifle, Shotgun",
 					"descriptionSegments": [
 						{
 							"source": {
@@ -15249,7 +15249,7 @@
 								"column": 2
 							},
 							"start": 0,
-							"length": 372
+							"length": 537
 						}
 					],
 					"annotations": [
@@ -15261,16 +15261,107 @@
 						},
 						{
 							"keywordId": "enlightened-action",
-							"start": 101,
-							"end": 119,
+							"start": 102,
+							"end": 120,
 							"text": "Enlightened Action"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:85:2:245:245",
-							"start": 245,
-							"end": 246,
+							"keywordId": "sheet-color:Weapon Perks:85:2:246:246",
+							"start": 246,
+							"end": 247,
 							"text": " ",
 							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:85:2:275:275",
+							"start": 275,
+							"end": 284,
+							"text": "Stacking ",
+							"color": "rgb(162, 196, 201)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:85:2:306:306",
+							"start": 306,
+							"end": 319,
+							"text": "1 Stack x Hit",
+							"color": "rgb(162, 196, 201)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:85:2:339:339",
+							"start": 339,
+							"end": 350,
+							"text": "Machine Gun",
+							"color": "rgb(164, 129, 225)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:85:2:352:352",
+							"start": 352,
+							"end": 363,
+							"text": "Trace Rifle",
+							"color": "rgb(99, 210, 117)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:85:2:365:365",
+							"start": 365,
+							"end": 377,
+							"text": "Fusion Rifle",
+							"color": "rgb(99, 210, 117)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:85:2:379:379",
+							"start": 379,
+							"end": 393,
+							"text": "2 Stacks x Hit",
+							"color": "rgb(162, 196, 201)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:85:2:417:417",
+							"start": 417,
+							"end": 431,
+							"text": "3 Stacks x Hit",
+							"color": "rgb(162, 196, 201)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:85:2:439:439",
+							"start": 439,
+							"end": 445,
+							"text": "Glaive",
+							"color": "rgb(99, 210, 117)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:85:2:447:447",
+							"start": 447,
+							"end": 463,
+							"text": "Grenade Launcher",
+							"color": "rgb(164, 129, 225)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:85:2:478:478",
+							"start": 478,
+							"end": 497,
+							"text": "Linear Fusion Rifle",
+							"color": "rgb(164, 129, 225)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:85:2:499:499",
+							"start": 499,
+							"end": 514,
+							"text": "Rocket Launcher",
+							"color": "rgb(164, 129, 225)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:85:2:516:516",
+							"start": 516,
+							"end": 528,
+							"text": "Sniper Rifle",
+							"color": "rgb(99, 210, 117)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:85:2:530:530",
+							"start": 530,
+							"end": 537,
+							"text": "Shotgun",
+							"color": "rgb(99, 210, 117)"
 						}
 					]
 				}
@@ -16488,7 +16579,7 @@
 			"alternateDescriptions": [
 				{
 					"sourceId": "ddc",
-					"text": "On Weapon Kill:\nGrants Reload Speed and Reload Duration Multiplier per stack for 3.5 seconds, up to a maximum of 5 stacks.\nBuff persist through stow.\n\n+8 ↑+13 | +50 ↑+55 | +60 ↑+65 | +75 ↑+85 | +100 ↑+100 Reload Speed.\n0.975x | 0.9x | 0.87x | 0.84x | 0.8x Reload Duration Multiplier.",
+					"text": "On Weapon Kill:\nGrants Reload Speed and Reload Duration Multiplier per stack for 3.5 seconds, up to a maximum of 5 stacks.\nBuff persist through stow.\n\n+10 ↑+15 | +50 ↑+55 | +63 ↑+65 | +79 ↑+85 | +100 ↑+100 Reload Speed.\n0.975x | 0.9x | 0.87x | 0.84x | 0.8x Reload Duration Multiplier.",
 					"descriptionSegments": [
 						{
 							"source": {
@@ -16497,42 +16588,42 @@
 								"column": 2
 							},
 							"start": 0,
-							"length": 283
+							"length": 284
 						}
 					],
 					"annotations": [
 						{
-							"keywordId": "sheet-color:Weapon Perks:93:2:154:154",
-							"start": 154,
-							"end": 159,
-							"text": "↑+13 ",
+							"keywordId": "sheet-color:Weapon Perks:93:2:155:155",
+							"start": 155,
+							"end": 160,
+							"text": "↑+15 ",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:93:2:165:165",
-							"start": 165,
-							"end": 169,
+							"keywordId": "sheet-color:Weapon Perks:93:2:166:166",
+							"start": 166,
+							"end": 170,
 							"text": "↑+55",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:93:2:176:176",
-							"start": 176,
-							"end": 180,
+							"keywordId": "sheet-color:Weapon Perks:93:2:177:177",
+							"start": 177,
+							"end": 181,
 							"text": "↑+65",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:93:2:187:187",
-							"start": 187,
-							"end": 191,
+							"keywordId": "sheet-color:Weapon Perks:93:2:188:188",
+							"start": 188,
+							"end": 192,
 							"text": "↑+85",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:93:2:199:199",
-							"start": 199,
-							"end": 204,
+							"keywordId": "sheet-color:Weapon Perks:93:2:200:200",
+							"start": 200,
+							"end": 205,
 							"text": "↑+100",
 							"color": "rgb(255, 217, 102)"
 						}
@@ -25092,7 +25183,7 @@
 			"alternateDescriptions": [
 				{
 					"sourceId": "ddc",
-					"text": "Passively grants +10 Reload Speed.\n\nUpon finishing a reload within 10 seconds of a Weapon Kill:\n40% Increased damage for (2 x Kills) +2 ↑+3 seconds, up to a maximum of 17 seconds by scoring 7 Kills.\n\nFinishing a reload within 10 seconds of the last Weapon Kill extends the buff duration by (2 x Kills) + 2 ↑+3 seconds to the timer, up to 20 seconds.\nKill counter persists through stows. Kill counter is reset upon finishing a reload. \nDuration extension can be triggered multiple times for +2 ↑+3 second extensions as long as the reload finishes within 10 seconds of the last kill.",
+					"text": "Passively grants +10 Reload Speed.\n\nUpon finishing a reload within 10 seconds of a Weapon Kill:\n40% Increased damage for (2 x Kills) +2 ↑+3 seconds, up to a maximum of 17 seconds by scoring 7 Kills.\n\nFinishing a reload within 10 seconds of the last Weapon Kill extends the buff duration by (2 x Kills) + 2 ↑+3 seconds to the timer, up to 20 seconds.\nKill Counter is reset upon initially triggering Mega Kill Clip or extending its effect.\n\nKill-Reload condition persists through stow, with the kill counter being reset. \nDuration extension can be triggered multiple times for +2 ↑+3 second extensions as long as the reload finishes within 10 seconds of the last kill.",
 					"descriptionSegments": [
 						{
 							"source": {
@@ -25101,7 +25192,7 @@
 								"column": 2
 							},
 							"start": 0,
-							"length": 581
+							"length": 666
 						}
 					],
 					"annotations": [
@@ -25120,9 +25211,15 @@
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:146:2:493:493",
-							"start": 493,
-							"end": 496,
+							"keywordId": "mega-kill-clip",
+							"start": 398,
+							"end": 412,
+							"text": "Mega Kill Clip"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:146:2:578:578",
+							"start": 578,
+							"end": 581,
 							"text": "↑+3",
 							"color": "rgb(255, 217, 102)"
 						}
@@ -57684,7 +57781,7 @@
 				"column": 0
 			},
 			"title": "Nail, Meet Hammer",
-			"description": "Passively grants 8% increased damage towards Combatant Shields.\n\nUpon breaking a Combatant Shield:\nPrimary and Power Weapons grant 6% ↑8% Special Ammo Progress.\nSpecial Weapons grant 6% ↑8% Heavy Ammo Progress.",
+			"description": "Passively grants 10% increased damage towards Combatant Shields.\n\nUpon breaking a Combatant Shield:\nPrimary and Power Weapons grant 6% ↑8% Special Ammo Progress.\nSpecial Weapons grant 6% ↑8% Heavy Ammo Progress.",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -57693,7 +57790,7 @@
 						"column": 2
 					},
 					"start": 0,
-					"length": 210
+					"length": 211
 				}
 			],
 			"officialDescription": "This weapon is more effective against combatant shields. Destroying a shield with this weapon grants bonus Special ammo progress if it uses Primary or Heavy ammo, or Heavy ammo progress if it uses Special ammo.",
@@ -57721,140 +57818,140 @@
 				{
 					"keywordId": "sheet-color:Weapon Perks:404:2:17:17",
 					"start": 17,
-					"end": 62,
-					"text": "8% increased damage towards Combatant Shields",
+					"end": 63,
+					"text": "10% increased damage towards Combatant Shields",
 					"color": "rgb(164, 194, 244)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:62:62",
-					"start": 62,
-					"end": 64,
+					"keywordId": "sheet-color:Weapon Perks:404:2:63:63",
+					"start": 63,
+					"end": 65,
 					"text": ".\n",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:65:65",
-					"start": 65,
-					"end": 70,
+					"keywordId": "sheet-color:Weapon Perks:404:2:66:66",
+					"start": 66,
+					"end": 71,
 					"text": "Upon ",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:70:70",
-					"start": 70,
-					"end": 79,
+					"keywordId": "sheet-color:Weapon Perks:404:2:71:71",
+					"start": 71,
+					"end": 80,
 					"text": "breaking ",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:79:79",
-					"start": 79,
-					"end": 81,
+					"keywordId": "sheet-color:Weapon Perks:404:2:80:80",
+					"start": 80,
+					"end": 82,
 					"text": "a ",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:81:81",
-					"start": 81,
-					"end": 97,
+					"keywordId": "sheet-color:Weapon Perks:404:2:82:82",
+					"start": 82,
+					"end": 98,
 					"text": "Combatant Shield",
 					"color": "rgb(164, 194, 244)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:97:97",
-					"start": 97,
-					"end": 99,
+					"keywordId": "sheet-color:Weapon Perks:404:2:98:98",
+					"start": 98,
+					"end": 100,
 					"text": ":\n",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:99:99",
-					"start": 99,
-					"end": 107,
+					"keywordId": "sheet-color:Weapon Perks:404:2:100:100",
+					"start": 100,
+					"end": 108,
 					"text": "Primary ",
 					"color": "rgb(153, 153, 153)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:107:107",
-					"start": 107,
-					"end": 111,
+					"keywordId": "sheet-color:Weapon Perks:404:2:108:108",
+					"start": 108,
+					"end": 112,
 					"text": "and ",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:111:111",
-					"start": 111,
-					"end": 117,
+					"keywordId": "sheet-color:Weapon Perks:404:2:112:112",
+					"start": 112,
+					"end": 118,
 					"text": "Power ",
 					"color": "rgb(164, 129, 225)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:117:117",
-					"start": 117,
-					"end": 131,
+					"keywordId": "sheet-color:Weapon Perks:404:2:118:118",
+					"start": 118,
+					"end": 132,
 					"text": "Weapons grant ",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:131:131",
-					"start": 131,
-					"end": 134,
+					"keywordId": "sheet-color:Weapon Perks:404:2:132:132",
+					"start": 132,
+					"end": 135,
 					"text": "6% ",
 					"color": "rgb(99, 210, 117)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:134:134",
-					"start": 134,
-					"end": 137,
+					"keywordId": "sheet-color:Weapon Perks:404:2:135:135",
+					"start": 135,
+					"end": 138,
 					"text": "↑8%",
 					"color": "rgb(255, 217, 102)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:137:137",
-					"start": 137,
-					"end": 159,
+					"keywordId": "sheet-color:Weapon Perks:404:2:138:138",
+					"start": 138,
+					"end": 160,
 					"text": " Special Ammo Progress",
 					"color": "rgb(99, 210, 117)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:161:161",
-					"start": 161,
-					"end": 177,
+					"keywordId": "sheet-color:Weapon Perks:404:2:162:162",
+					"start": 162,
+					"end": 178,
 					"text": "Special Weapons ",
 					"color": "rgb(99, 210, 117)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:182:182",
-					"start": 182,
-					"end": 183,
+					"keywordId": "sheet-color:Weapon Perks:404:2:183:183",
+					"start": 183,
+					"end": 184,
 					"text": " ",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:183:183",
-					"start": 183,
-					"end": 186,
+					"keywordId": "sheet-color:Weapon Perks:404:2:184:184",
+					"start": 184,
+					"end": 187,
 					"text": "6% ",
 					"color": "rgb(164, 129, 225)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:186:186",
-					"start": 186,
-					"end": 189,
+					"keywordId": "sheet-color:Weapon Perks:404:2:187:187",
+					"start": 187,
+					"end": 190,
 					"text": "↑8%",
 					"color": "rgb(255, 217, 102)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:189:189",
-					"start": 189,
-					"end": 209,
+					"keywordId": "sheet-color:Weapon Perks:404:2:190:190",
+					"start": 190,
+					"end": 210,
 					"text": " Heavy Ammo Progress",
 					"color": "rgb(164, 129, 225)"
 				},
 				{
-					"keywordId": "sheet-color:Weapon Perks:404:2:209:209",
-					"start": 209,
-					"end": 210,
+					"keywordId": "sheet-color:Weapon Perks:404:2:210:210",
+					"start": 210,
+					"end": 211,
 					"text": ".",
 					"color": "rgb(204, 204, 204)"
 				}
@@ -63562,7 +63659,7 @@
 			"alternateDescriptions": [
 				{
 					"sourceId": "ddc",
-					"text": "Dealing damage or scoring kills increments a Damage based counter towards stat bonuses.\n100% Counter is displayed as x5 Willing Vessel. Counter constantly decreases by 2.2% every 0.5 seconds.\n\nVisual Buff Stacks to Damage Thresholds:\nAuto: ? | ? | ? | ? | ?\nBow: ~180 | ~750 | ? | ? | ?\nSidearm: ? | ? | ? | ? | ?\nSMG : ? | ? | ? | ? | ?\nFusion Rifle: ? | ? | ? | ? | ?\nGlaive: ? | ? | ? | ? | ?\nGL: I | don't | think | so | lmao\nLFR: ~380 | ~1750 | ~3450 | ~4150 | ~6200\nMG: ~385 | ? | ? | ? | ?\nSword: ? | ? | ? | ? | ?\n\nGrants a continuously increasing Stability, Handling, Reload Speed, and Charge Rate stat bonus as more damage/kills are scored.\nStat Bonuses (at the start of the stack):\nx1 = +? Stability, +? Handling, +2? Reload Speed, 0.?x Draw/Charge Time Multiplier, and +20 Charge Rate\nx2 = +? Stability, +? Handling, +5 Reload Speed, 0.?x Draw/Charge Time Multiplier, and +40 Charge Rate\nx3 = +? Stability, +? Handling, +10 Reload Speed, 0.?x Draw/Charge Time Multiplier, and +50 Charge Rate\nx4 = +? Stability, +? Handling, +25 Reload Speed, 0.?x Draw/Charge Time Multiplier, and +70 Charge Rate\nx5 = +30 ↑+35 Stability, +30 ↑+35 Handling, +30 ↑+35 Reload Speed, 0.85x ↑0.8x Draw/Charge Time Multiplier, and +60 ↑+65 Charge Rate\n\nThis is basically Target Lock's S Curve mixed with Field-Tested on top of being actually damage based, so it is much harder to test, sorry!",
+					"text": "Dealing damage or scoring kills increments a 90-point counter that grants various stat bonuses.\nReaching the 72 point threshold displays as x5 Willing Vessel and maximizes the stat bonuses.\nCounter constantly decays at a rate of -1 point every 0.5 seconds (-2/s), fully emptying after 45 seconds. \nReaching 90 points allows a grace period of 9 seconds before decaying under x5.\n\nPrimary/Special Weapon Kills grant +3 [+30] Points. Heavy Weapon Kills grant +12 [+30] Points.\nx1 = >4.5 points | x2 = 18 points | x3 = 36 points | x4 = 54 points | x5 = 72 points.\nGrants +1 Point for every 35 Primary | 45 Special | 65 Heavy damage dealt. Ignores Power Level Delta.\nCounter Progress for Kills and Damage are both increased by 50% while an ally is within 15 meters, and by 100% while 2+ allies are within 15 meters.\n\nWilling Vessel:\nScales up to +30 ↑+35 Stability, +30 ↑+35 Handling, +30 ↑+35 Reload Speed, 0.85x ↑0.8x Draw/Charge Time Multiplier, and +60 ↑+65 Charge Rate at x5 stacks (72 Points).\n\nWilling Vessel x1 = Up to +6 ↑+7 Stability, Handling, Reload Speed, 0.97x ↑0.96x Draw/Charge Time Multiplier, and +12 ↑+13 Charge Time.\nWilling Vessel x2 = Up to +14 ↑+17 Stability, Handling, Reload Speed, 0.93x ↑0.91x Draw/Charge Time Multiplier, and +28 ↑+31Charge Time.\nWilling Vessel x3 = Up to +22 ↑+26 Stability, Handling, Reload Speed, 0.89x ↑0.85x Draw/Charge Time Multiplier, and +44 ↑+48 Charge Time.\nWilling Vessel x4 = Up to +30 ↑+35 Stability, Handling, Reload Speed, 0.85x ↑0.8x Draw/Charge Time Multiplier, and +60 ↑+65 Charge Time.",
 					"descriptionSegments": [
 						{
 							"source": {
@@ -63571,189 +63668,422 @@
 								"column": 2
 							},
 							"start": 0,
-							"length": 1381
+							"length": 1543
 						}
 					],
 					"annotations": [
 						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:117:117",
-							"start": 117,
-							"end": 120,
+							"keywordId": "sheet-color:Weapon Perks:439:2:45:45",
+							"start": 45,
+							"end": 61,
+							"text": "90-point counter",
+							"color": "rgb(93, 182, 158)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:109:109",
+							"start": 109,
+							"end": 127,
+							"text": "72 point threshold",
+							"color": "rgb(93, 182, 158)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:140:140",
+							"start": 140,
+							"end": 143,
 							"text": "x5 ",
 							"color": "rgb(93, 182, 158)"
 						},
 						{
 							"keywordId": "willing-vessel",
-							"start": 120,
-							"end": 134,
+							"start": 143,
+							"end": 157,
 							"text": "Willing Vessel"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:193:193",
-							"start": 193,
-							"end": 211,
-							"text": "Visual Buff Stacks",
-							"color": "rgb(137, 205, 209)"
+							"keywordId": "sheet-color:Weapon Perks:439:2:190:190",
+							"start": 190,
+							"end": 307,
+							"text": "Counter constantly decays at a rate of -1 point every 0.5 seconds (-2/s), fully emptying after 45 seconds. \nReaching ",
+							"color": "rgb(224, 102, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:234:234",
-							"start": 234,
-							"end": 238,
-							"text": "Auto",
-							"color": "rgb(99, 210, 117)"
+							"keywordId": "sheet-color:Weapon Perks:439:2:307:307",
+							"start": 307,
+							"end": 316,
+							"text": "90 points",
+							"color": "rgb(93, 182, 158)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:258:258",
-							"start": 258,
-							"end": 261,
-							"text": "Bow",
-							"color": "rgb(187, 165, 243)"
+							"keywordId": "sheet-color:Weapon Perks:439:2:316:316",
+							"start": 316,
+							"end": 374,
+							"text": " allows a grace period of 9 seconds before decaying under ",
+							"color": "rgb(224, 102, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:287:287",
-							"start": 287,
-							"end": 294,
-							"text": "Sidearm",
-							"color": "rgb(137, 205, 209)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:314:314",
-							"start": 314,
-							"end": 318,
-							"text": "SMG ",
-							"color": "rgb(99, 210, 117)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:338:338",
-							"start": 338,
-							"end": 350,
-							"text": "Fusion Rifle",
-							"color": "rgb(187, 165, 243)"
-						},
-						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:370:370",
-							"start": 370,
+							"keywordId": "sheet-color:Weapon Perks:439:2:374:374",
+							"start": 374,
 							"end": 376,
-							"text": "Glaive",
+							"text": "x5",
+							"color": "rgb(93, 182, 158)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:376:376",
+							"start": 376,
+							"end": 379,
+							"text": ".\n\n",
+							"color": "rgb(224, 102, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:379:379",
+							"start": 379,
+							"end": 386,
+							"text": "Primary",
+							"color": "rgb(153, 153, 153)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:387:387",
+							"start": 387,
+							"end": 394,
+							"text": "Special",
 							"color": "rgb(99, 210, 117)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:396:396",
-							"start": 396,
-							"end": 398,
-							"text": "GL",
-							"color": "rgb(137, 205, 209)"
+							"keywordId": "pattern:text-pve-damage",
+							"start": 414,
+							"end": 416,
+							"text": "+3",
+							"colorClass": "text-pve-damage"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:430:430",
-							"start": 430,
-							"end": 433,
-							"text": "LFR",
-							"color": "rgb(187, 165, 243)"
+							"keywordId": "pattern:text-pvp-damage",
+							"start": 417,
+							"end": 422,
+							"text": "[+30]",
+							"colorClass": "text-pvp-damage"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:472:472",
-							"start": 472,
-							"end": 474,
-							"text": "MG",
-							"color": "rgb(137, 205, 209)"
+							"keywordId": "sheet-color:Weapon Perks:439:2:423:423",
+							"start": 423,
+							"end": 429,
+							"text": "Points",
+							"color": "rgb(93, 182, 158)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:497:497",
-							"start": 497,
-							"end": 502,
-							"text": "Sword",
-							"color": "rgb(187, 165, 243)"
+							"keywordId": "sheet-color:Weapon Perks:439:2:431:431",
+							"start": 431,
+							"end": 449,
+							"text": "Heavy Weapon Kills",
+							"color": "rgb(164, 129, 225)"
 						},
 						{
-							"keywordId": "charge-rate",
-							"start": 595,
-							"end": 606,
-							"text": "Charge Rate"
+							"keywordId": "pattern:text-pve-damage",
+							"start": 456,
+							"end": 459,
+							"text": "+12",
+							"colorClass": "text-pve-damage"
 						},
 						{
-							"keywordId": "charge-rate",
-							"start": 785,
-							"end": 796,
-							"text": "Charge Rate"
+							"keywordId": "pattern:text-pvp-damage",
+							"start": 460,
+							"end": 465,
+							"text": "[+30]",
+							"colorClass": "text-pvp-damage"
 						},
 						{
-							"keywordId": "charge-rate",
-							"start": 888,
-							"end": 899,
-							"text": "Charge Rate"
+							"keywordId": "sheet-color:Weapon Perks:439:2:466:466",
+							"start": 466,
+							"end": 472,
+							"text": "Points",
+							"color": "rgb(93, 182, 158)"
 						},
 						{
-							"keywordId": "charge-rate",
-							"start": 992,
-							"end": 1003,
-							"text": "Charge Rate"
+							"keywordId": "sheet-color:Weapon Perks:439:2:474:474",
+							"start": 474,
+							"end": 560,
+							"text": "x1 = >4.5 points | x2 = 18 points | x3 = 36 points | x4 = 54 points | x5 = 72 points.\n",
+							"color": "rgb(93, 182, 158)"
 						},
 						{
-							"keywordId": "charge-rate",
-							"start": 1096,
-							"end": 1107,
-							"text": "Charge Rate"
+							"keywordId": "sheet-color:Weapon Perks:439:2:567:567",
+							"start": 567,
+							"end": 575,
+							"text": "+1 Point",
+							"color": "rgb(93, 182, 158)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:1117:1117",
-							"start": 1117,
-							"end": 1122,
+							"keywordId": "sheet-color:Weapon Perks:439:2:586:586",
+							"start": 586,
+							"end": 596,
+							"text": "35 Primary",
+							"color": "rgb(153, 153, 153)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:599:599",
+							"start": 599,
+							"end": 609,
+							"text": "45 Special",
+							"color": "rgb(99, 210, 117)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:612:612",
+							"start": 612,
+							"end": 620,
+							"text": "65 Heavy",
+							"color": "rgb(164, 129, 225)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:635:635",
+							"start": 635,
+							"end": 662,
+							"text": "Ignores Power Level Delta.\n",
+							"color": "rgb(224, 102, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:662:662",
+							"start": 662,
+							"end": 678,
+							"text": "Counter Progress",
+							"color": "rgb(93, 182, 158)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:709:709",
+							"start": 709,
+							"end": 719,
+							"text": "increased ",
+							"color": "rgb(182, 215, 168)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:722:722",
+							"start": 722,
+							"end": 725,
+							"text": "50%",
+							"color": "rgb(93, 182, 158)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:735:735",
+							"start": 735,
+							"end": 740,
+							"text": "ally ",
+							"color": "rgb(164, 194, 244)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:768:768",
+							"start": 768,
+							"end": 772,
+							"text": "100%",
+							"color": "rgb(93, 182, 158)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:779:779",
+							"start": 779,
+							"end": 788,
+							"text": "2+ allies",
+							"color": "rgb(164, 194, 244)"
+						},
+						{
+							"keywordId": "willing-vessel",
+							"start": 812,
+							"end": 826,
+							"text": "Willing Vessel"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:812:826",
+							"start": 826,
+							"end": 828,
+							"text": ":\n",
+							"color": "rgb(93, 182, 158)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:845:845",
+							"start": 845,
+							"end": 850,
 							"text": "↑+35 ",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:1137:1137",
-							"start": 1137,
-							"end": 1142,
+							"keywordId": "sheet-color:Weapon Perks:439:2:865:865",
+							"start": 865,
+							"end": 870,
 							"text": "↑+35 ",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:1156:1156",
-							"start": 1156,
-							"end": 1160,
+							"keywordId": "sheet-color:Weapon Perks:439:2:884:884",
+							"start": 884,
+							"end": 888,
 							"text": "↑+35",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:1181:1181",
-							"start": 1181,
-							"end": 1186,
+							"keywordId": "sheet-color:Weapon Perks:439:2:909:909",
+							"start": 909,
+							"end": 914,
 							"text": "↑0.8x",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:1224:1224",
-							"start": 1224,
-							"end": 1228,
+							"keywordId": "sheet-color:Weapon Perks:439:2:948:948",
+							"start": 948,
+							"end": 951,
+							"text": "+60",
+							"color": "rgb(164, 129, 225)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:952:952",
+							"start": 952,
+							"end": 956,
 							"text": "↑+65",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
 							"keywordId": "charge-rate",
-							"start": 1229,
-							"end": 1240,
+							"start": 957,
+							"end": 968,
 							"text": "Charge Rate"
 						},
 						{
-							"keywordId": "target-lock",
-							"start": 1260,
-							"end": 1271,
-							"text": "Target Lock"
+							"keywordId": "sheet-color:Weapon Perks:439:2:972:972",
+							"start": 972,
+							"end": 993,
+							"text": "x5 stacks (72 Points)",
+							"color": "rgb(93, 182, 158)"
 						},
 						{
-							"keywordId": "field-tested",
-							"start": 1293,
-							"end": 1305,
-							"text": "Field-Tested"
+							"keywordId": "willing-vessel",
+							"start": 996,
+							"end": 1010,
+							"text": "Willing Vessel"
 						},
 						{
-							"keywordId": "sheet-color:Weapon Perks:439:2:1322:1322",
-							"start": 1322,
-							"end": 1343,
-							"text": "actually damage based",
-							"color": "rgb(221, 126, 107)"
+							"keywordId": "sheet-color:Weapon Perks:439:2:996:1010",
+							"start": 1010,
+							"end": 1013,
+							"text": " x1",
+							"color": "rgb(93, 182, 158)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:1025:1025",
+							"start": 1025,
+							"end": 1028,
+							"text": "↑+7",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:1070:1070",
+							"start": 1070,
+							"end": 1076,
+							"text": "↑0.96x",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:1114:1114",
+							"start": 1114,
+							"end": 1118,
+							"text": "↑+13",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "willing-vessel",
+							"start": 1132,
+							"end": 1146,
+							"text": "Willing Vessel"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:1132:1146",
+							"start": 1146,
+							"end": 1149,
+							"text": " x2",
+							"color": "rgb(93, 182, 158)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:1162:1162",
+							"start": 1162,
+							"end": 1166,
+							"text": "↑+17",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:1208:1208",
+							"start": 1208,
+							"end": 1214,
+							"text": "↑0.91x",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:1252:1252",
+							"start": 1252,
+							"end": 1256,
+							"text": "↑+31",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "willing-vessel",
+							"start": 1269,
+							"end": 1283,
+							"text": "Willing Vessel"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:1269:1283",
+							"start": 1283,
+							"end": 1286,
+							"text": " x3",
+							"color": "rgb(93, 182, 158)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:1299:1299",
+							"start": 1299,
+							"end": 1303,
+							"text": "↑+26",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:1345:1345",
+							"start": 1345,
+							"end": 1351,
+							"text": "↑0.85x",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:1389:1389",
+							"start": 1389,
+							"end": 1393,
+							"text": "↑+48",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "willing-vessel",
+							"start": 1407,
+							"end": 1421,
+							"text": "Willing Vessel"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:1407:1421",
+							"start": 1421,
+							"end": 1424,
+							"text": " x4",
+							"color": "rgb(93, 182, 158)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:1437:1437",
+							"start": 1437,
+							"end": 1441,
+							"text": "↑+35",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:1483:1483",
+							"start": 1483,
+							"end": 1488,
+							"text": "↑0.8x",
+							"color": "rgb(255, 217, 102)"
+						},
+						{
+							"keywordId": "sheet-color:Weapon Perks:439:2:1526:1526",
+							"start": 1526,
+							"end": 1530,
+							"text": "↑+65",
+							"color": "rgb(255, 217, 102)"
 						}
 					]
 				}
@@ -66321,7 +66651,7 @@
 				"column": 0
 			},
 			"title": "Cursed Fist",
-			"description": "Passively grants 50% Damage Resist against Cursed Thrall.\n\nOn Melee Kill:\nCauses the enemy to explode, dealing up to ? [?] Arc? Damage over a 6 meter radius.\nGlaive Melees also trigger it.\nIncurs a 0.5? second cooldown between triggers.",
+			"description": "Passively grants 50% Damage Resist against Cursed Thrall.\n\nOn Melee Kill:\nCauses the enemy to explode, dealing up to ? [?] Arc? Damage over a 6 meter radius.\nGlaive Melees also trigger it.",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -66330,7 +66660,7 @@
 						"column": 2
 					},
 					"start": 0,
-					"length": 236
+					"length": 188
 				}
 			],
 			"officialDescription": "Melee final blows trigger a Cursed Thrall explosion.",
@@ -66418,13 +66748,6 @@
 					"end": 171,
 					"text": "Glaive Melees",
 					"color": "rgb(137, 205, 209)"
-				},
-				{
-					"keywordId": "sheet-color:Armor Perks:18:2:212:189",
-					"start": 189,
-					"end": 236,
-					"text": "Incurs a 0.5? second cooldown between triggers.",
-					"color": "rgb(224, 102, 102)"
 				}
 			],
 			"officialAnnotations": [
@@ -66561,7 +66884,7 @@
 				"column": 0
 			},
 			"title": "Primary Survivor",
-			"description": "On Ally Death:\nGrants a stack of Primary Survivor for 7 seconds.\nSwapping to a Non-Primary Weapon removes all stacks.\n\nPrimary Survivor x2 is always active while solo.\n\nPrimary Survivor x1 | Primary Weapons are granted +? Handling, +? Reload Speed, +? Aim Assist, and ?% Flinch Resist.\nPrimary Survivor x2 | Primary Weapons are granted +100 Handling, +40 Reload Speed, +80 Aim Assist, 80% Flinch Resist, and -20% Spreadshot HC Pellet Spread.",
+			"description": "On Ally Death:\nGrants a stack of Primary Survivor for 7 seconds.\nSwapping to a Non-Primary Weapon removes all stacks.\n\nPrimary Survivor x2 is always active while solo.\n\nPrimary Survivor x1 | Primary Weapons are granted +25 Handling, +10 Reload Speed, +20 Aim Assist, 20% Flinch Resist, and -5% Spreadshot HC Pellet Spread.\nPrimary Survivor x2 | Primary Weapons are granted +100 Handling, +40 Reload Speed, +80 Aim Assist, 80% Flinch Resist, and -20% Spreadshot HC Pellet Spread.",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -66570,7 +66893,7 @@
 						"column": 2
 					},
 					"start": 0,
-					"length": 441
+					"length": 478
 				}
 			],
 			"officialDescription": "When an ally is defeated, Primary ammo weapons gain increased handling, reload speed, target acquisition, and reduced flinch. Bonus increases when multiple allies are dead at the same time or when you are running solo.",
@@ -66645,14 +66968,14 @@
 				},
 				{
 					"keywordId": "primary-survivor",
-					"start": 286,
-					"end": 302,
+					"start": 323,
+					"end": 339,
 					"text": "Primary Survivor"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:20:2:314:302",
-					"start": 302,
-					"end": 307,
+					"keywordId": "sheet-color:Armor Perks:20:2:351:339",
+					"start": 339,
+					"end": 344,
 					"text": " x2 |",
 					"color": "rgb(199, 160, 103)"
 				}
@@ -66990,7 +67313,7 @@
 				"column": 0
 			},
 			"title": "Bountiful Munitions",
-			"description": ">>DISABLED IN CRUCIBLE<<\n\nWhile Adrenal Rush is active:\nRank-and-File Combatant Kills grant +3% Special Ammo Progress.\nElite+ Combatants Kills grant +16% Special Ammo Progress.\nElite+ Taken Combatant Kills grant +24% Special Ammo Progress.\nGuardian Kills grant +?% Special Ammo Progress.\nBuff can be triggered by destroying \"destroyable entities\" as well as Constructs, granting +16% Special Ammo Progress.",
+			"description": ">>DISABLED IN CRUCIBLE<<\n\nWhile Adrenal Rush is active:\nRank-and-File Combatant Kills grant +6% Special Ammo Progress.\nElite+ Combatants Kills grant +16% Special Ammo Progress.\nElite+ Taken Combatant Kills grant +24% Special Ammo Progress.\nGuardian Kills grant +24% Special Ammo Progress.\n\nBuff can be triggered by destroying \"destroyable entities\" as well as Constructs, granting +16% Special Ammo Progress.",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -66999,7 +67322,7 @@
 						"column": 2
 					},
 					"start": 0,
-					"length": 406
+					"length": 408
 				}
 			],
 			"officialDescription": "While Adrenal Rush is active, final blows grant Special Ammo progress. Final Blows against powerful combatants, Guardians, and Taken grants additional progress.",
@@ -67050,7 +67373,7 @@
 					"keywordId": "sheet-color:Armor Perks:25:2:122:92",
 					"start": 92,
 					"end": 117,
-					"text": "+3% Special Ammo Progress",
+					"text": "+6% Special Ammo Progress",
 					"color": "rgb(99, 210, 117)"
 				},
 				{
@@ -67112,14 +67435,14 @@
 				{
 					"keywordId": "sheet-color:Armor Perks:25:2:291:261",
 					"start": 261,
-					"end": 286,
-					"text": "+?% Special Ammo Progress",
+					"end": 287,
+					"text": "+24% Special Ammo Progress",
 					"color": "rgb(99, 210, 117)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:25:2:409:379",
-					"start": 379,
-					"end": 405,
+					"keywordId": "sheet-color:Armor Perks:25:2:411:381",
+					"start": 381,
+					"end": 407,
 					"text": "+16% Special Ammo Progress",
 					"color": "rgb(99, 210, 117)"
 				}
@@ -68693,7 +69016,7 @@
 				"column": 0
 			},
 			"title": "Repurposed Charge",
-			"description": "Gaining, losing, or consuming Armor Charges restores 5? HP and grants stacks of Repurposed Charge.\n\nRepurposed Charge stacks are based on the amount of simultaneously(!) gained/lost/consumed Armor charges + 1.\nMaxes out at x7 with 6 Armor Charges simultaneously lost/spent through Kickstart or Finisher Mods.\n\nInitial Buff duration as well as Buff Extensions are equal to (3 seconds X Repurposed Charge Stacks gained/lost/consumed)\n Buff can be extended to a maximum of 30 seconds, maintaining the highest stack.\nExamples: Orb Pickups grant x2 (13% DR) for +6 seconds.\n Special Finisher will grant x4 (29.5% DR) for +12 seconds. Picking up an Orb afterwards will maintain x4 stacks and add +6 seconds.\n\nRepurposed Charge:\nGrant Damage Resist per Repurposed Charge stack, up to 35% [?%] DR at 7 stacks.\nx1 = 0% [0%] | x2 = 13.1% [?%] | x3 = 21% [?%] | x4 = 29.8% [?%] | x5 = 31% [?%] | x6 = 33% [?%] | x7 = 35% [?%]",
+			"description": "Gaining, losing, or consuming Armor Charges grants stacks of Repurposed Charge.\n\nRepurposed Charge stacks are based on the amount of simultaneously(!) gained/lost/consumed Armor charges + 1.\nMaxes out at x7 with 6 Armor Charges simultaneously lost/spent through Kickstart or Finisher Mods.\n\nInitial Buff duration as well as Buff Extensions are equal to (3 seconds X Repurposed Charge Stacks gained/lost/consumed)\n Buff can be extended to a maximum of 30 seconds, maintaining the highest stack.\nExamples: Orb Pickups grant x2 (13% DR) for +6 seconds.\n Special Finisher will grant x4 (29.5% DR) for +12 seconds. Picking up an Orb afterwards will maintain x4 stacks and add +6 seconds.\n\nRepurposed Charge:\nGrant Damage Resist per Repurposed Charge stack, up to 35% [?%] DR at 7 stacks.\nx1 = 0% [0%] | x2 = 13.1% [?%] | x3 = 21.5% [?%] | x4 = 29.8% [?%] | x5 = 31.5% [?%] | x6 = 33.25% [?%] | x7 = 35% [3%]",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -68702,7 +69025,7 @@
 						"column": 2
 					},
 					"start": 0,
-					"length": 914
+					"length": 902
 				}
 			],
 			"officialDescription": "Whenever you gain, lose, or spend an Armor Charge, heal and gain damage reduction for a short time.\n\nThis effect scales with the amount of Armor Charge gained, lost, or spent.",
@@ -68767,666 +69090,659 @@
 				{
 					"keywordId": "sheet-color:Armor Perks:37:2:73:44",
 					"start": 44,
-					"end": 59,
-					"text": "restores 5? HP ",
-					"color": "rgb(221, 126, 107)"
-				},
-				{
-					"keywordId": "sheet-color:Armor Perks:37:2:88:59",
-					"start": 59,
-					"end": 70,
-					"text": "and grants ",
+					"end": 51,
+					"text": "grants ",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:99:70",
-					"start": 70,
-					"end": 77,
+					"keywordId": "sheet-color:Armor Perks:37:2:80:51",
+					"start": 51,
+					"end": 58,
 					"text": "stacks ",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:106:77",
-					"start": 77,
-					"end": 80,
+					"keywordId": "sheet-color:Armor Perks:37:2:87:58",
+					"start": 58,
+					"end": 61,
 					"text": "of ",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
 					"keywordId": "repurposed-charge",
-					"start": 80,
-					"end": 97,
+					"start": 61,
+					"end": 78,
 					"text": "Repurposed Charge"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:126:97",
-					"start": 97,
-					"end": 100,
+					"keywordId": "sheet-color:Armor Perks:37:2:107:78",
+					"start": 78,
+					"end": 81,
 					"text": ".\n\n",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
 					"keywordId": "repurposed-charge",
-					"start": 100,
-					"end": 117,
+					"start": 81,
+					"end": 98,
 					"text": "Repurposed Charge"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:129:117",
-					"start": 117,
-					"end": 124,
+					"keywordId": "sheet-color:Armor Perks:37:2:110:98",
+					"start": 98,
+					"end": 105,
 					"text": " stacks",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:153:124",
-					"start": 124,
-					"end": 152,
+					"keywordId": "sheet-color:Armor Perks:37:2:134:105",
+					"start": 105,
+					"end": 133,
 					"text": " are based on the amount of ",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:181:152",
-					"start": 152,
-					"end": 169,
+					"keywordId": "sheet-color:Armor Perks:37:2:162:133",
+					"start": 133,
+					"end": 150,
 					"text": "simultaneously(!)",
 					"color": "rgb(255, 217, 102)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:198:169",
-					"start": 169,
-					"end": 170,
+					"keywordId": "sheet-color:Armor Perks:37:2:179:150",
+					"start": 150,
+					"end": 151,
 					"text": " ",
 					"color": "rgb(164, 129, 225)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:199:170",
-					"start": 170,
-					"end": 176,
+					"keywordId": "sheet-color:Armor Perks:37:2:180:151",
+					"start": 151,
+					"end": 157,
 					"text": "gained",
 					"color": "rgb(147, 196, 125)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:205:176",
-					"start": 176,
-					"end": 177,
+					"keywordId": "sheet-color:Armor Perks:37:2:186:157",
+					"start": 157,
+					"end": 158,
 					"text": "/",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:206:177",
-					"start": 177,
-					"end": 181,
+					"keywordId": "sheet-color:Armor Perks:37:2:187:158",
+					"start": 158,
+					"end": 162,
 					"text": "lost",
 					"color": "rgb(224, 102, 102)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:210:181",
-					"start": 181,
-					"end": 182,
+					"keywordId": "sheet-color:Armor Perks:37:2:191:162",
+					"start": 162,
+					"end": 163,
 					"text": "/",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:211:182",
-					"start": 182,
-					"end": 191,
+					"keywordId": "sheet-color:Armor Perks:37:2:192:163",
+					"start": 163,
+					"end": 172,
 					"text": "consumed ",
 					"color": "rgb(204, 174, 59)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:220:191",
-					"start": 191,
-					"end": 204,
+					"keywordId": "sheet-color:Armor Perks:37:2:201:172",
+					"start": 172,
+					"end": 185,
 					"text": "Armor charges",
 					"color": "rgb(164, 194, 244)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:233:204",
-					"start": 204,
-					"end": 210,
+					"keywordId": "sheet-color:Armor Perks:37:2:214:185",
+					"start": 185,
+					"end": 191,
 					"text": " + 1.\n",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:252:223",
-					"start": 223,
-					"end": 225,
+					"keywordId": "sheet-color:Armor Perks:37:2:233:204",
+					"start": 204,
+					"end": 206,
 					"text": "x7",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:260:231",
-					"start": 231,
-					"end": 246,
+					"keywordId": "sheet-color:Armor Perks:37:2:241:212",
+					"start": 212,
+					"end": 227,
 					"text": "6 Armor Charges",
 					"color": "rgb(164, 194, 244)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:291:262",
-					"start": 262,
-					"end": 266,
+					"keywordId": "sheet-color:Armor Perks:37:2:272:243",
+					"start": 243,
+					"end": 247,
 					"text": "lost",
 					"color": "rgb(224, 102, 102)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:296:267",
-					"start": 267,
-					"end": 272,
+					"keywordId": "sheet-color:Armor Perks:37:2:277:248",
+					"start": 248,
+					"end": 253,
 					"text": "spent",
 					"color": "rgb(199, 174, 59)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:301:272",
-					"start": 272,
-					"end": 281,
+					"keywordId": "sheet-color:Armor Perks:37:2:282:253",
+					"start": 253,
+					"end": 262,
 					"text": " through ",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
 					"keywordId": "kickstart",
-					"start": 281,
-					"end": 290,
+					"start": 262,
+					"end": 271,
 					"text": "Kickstart"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:310:290",
-					"start": 290,
-					"end": 291,
+					"keywordId": "sheet-color:Armor Perks:37:2:291:271",
+					"start": 271,
+					"end": 272,
 					"text": " ",
 					"color": "rgb(204, 174, 59)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:320:291",
-					"start": 291,
-					"end": 294,
+					"keywordId": "sheet-color:Armor Perks:37:2:301:272",
+					"start": 272,
+					"end": 275,
 					"text": "or ",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:323:294",
-					"start": 294,
-					"end": 303,
+					"keywordId": "sheet-color:Armor Perks:37:2:304:275",
+					"start": 275,
+					"end": 284,
 					"text": "Finisher ",
 					"color": "rgb(164, 194, 244)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:332:303",
-					"start": 303,
-					"end": 310,
+					"keywordId": "sheet-color:Armor Perks:37:2:313:284",
+					"start": 284,
+					"end": 291,
 					"text": "Mods.\n\n",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:339:310",
-					"start": 310,
-					"end": 331,
+					"keywordId": "sheet-color:Armor Perks:37:2:320:291",
+					"start": 291,
+					"end": 312,
 					"text": "Initial Buff duration",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:360:331",
-					"start": 331,
-					"end": 343,
+					"keywordId": "sheet-color:Armor Perks:37:2:341:312",
+					"start": 312,
+					"end": 324,
 					"text": " as well as ",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:372:343",
-					"start": 343,
-					"end": 358,
+					"keywordId": "sheet-color:Armor Perks:37:2:353:324",
+					"start": 324,
+					"end": 339,
 					"text": "Buff Extensions",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:387:358",
-					"start": 358,
-					"end": 385,
+					"keywordId": "sheet-color:Armor Perks:37:2:368:339",
+					"start": 339,
+					"end": 366,
 					"text": " are equal to (3 seconds X ",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
 					"keywordId": "repurposed-charge",
-					"start": 385,
-					"end": 402,
+					"start": 366,
+					"end": 383,
 					"text": "Repurposed Charge"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:414:402",
-					"start": 402,
-					"end": 410,
+					"keywordId": "sheet-color:Armor Perks:37:2:395:383",
+					"start": 383,
+					"end": 391,
 					"text": " Stacks ",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:439:410",
-					"start": 410,
-					"end": 416,
+					"keywordId": "sheet-color:Armor Perks:37:2:420:391",
+					"start": 391,
+					"end": 397,
 					"text": "gained",
 					"color": "rgb(147, 196, 125)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:445:416",
-					"start": 416,
-					"end": 417,
+					"keywordId": "sheet-color:Armor Perks:37:2:426:397",
+					"start": 397,
+					"end": 398,
 					"text": "/",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:446:417",
-					"start": 417,
-					"end": 421,
+					"keywordId": "sheet-color:Armor Perks:37:2:427:398",
+					"start": 398,
+					"end": 402,
 					"text": "lost",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:450:421",
-					"start": 421,
-					"end": 422,
+					"keywordId": "sheet-color:Armor Perks:37:2:431:402",
+					"start": 402,
+					"end": 403,
 					"text": "/",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:451:422",
-					"start": 422,
-					"end": 430,
+					"keywordId": "sheet-color:Armor Perks:37:2:432:403",
+					"start": 403,
+					"end": 411,
 					"text": "consumed",
 					"color": "rgb(204, 174, 59)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:459:430",
-					"start": 430,
-					"end": 433,
+					"keywordId": "sheet-color:Armor Perks:37:2:440:411",
+					"start": 411,
+					"end": 414,
 					"text": ")\n ",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:462:433",
-					"start": 433,
-					"end": 438,
+					"keywordId": "sheet-color:Armor Perks:37:2:443:414",
+					"start": 414,
+					"end": 419,
 					"text": "Buff ",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:467:438",
-					"start": 438,
-					"end": 498,
+					"keywordId": "sheet-color:Armor Perks:37:2:448:419",
+					"start": 419,
+					"end": 479,
 					"text": "can be extended to a maximum of 30 seconds, maintaining the ",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:527:498",
-					"start": 498,
-					"end": 511,
+					"keywordId": "sheet-color:Armor Perks:37:2:508:479",
+					"start": 479,
+					"end": 492,
 					"text": "highest stack",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:540:511",
-					"start": 511,
-					"end": 513,
+					"keywordId": "sheet-color:Armor Perks:37:2:521:492",
+					"start": 492,
+					"end": 494,
 					"text": ".\n",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:542:513",
-					"start": 513,
-					"end": 523,
+					"keywordId": "sheet-color:Armor Perks:37:2:523:494",
+					"start": 494,
+					"end": 504,
 					"text": "Examples: ",
 					"color": "rgb(255, 242, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:552:523",
-					"start": 523,
-					"end": 534,
+					"keywordId": "sheet-color:Armor Perks:37:2:533:504",
+					"start": 504,
+					"end": 515,
 					"text": "Orb Pickups",
 					"color": "rgb(255, 217, 102)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:563:534",
-					"start": 534,
-					"end": 541,
+					"keywordId": "sheet-color:Armor Perks:37:2:544:515",
+					"start": 515,
+					"end": 522,
 					"text": " grant ",
 					"color": "rgb(255, 242, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:570:541",
-					"start": 541,
-					"end": 543,
+					"keywordId": "sheet-color:Armor Perks:37:2:551:522",
+					"start": 522,
+					"end": 524,
 					"text": "x2",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:572:543",
-					"start": 543,
-					"end": 544,
+					"keywordId": "sheet-color:Armor Perks:37:2:553:524",
+					"start": 524,
+					"end": 525,
 					"text": " ",
 					"color": "rgb(255, 242, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:573:544",
-					"start": 544,
-					"end": 552,
+					"keywordId": "sheet-color:Armor Perks:37:2:554:525",
+					"start": 525,
+					"end": 533,
 					"text": "(13% DR)",
 					"color": "rgb(164, 194, 244)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:581:552",
-					"start": 552,
-					"end": 557,
+					"keywordId": "sheet-color:Armor Perks:37:2:562:533",
+					"start": 533,
+					"end": 538,
 					"text": " for ",
 					"color": "rgb(255, 242, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:586:557",
-					"start": 557,
-					"end": 569,
+					"keywordId": "sheet-color:Armor Perks:37:2:567:538",
+					"start": 538,
+					"end": 550,
 					"text": "+6 seconds.\n",
 					"color": "rgb(255, 242, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:598:569",
-					"start": 569,
-					"end": 570,
+					"keywordId": "sheet-color:Armor Perks:37:2:579:550",
+					"start": 550,
+					"end": 551,
 					"text": " ",
 					"color": "rgb(255, 242, 204)"
 				},
 				{
 					"keywordId": "special-finisher",
-					"start": 570,
-					"end": 586,
+					"start": 551,
+					"end": 567,
 					"text": "Special Finisher"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:615:586",
-					"start": 586,
-					"end": 598,
+					"keywordId": "sheet-color:Armor Perks:37:2:596:567",
+					"start": 567,
+					"end": 579,
 					"text": " will grant ",
 					"color": "rgb(255, 242, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:627:598",
-					"start": 598,
-					"end": 600,
+					"keywordId": "sheet-color:Armor Perks:37:2:608:579",
+					"start": 579,
+					"end": 581,
 					"text": "x4",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:629:600",
-					"start": 600,
-					"end": 601,
+					"keywordId": "sheet-color:Armor Perks:37:2:610:581",
+					"start": 581,
+					"end": 582,
 					"text": " ",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:630:601",
-					"start": 601,
-					"end": 611,
+					"keywordId": "sheet-color:Armor Perks:37:2:611:582",
+					"start": 582,
+					"end": 592,
 					"text": "(29.5% DR)",
 					"color": "rgb(164, 194, 244)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:640:611",
-					"start": 611,
-					"end": 612,
+					"keywordId": "sheet-color:Armor Perks:37:2:621:592",
+					"start": 592,
+					"end": 593,
 					"text": " ",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:641:612",
-					"start": 612,
-					"end": 616,
+					"keywordId": "sheet-color:Armor Perks:37:2:622:593",
+					"start": 593,
+					"end": 597,
 					"text": "for ",
 					"color": "rgb(255, 242, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:645:616",
-					"start": 616,
-					"end": 627,
+					"keywordId": "sheet-color:Armor Perks:37:2:626:597",
+					"start": 597,
+					"end": 608,
 					"text": "+12 seconds",
 					"color": "rgb(255, 242, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:656:627",
-					"start": 627,
-					"end": 643,
+					"keywordId": "sheet-color:Armor Perks:37:2:637:608",
+					"start": 608,
+					"end": 624,
 					"text": ". Picking up an ",
 					"color": "rgb(255, 242, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:672:643",
-					"start": 643,
-					"end": 647,
+					"keywordId": "sheet-color:Armor Perks:37:2:653:624",
+					"start": 624,
+					"end": 628,
 					"text": "Orb ",
 					"color": "rgb(255, 217, 102)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:676:647",
-					"start": 647,
-					"end": 672,
+					"keywordId": "sheet-color:Armor Perks:37:2:657:628",
+					"start": 628,
+					"end": 653,
 					"text": "afterwards will maintain ",
 					"color": "rgb(255, 242, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:701:672",
-					"start": 672,
-					"end": 682,
+					"keywordId": "sheet-color:Armor Perks:37:2:682:653",
+					"start": 653,
+					"end": 663,
 					"text": "x4 stacks ",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:711:682",
-					"start": 682,
-					"end": 690,
+					"keywordId": "sheet-color:Armor Perks:37:2:692:663",
+					"start": 663,
+					"end": 671,
 					"text": "and add ",
 					"color": "rgb(255, 242, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:719:690",
-					"start": 690,
-					"end": 700,
+					"keywordId": "sheet-color:Armor Perks:37:2:700:671",
+					"start": 671,
+					"end": 681,
 					"text": "+6 seconds",
 					"color": "rgb(255, 242, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:729:700",
-					"start": 700,
-					"end": 702,
+					"keywordId": "sheet-color:Armor Perks:37:2:710:681",
+					"start": 681,
+					"end": 683,
 					"text": ".\n",
 					"color": "rgb(255, 242, 204)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:731:702",
-					"start": 702,
-					"end": 703,
+					"keywordId": "sheet-color:Armor Perks:37:2:712:683",
+					"start": 683,
+					"end": 684,
 					"text": "\n",
 					"color": "rgb(204, 204, 204)"
 				},
 				{
 					"keywordId": "repurposed-charge",
-					"start": 703,
-					"end": 720,
+					"start": 684,
+					"end": 701,
 					"text": "Repurposed Charge"
 				},
 				{
 					"keywordId": "repurposed-charge",
-					"start": 746,
-					"end": 763,
+					"start": 727,
+					"end": 744,
 					"text": "Repurposed Charge"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:775:763",
-					"start": 763,
-					"end": 769,
+					"keywordId": "sheet-color:Armor Perks:37:2:756:744",
+					"start": 744,
+					"end": 750,
 					"text": " stack",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
 					"keywordId": "pattern:text-pve-damage",
-					"start": 777,
-					"end": 780,
+					"start": 758,
+					"end": 761,
 					"text": "35%",
 					"colorClass": "text-pve-damage"
 				},
 				{
 					"keywordId": "pattern:text-pvp-damage",
-					"start": 781,
-					"end": 785,
+					"start": 762,
+					"end": 766,
 					"text": "[?%]",
 					"colorClass": "text-pvp-damage"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:821:792",
-					"start": 792,
-					"end": 800,
+					"keywordId": "sheet-color:Armor Perks:37:2:802:773",
+					"start": 773,
+					"end": 781,
 					"text": "7 stacks",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:831:802",
-					"start": 802,
-					"end": 805,
+					"keywordId": "sheet-color:Armor Perks:37:2:812:783",
+					"start": 783,
+					"end": 786,
 					"text": "x1 ",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
 					"keywordId": "pattern:text-pve-damage",
-					"start": 807,
-					"end": 809,
+					"start": 788,
+					"end": 790,
 					"text": "0%",
 					"colorClass": "text-pve-damage"
 				},
 				{
 					"keywordId": "pattern:text-pvp-damage",
-					"start": 810,
-					"end": 814,
+					"start": 791,
+					"end": 795,
 					"text": "[0%]",
 					"colorClass": "text-pvp-damage"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:846:817",
-					"start": 817,
-					"end": 819,
+					"keywordId": "sheet-color:Armor Perks:37:2:827:798",
+					"start": 798,
+					"end": 800,
 					"text": "x2",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
 					"keywordId": "pattern:text-pve-damage",
-					"start": 822,
-					"end": 827,
+					"start": 803,
+					"end": 808,
 					"text": "13.1%",
 					"colorClass": "text-pve-damage"
 				},
 				{
 					"keywordId": "pattern:text-pvp-damage",
-					"start": 828,
-					"end": 832,
+					"start": 809,
+					"end": 813,
 					"text": "[?%]",
 					"colorClass": "text-pvp-damage"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:864:835",
-					"start": 835,
-					"end": 837,
+					"keywordId": "sheet-color:Armor Perks:37:2:845:816",
+					"start": 816,
+					"end": 818,
 					"text": "x3",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
 					"keywordId": "pattern:text-pve-damage",
-					"start": 840,
-					"end": 843,
-					"text": "21%",
+					"start": 821,
+					"end": 826,
+					"text": "21.5%",
 					"colorClass": "text-pve-damage"
 				},
 				{
 					"keywordId": "pattern:text-pvp-damage",
-					"start": 844,
-					"end": 848,
+					"start": 827,
+					"end": 831,
 					"text": "[?%]",
 					"colorClass": "text-pvp-damage"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:880:851",
-					"start": 851,
-					"end": 853,
+					"keywordId": "sheet-color:Armor Perks:37:2:863:834",
+					"start": 834,
+					"end": 836,
 					"text": "x4",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
 					"keywordId": "pattern:text-pve-damage",
-					"start": 856,
-					"end": 861,
+					"start": 839,
+					"end": 844,
 					"text": "29.8%",
 					"colorClass": "text-pve-damage"
 				},
 				{
 					"keywordId": "pattern:text-pvp-damage",
-					"start": 862,
-					"end": 866,
+					"start": 845,
+					"end": 849,
 					"text": "[?%]",
 					"colorClass": "text-pvp-damage"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:898:869",
-					"start": 869,
-					"end": 871,
+					"keywordId": "sheet-color:Armor Perks:37:2:881:852",
+					"start": 852,
+					"end": 854,
 					"text": "x5",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
 					"keywordId": "pattern:text-pve-damage",
-					"start": 874,
-					"end": 877,
-					"text": "31%",
+					"start": 857,
+					"end": 862,
+					"text": "31.5%",
 					"colorClass": "text-pve-damage"
 				},
 				{
 					"keywordId": "pattern:text-pvp-damage",
-					"start": 878,
-					"end": 882,
+					"start": 863,
+					"end": 867,
 					"text": "[?%]",
 					"colorClass": "text-pvp-damage"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:914:885",
-					"start": 885,
-					"end": 888,
+					"keywordId": "sheet-color:Armor Perks:37:2:899:870",
+					"start": 870,
+					"end": 873,
 					"text": "x6 ",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
 					"keywordId": "pattern:text-pve-damage",
-					"start": 890,
-					"end": 893,
-					"text": "33%",
+					"start": 875,
+					"end": 881,
+					"text": "33.25%",
 					"colorClass": "text-pve-damage"
 				},
 				{
 					"keywordId": "pattern:text-pvp-damage",
-					"start": 894,
-					"end": 898,
+					"start": 882,
+					"end": 886,
 					"text": "[?%]",
 					"colorClass": "text-pvp-damage"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:37:2:930:901",
-					"start": 901,
-					"end": 904,
+					"keywordId": "sheet-color:Armor Perks:37:2:918:889",
+					"start": 889,
+					"end": 892,
 					"text": "x7 ",
 					"color": "rgb(207, 115, 92)"
 				},
 				{
 					"keywordId": "pattern:text-pve-damage",
-					"start": 906,
-					"end": 909,
+					"start": 894,
+					"end": 897,
 					"text": "35%",
 					"colorClass": "text-pve-damage"
 				},
 				{
 					"keywordId": "pattern:text-pvp-damage",
-					"start": 910,
-					"end": 914,
-					"text": "[?%]",
+					"start": 898,
+					"end": 902,
+					"text": "[3%]",
 					"colorClass": "text-pvp-damage"
 				}
 			],
@@ -70812,7 +71128,7 @@
 				"column": 0
 			},
 			"title": "Supercyclical",
-			"description": "Upon scoring kills while in a Super Ability:\nUp to 33% Super Ability Energy after 6 kills once it ends.\n\nUpon scoring kills with Super Damage while NOT in a Super Ability:\n5.5% Super Energy per Kill, up to 33% Super Ability Energy.\n\nSuper Ability Refund Cap is reset on Super Ability Cast or upon swaping off of Supercyclical and then reacquiring the 4 Piece Perk by changing gear.",
+			"description": "Upon scoring kills while in a Super Ability:\n5.5% Super Energy per Kill, up to 33% Super Ability Energy once Super Ability ends.\n\nUpon scoring kills with Super Damage while NOT in a Super Ability:\n5.5% Super Energy per Kill, up to 33% Super Ability Energy.\n\nSuper Ability Refund Cap is reset on Super Ability Cast or upon swaping off of Supercyclical and then reacquiring the 4 Piece Perk by changing gear.",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -70821,7 +71137,7 @@
 						"column": 2
 					},
 					"start": 0,
-					"length": 381
+					"length": 406
 				}
 			],
 			"officialDescription": "Final blows while your Super is active refund Super energy when it ends.",
@@ -70851,146 +71167,160 @@
 				{
 					"keywordId": "sheet-color:Armor Perks:47:2:70:45",
 					"start": 45,
-					"end": 55,
-					"text": "Up to 33% ",
-					"color": "rgb(255, 217, 102)"
-				},
-				{
-					"keywordId": "pattern:text-energy-super",
-					"start": 55,
-					"end": 75,
-					"text": "Super Ability Energy",
-					"colorClass": "text-energy-super"
-				},
-				{
-					"keywordId": "sheet-color:Armor Perks:47:2:70:75",
-					"start": 75,
-					"end": 89,
-					"text": " after 6 kills",
-					"color": "rgb(255, 217, 102)"
-				},
-				{
-					"keywordId": "sheet-color:Armor Perks:47:2:142:117",
-					"start": 117,
-					"end": 118,
-					"text": " ",
-					"color": "rgb(255, 217, 102)"
-				},
-				{
-					"keywordId": "pattern:text-energy-super",
-					"start": 129,
-					"end": 134,
-					"text": "Super",
-					"colorClass": "text-energy-super"
-				},
-				{
-					"keywordId": "sheet-color:Armor Perks:47:2:154:134",
-					"start": 134,
-					"end": 141,
-					"text": " Damage",
-					"color": "rgb(255, 217, 102)"
-				},
-				{
-					"keywordId": "sheet-color:Armor Perks:47:2:173:148",
-					"start": 148,
-					"end": 151,
-					"text": "NOT",
-					"color": "rgb(224, 102, 102)"
-				},
-				{
-					"keywordId": "sheet-color:Armor Perks:47:2:181:156",
-					"start": 156,
-					"end": 157,
-					"text": " ",
-					"color": "rgb(255, 217, 102)"
-				},
-				{
-					"keywordId": "pattern:text-energy-super",
-					"start": 157,
-					"end": 170,
-					"text": "Super Ability",
-					"colorClass": "text-energy-super"
-				},
-				{
-					"keywordId": "sheet-color:Armor Perks:47:2:197:172",
-					"start": 172,
-					"end": 177,
+					"end": 50,
 					"text": "5.5% ",
 					"color": "rgb(255, 217, 102)"
 				},
 				{
 					"keywordId": "pattern:text-energy-super",
-					"start": 177,
-					"end": 189,
+					"start": 50,
+					"end": 62,
 					"text": "Super Energy",
 					"colorClass": "text-energy-super"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:47:2:197:189",
-					"start": 189,
-					"end": 210,
+					"keywordId": "sheet-color:Armor Perks:47:2:70:62",
+					"start": 62,
+					"end": 83,
 					"text": " per Kill, up to 33% ",
 					"color": "rgb(255, 217, 102)"
 				},
 				{
 					"keywordId": "pattern:text-energy-super",
-					"start": 210,
-					"end": 230,
+					"start": 83,
+					"end": 103,
 					"text": "Super Ability Energy",
 					"colorClass": "text-energy-super"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:47:2:197:230",
-					"start": 230,
-					"end": 232,
+					"keywordId": "pattern:text-energy-super",
+					"start": 109,
+					"end": 122,
+					"text": "Super Ability",
+					"colorClass": "text-energy-super"
+				},
+				{
+					"keywordId": "sheet-color:Armor Perks:47:2:167:142",
+					"start": 142,
+					"end": 143,
+					"text": " ",
+					"color": "rgb(255, 217, 102)"
+				},
+				{
+					"keywordId": "pattern:text-energy-super",
+					"start": 154,
+					"end": 159,
+					"text": "Super",
+					"colorClass": "text-energy-super"
+				},
+				{
+					"keywordId": "sheet-color:Armor Perks:47:2:179:159",
+					"start": 159,
+					"end": 166,
+					"text": " Damage",
+					"color": "rgb(255, 217, 102)"
+				},
+				{
+					"keywordId": "sheet-color:Armor Perks:47:2:198:173",
+					"start": 173,
+					"end": 176,
+					"text": "NOT",
+					"color": "rgb(224, 102, 102)"
+				},
+				{
+					"keywordId": "sheet-color:Armor Perks:47:2:206:181",
+					"start": 181,
+					"end": 182,
+					"text": " ",
+					"color": "rgb(255, 217, 102)"
+				},
+				{
+					"keywordId": "pattern:text-energy-super",
+					"start": 182,
+					"end": 195,
+					"text": "Super Ability",
+					"colorClass": "text-energy-super"
+				},
+				{
+					"keywordId": "sheet-color:Armor Perks:47:2:222:197",
+					"start": 197,
+					"end": 202,
+					"text": "5.5% ",
+					"color": "rgb(255, 217, 102)"
+				},
+				{
+					"keywordId": "pattern:text-energy-super",
+					"start": 202,
+					"end": 214,
+					"text": "Super Energy",
+					"colorClass": "text-energy-super"
+				},
+				{
+					"keywordId": "sheet-color:Armor Perks:47:2:222:214",
+					"start": 214,
+					"end": 235,
+					"text": " per Kill, up to 33% ",
+					"color": "rgb(255, 217, 102)"
+				},
+				{
+					"keywordId": "pattern:text-energy-super",
+					"start": 235,
+					"end": 255,
+					"text": "Super Ability Energy",
+					"colorClass": "text-energy-super"
+				},
+				{
+					"keywordId": "sheet-color:Armor Perks:47:2:222:255",
+					"start": 255,
+					"end": 257,
 					"text": ".\n",
 					"color": "rgb(255, 217, 102)"
 				},
 				{
 					"keywordId": "pattern:text-energy-super",
-					"start": 233,
-					"end": 246,
+					"start": 258,
+					"end": 271,
 					"text": "Super Ability",
 					"colorClass": "text-energy-super"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:47:2:258:246",
-					"start": 246,
-					"end": 257,
+					"keywordId": "sheet-color:Armor Perks:47:2:283:271",
+					"start": 271,
+					"end": 282,
 					"text": " Refund Cap",
 					"color": "rgb(241, 194, 50)"
 				},
 				{
 					"keywordId": "pattern:text-energy-super",
-					"start": 270,
-					"end": 283,
+					"start": 295,
+					"end": 308,
 					"text": "Super Ability",
 					"colorClass": "text-energy-super"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:47:2:295:283",
-					"start": 283,
-					"end": 288,
+					"keywordId": "sheet-color:Armor Perks:47:2:320:308",
+					"start": 308,
+					"end": 313,
 					"text": " Cast",
 					"color": "rgb(255, 217, 102)"
 				},
 				{
 					"keywordId": "supercyclical",
-					"start": 312,
-					"end": 325,
+					"start": 337,
+					"end": 350,
 					"text": "Supercyclical"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:47:2:337:325",
-					"start": 325,
-					"end": 326,
+					"keywordId": "sheet-color:Armor Perks:47:2:362:350",
+					"start": 350,
+					"end": 351,
 					"text": " ",
 					"color": "rgb(255, 217, 102)"
 				},
 				{
-					"keywordId": "sheet-color:Armor Perks:47:2:376:351",
-					"start": 351,
-					"end": 363,
+					"keywordId": "sheet-color:Armor Perks:47:2:401:376",
+					"start": 376,
+					"end": 388,
 					"text": "4 Piece Perk",
 					"color": "rgb(255, 217, 102)"
 				}
@@ -98645,7 +98975,7 @@
 				"column": 5
 			},
 			"title": "Bricks from Beyond",
-			"description": "Every 3 Elite+ Void Weapon Kills:\n\n35% Heavy Ammo Progress to the user and allies within 15 meters.",
+			"description": "Every 3 Elite+ Void Weapon Kills:\n\n35% Heavy Ammo Progress to the user and allies within 15 meters.\nIncurs a 1 second cooldown per trigger.",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -98654,7 +98984,7 @@
 						"column": 4
 					},
 					"start": 0,
-					"length": 99
+					"length": 139
 				}
 			],
 			"officialDescription": "Defeating a powerful combatant with a Void weapon has a chance to generate Heavy ammo progress for you and your teammates.",
@@ -98705,6 +99035,13 @@
 					"end": 82,
 					"text": "allies ",
 					"color": "rgb(164, 194, 244)"
+				},
+				{
+					"keywordId": "sheet-color:Artifact Perks:166:4:100:100",
+					"start": 100,
+					"end": 139,
+					"text": "Incurs a 1 second cooldown per trigger.",
+					"color": "rgb(224, 102, 102)"
 				}
 			],
 			"officialAnnotations": []
@@ -113827,7 +114164,7 @@
 				"column": 1
 			},
 			"title": "Jolted",
-			"description": "Jolted Enemies will release chain lightning for 10 [5] seconds, dealing 119 [51] Arc Damage to all enemies within 12 meters upon taking 115 [45] damage. \nDuration can be refreshed by reinflicting Jolt.\n The damage from the hit that applies Jolt counts towards the damage threshold. Jolt has a 0.8 second cooldown between chain lightning activations.\n\nGuardians that release Chain Lightning do not receive chain damage unless it deals damage to other Guardians.\n\nOverload Champions become Stunned upon receiving Jolt damage.",
+			"description": "Jolted Enemies will release chain lightning for 10 [5] seconds, dealing 119 [50] Arc Damage to all enemies within 12 meters upon taking 115 [45] damage. \nDuration can be refreshed by reinflicting Jolt.\n The damage from the hit that applies Jolt counts towards the damage threshold. Jolt has a 0.8 second cooldown between chain lightning activations.\n\nGuardians that release Chain Lightning do not receive chain damage unless it deals damage to other Guardians.\n\nOverload Champions become Stunned upon receiving Jolt damage.",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -113928,7 +114265,7 @@
 					"keywordId": "pattern:text-pvp-damage",
 					"start": 76,
 					"end": 80,
-					"text": "[51]",
+					"text": "[50]",
 					"colorClass": "text-pvp-damage"
 				},
 				{
@@ -164037,7 +164374,7 @@
 				"column": 1
 			},
 			"title": "Shatter",
-			"description": "Frozen Enemies can be shattered through damage or directly through specific Stasis Aspects, dealing up to 361 [?] damage to enemies within 6 metres.\n\nUnstoppable Champions become Stunned upon receiving shatter damage.",
+			"description": "Frozen Enemies can be shattered through damage or directly through specific Stasis Aspects, dealing up to 361 [?] damage to enemies within 7 metres.\n\nUnstoppable Champions become Stunned upon receiving shatter damage.",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -177922,7 +178259,7 @@
 				"column": 1
 			},
 			"title": "Sever",
-			"description": "Decreases the enemy's outgoing damage dealt by 40% [15%] for 10+5 [5+2.5] seconds.",
+			"description": "Decreases the enemy's outgoing damage dealt by 40% [15%] for 10+5 [5+2] seconds.",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -177931,7 +178268,7 @@
 						"column": 3
 					},
 					"start": 0,
-					"length": 82
+					"length": 80
 				}
 			],
 			"officialDescription": "The target's connections to the world around them are cut, and their outgoing damage is significantly reduced.\n\nSevered targets unwind into a Tangle when defeated.",
@@ -177972,14 +178309,14 @@
 				{
 					"keywordId": "pattern:text-pvp-damage",
 					"start": 66,
-					"end": 73,
-					"text": "[5+2.5]",
+					"end": 71,
+					"text": "[5+2]",
 					"colorClass": "text-pvp-damage"
 				},
 				{
-					"keywordId": "sheet-color:Strand:9:3:72:73",
-					"start": 73,
-					"end": 74,
+					"keywordId": "sheet-color:Strand:9:3:70:71",
+					"start": 71,
+					"end": 72,
 					"text": " ",
 					"color": "rgb(234, 153, 153)"
 				}
@@ -178014,7 +178351,7 @@
 				"column": 1
 			},
 			"title": "Suspend",
-			"description": "Suspended Combatants are unable to move, shoot, or use abilities.\nRank-and-File and Elite Combatants are suspended for up to 6+2 seconds. Minibosses are only suspended for up to 3+1 seconds.\nBoss Combatants are unimpeded by suspension's effects, snapping out of them after 1 second, receiving instead 300 Strand Damage.\nBoss Combatants still count as being afflicted by the Suspend debuff during its brief duration despite not receiving its effects.\n\nSuspended Guardians are lifted midair, being able to slowly hover horizontally with -40% Movement Speed, and hipfire their weapons for 2+1 seconds in a third-person perspective.\n\nUnstoppable Champions are stunned upon being Suspended.",
+			"description": "Suspended Combatants are unable to move, shoot, or use abilities.\nRank-and-File and Elite Combatants are suspended for up to 6+2 seconds. Minibosses are only suspended for up to 3+1 seconds.\nBoss Combatants are unimpeded by suspension's effects, snapping out of them after 1 second, receiving instead 300 Strand Damage.\nBoss Combatants still count as being afflicted by the Suspend debuff during its brief duration despite not receiving its effects.\n\nSuspended Guardians are lifted midair, being able to slowly hover horizontally with -40% Movement Speed, and hipfire their weapons for 2+0.5 seconds in a third-person perspective.\n\nUnstoppable Champions are stunned upon being Suspended.",
 			"descriptionSegments": [
 				{
 					"source": {
@@ -178023,7 +178360,7 @@
 						"column": 3
 					},
 					"start": 0,
-					"length": 685
+					"length": 687
 				}
 			],
 			"officialDescription": "The target is immobilized by a web of 0 Strand matter, lifting them into the air. While suspended, Guardians are unable to move freely, combatants are unable to move or fire their weapon, and 1 Unstoppable Champions are stunned.\n\nSuspended targets unwind into a Tangle when defeated.",
@@ -178271,35 +178608,35 @@
 				{
 					"keywordId": "sheet-color:Strand:10:3:587:587",
 					"start": 587,
-					"end": 589,
-					"text": "+1",
+					"end": 591,
+					"text": "+0.5",
 					"color": "rgb(147, 196, 125)"
 				},
 				{
-					"keywordId": "sheet-color:Strand:10:3:629:629",
-					"start": 629,
-					"end": 630,
+					"keywordId": "sheet-color:Strand:10:3:631:631",
+					"start": 631,
+					"end": 632,
 					"text": "\n",
 					"color": "rgb(234, 153, 153)"
 				},
 				{
 					"keywordId": "pattern:text-tier-champion",
-					"start": 630,
-					"end": 651,
+					"start": 632,
+					"end": 653,
 					"text": "Unstoppable Champions",
 					"colorClass": "text-tier-champion"
 				},
 				{
-					"keywordId": "sheet-color:Strand:10:3:656:656",
-					"start": 656,
-					"end": 664,
+					"keywordId": "sheet-color:Strand:10:3:658:658",
+					"start": 658,
+					"end": 666,
 					"text": "stunned ",
 					"color": "rgb(164, 194, 244)"
 				},
 				{
 					"keywordId": "suspend",
-					"start": 675,
-					"end": 684,
+					"start": 677,
+					"end": 686,
 					"text": "Suspended"
 				}
 			],
@@ -209103,7 +209440,7 @@
 			"alternateDescriptions": [
 				{
 					"sourceId": "ddc",
-					"text": "Replaces Golden Gun with a modified single high-damage shot version.\nGolden Gun Supers no longer receive Roaming Super Ability Regeneration.\n\nModified Golden Gun:\nDeals 12,984 [?] Damage with a 2x Precision Multiplier. Triggers an ignition on hit.\nIgnition damage overrides other sources, always dealing 10% increased damage.\n(85% more damage on Precision Hit compared to 3 Precision Hits+Ignition from Base Marksman Golden Gun).\n\nOn Golden Gun Kill:\nRefunds 33% Super Energy \nEnemy explodes, dealing up to 400 [?] Damage to enemies within ? metres.\n\nOn Weapon Precision Kill:\nGrants additional Golden Gun Super Energy, ranging between 1.5% to 4.5%.\nRnF = 1.5% | Elite = 3% | Miniboss+ = 4.5% | Guardian = 4.5%",
+					"text": "Replaces Golden Gun with a modified single high-damage shot version.\nGolden Gun Supers no longer receive Roaming Super Ability Regeneration.\n\nModified Golden Gun:\nDeals 12,984 [?] Damage with a 2x Precision Multiplier. Triggers an ignition on hit.\nIgnition damage overrides other sources, always dealing 10% increased damage.\n(85% more damage on Precision Hit compared to 3 Precision Hits+Ignition from Base Marksman Golden Gun).\n\nOn Golden Gun Kill:\nRefunds 33% Super Energy \nEnemy explodes, dealing up to 400 [?] Damage to enemies within ? metres.\n\nOn Weapon Precision Kill:\nGrants additional Golden Gun Super Energy, ranging between 1.5% to 4.5%, up to once every 0.05 seconds.\nRnF = 1.5% | Elite = 3% | Miniboss+ = 4.5% | Guardian = 4.5%",
 					"descriptionSegments": [
 						{
 							"source": {
@@ -209112,7 +209449,7 @@
 								"column": 2
 							},
 							"start": 0,
-							"length": 710
+							"length": 741
 						}
 					],
 					"annotations": [
@@ -209331,79 +209668,79 @@
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:21:2:650:650",
-							"start": 650,
-							"end": 654,
+							"keywordId": "sheet-color:Exotic Armors:21:2:681:681",
+							"start": 681,
+							"end": 685,
 							"text": "RnF ",
 							"color": "rgb(164, 194, 244)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:21:2:656:656",
-							"start": 656,
-							"end": 660,
+							"keywordId": "sheet-color:Exotic Armors:21:2:687:687",
+							"start": 687,
+							"end": 691,
 							"text": "1.5%",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
 							"keywordId": "pattern:text-tier-elite",
-							"start": 663,
-							"end": 668,
+							"start": 694,
+							"end": 699,
 							"text": "Elite",
 							"colorClass": "text-tier-elite"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:21:2:671:671",
-							"start": 671,
-							"end": 673,
+							"keywordId": "sheet-color:Exotic Armors:21:2:702:702",
+							"start": 702,
+							"end": 704,
 							"text": "3%",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
 							"keywordId": "pattern:text-tier-miniboss",
-							"start": 676,
-							"end": 684,
+							"start": 707,
+							"end": 715,
 							"text": "Miniboss",
 							"colorClass": "text-tier-miniboss"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:21:2:676:684",
-							"start": 684,
-							"end": 685,
+							"keywordId": "sheet-color:Exotic Armors:21:2:707:715",
+							"start": 715,
+							"end": 716,
 							"text": "+",
 							"color": "rgb(164, 194, 244)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:21:2:688:688",
-							"start": 688,
-							"end": 692,
+							"keywordId": "sheet-color:Exotic Armors:21:2:719:719",
+							"start": 719,
+							"end": 723,
 							"text": "4.5%",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
 							"keywordId": "pattern:text-tier-guardian",
-							"start": 695,
-							"end": 703,
+							"start": 726,
+							"end": 734,
 							"text": "Guardian",
 							"colorClass": "text-tier-guardian"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:21:2:695:703",
-							"start": 703,
-							"end": 704,
+							"keywordId": "sheet-color:Exotic Armors:21:2:726:734",
+							"start": 734,
+							"end": 735,
 							"text": " ",
 							"color": "rgb(234, 153, 153)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:21:2:705:705",
-							"start": 705,
-							"end": 706,
+							"keywordId": "sheet-color:Exotic Armors:21:2:736:736",
+							"start": 736,
+							"end": 737,
 							"text": " ",
 							"color": "rgb(221, 126, 107)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:21:2:706:706",
-							"start": 706,
-							"end": 710,
+							"keywordId": "sheet-color:Exotic Armors:21:2:737:737",
+							"start": 737,
+							"end": 741,
 							"text": "4.5%",
 							"color": "rgb(255, 217, 102)"
 						}
@@ -218918,7 +219255,7 @@
 			"alternateDescriptions": [
 				{
 					"sourceId": "ddc",
-					"text": "On Void Invisibility End, while within 15 meters of an enemy:\nTriggers a Snare Bomb on the user that covers a 5 meter radius.\nIncurs a 5 second cooldown between activations. Does not interact with Trapper's Ambush.\n\nWhile in Spectral Blades:\nRefunds up to 28% Super Energy on Heavy Attack based on the amount of Super Kills and Hits.\n12 Point Counter System | Hits add +1, while Kills vary per Enemy Tier.\nT1 Combatant? = +1? | T2? = +1.5 | T3 = +1.75? | T4 = +2 | Guardian = +2.5? \nA hit that instantly kills will count the hit and the kill for the counter.",
+					"text": "On Void Invisibility End, while within 15 meters of an enemy:\nTriggers a Snare Bomb on the user that covers a 5 meter radius.\nIncurs a 5 second cooldown between activations. Does not interact with Trapper's Ambush.\n\nWhile in Spectral Blades:\nGrants up to 28% Super Energy upon regaining Invisibility based on the combined amount of Spectral Blades Kills and Hits.\nA hit that instantly kills will count the hit and the kill for the counter.\n\n5% | 10% | 13% | 15% | 17% | 18% | 20% | 22% | 23% | 25% | 27% | 28%\n\nIncurs a 2 second cooldown upon refunding before counter can be progressed. \nDoes not trigger if the remaining Super Energy is <5%.",
 					"descriptionSegments": [
 						{
 							"source": {
@@ -218927,7 +219264,7 @@
 								"column": 2
 							},
 							"start": 0,
-							"length": 558
+							"length": 642
 						}
 					],
 					"annotations": [
@@ -218991,130 +219328,79 @@
 							"color": "rgb(207, 191, 245)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:48:2:256:256",
-							"start": 256,
-							"end": 260,
+							"keywordId": "sheet-color:Exotic Armors:48:2:255:255",
+							"start": 255,
+							"end": 259,
 							"text": "28% ",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
 							"keywordId": "pattern:text-energy-super",
-							"start": 260,
-							"end": 272,
+							"start": 259,
+							"end": 271,
 							"text": "Super Energy",
 							"colorClass": "text-energy-super"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:48:2:272:272",
-							"start": 272,
-							"end": 273,
+							"keywordId": "sheet-color:Exotic Armors:48:2:271:271",
+							"start": 271,
+							"end": 272,
 							"text": " ",
 							"color": "rgb(253, 210, 77)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:48:2:276:276",
-							"start": 276,
-							"end": 288,
-							"text": "Heavy Attack",
-							"color": "rgb(142, 124, 195)"
+							"keywordId": "invisibility",
+							"start": 287,
+							"end": 299,
+							"text": "Invisibility"
 						},
 						{
-							"keywordId": "pattern:text-energy-super",
-							"start": 312,
-							"end": 317,
-							"text": "Super",
-							"colorClass": "text-energy-super"
+							"keywordId": "sheet-color:Exotic Armors:48:2:287:299",
+							"start": 299,
+							"end": 300,
+							"text": " ",
+							"color": "rgb(180, 167, 214)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:48:2:312:317",
-							"start": 317,
-							"end": 332,
+							"keywordId": "spectral-blades",
+							"start": 332,
+							"end": 347,
+							"text": "Spectral Blades"
+						},
+						{
+							"keywordId": "sheet-color:Exotic Armors:48:2:332:347",
+							"start": 347,
+							"end": 362,
 							"text": " Kills and Hits",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:48:2:334:334",
-							"start": 334,
-							"end": 358,
-							"text": "12 Point Counter System ",
+							"keywordId": "sheet-color:Exotic Armors:48:2:441:441",
+							"start": 441,
+							"end": 510,
+							"text": "5% | 10% | 13% | 15% | 17% | 18% | 20% | 22% | 23% | 25% | 27% | 28%\n",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:48:2:369:369",
-							"start": 369,
-							"end": 371,
-							"text": "+1",
-							"color": "rgb(255, 217, 102)"
+							"keywordId": "sheet-color:Exotic Armors:48:2:511:511",
+							"start": 511,
+							"end": 622,
+							"text": "Incurs a 2 second cooldown upon refunding before counter can be progressed. \nDoes not trigger if the remaining ",
+							"color": "rgb(224, 102, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:48:2:406:406",
-							"start": 406,
-							"end": 419,
-							"text": "T1 Combatant?",
-							"color": "rgb(164, 194, 244)"
+							"keywordId": "pattern:text-energy-super",
+							"start": 622,
+							"end": 634,
+							"text": "Super Energy",
+							"colorClass": "text-energy-super"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:48:2:422:422",
-							"start": 422,
-							"end": 425,
-							"text": "+1?",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:48:2:428:428",
-							"start": 428,
-							"end": 432,
-							"text": "T2? ",
-							"color": "rgb(164, 194, 244)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:48:2:434:434",
-							"start": 434,
-							"end": 438,
-							"text": "+1.5",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:48:2:440:440",
-							"start": 440,
-							"end": 443,
-							"text": " T3",
-							"color": "rgb(164, 194, 244)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:48:2:446:446",
-							"start": 446,
-							"end": 452,
-							"text": "+1.75?",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:48:2:455:455",
-							"start": 455,
-							"end": 458,
-							"text": "T4 ",
-							"color": "rgb(164, 194, 244)"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:48:2:460:460",
-							"start": 460,
-							"end": 462,
-							"text": "+2",
-							"color": "rgb(255, 217, 102)"
-						},
-						{
-							"keywordId": "pattern:text-tier-guardian",
-							"start": 465,
-							"end": 473,
-							"text": "Guardian",
-							"colorClass": "text-tier-guardian"
-						},
-						{
-							"keywordId": "sheet-color:Exotic Armors:48:2:476:476",
-							"start": 476,
-							"end": 481,
-							"text": "+2.5?",
-							"color": "rgb(234, 153, 153)"
+							"keywordId": "sheet-color:Exotic Armors:48:2:511:634",
+							"start": 634,
+							"end": 642,
+							"text": " is <5%.",
+							"color": "rgb(224, 102, 102)"
 						}
 					]
 				}
@@ -249124,7 +249410,7 @@
 			"alternateDescriptions": [
 				{
 					"sourceId": "ddc",
-					"text": "On Class Ability Usage:\nGrants x2 Cure.\n\nUpon reaching 100% Counter Progress by scoring multiple Solar Kills within 3 seconds of each: \nRank-And-File = 34% | Elite+ and Guardians = 50%\nGrants a stack of Burning Souls for 10 seconds, up to a maximum of 3 stacks.\nAll stacks expire at once. Retriggering Burning Souls refreshes the buff duration.\n\nBurning Souls:\n15% increased Solar Grenade, Melee, Class, and Super Ability Damage. Works on Prismatic for Solar too!\nClass Ability Usage healing is enhanced and spreads to allies within 15? meters:\nx1 = x3 Cure.\nx2 = x1 Cure + Restoration x1 for 3+1.5 seconds.\n x3 = x2 Cure + Restoration x1 for 5+2.5 seconds.\nIf Restoration is active, then it will extend its duration by the corresponding duration.",
+					"text": "On Class Ability Usage:\nGrants x2 Cure.\n\nUpon reaching 100% Counter Progress by scoring multiple Solar Kills within 3 seconds of each: \nRank-And-File = 34% | Elite+ and Guardians = 50%\nGrants a stack of Burning Souls for 10 seconds, up to a maximum of 3 stacks.\nAll stacks expire at once. Retriggering Burning Souls refreshes the buff duration.\n\nBurning Souls:\n15% increased Solar Grenade, Melee, Class, and Super Ability Damage. Works on Prismatic for Solar too!\nClass Ability Usage healing is enhanced and spreads to allies within 6 meters.\nx1 = x3 Cure.\nx2 = x1 Cure + Restoration x1 for 3+1.5 seconds.\n x3 = x2 Cure + Restoration x1 for 5+2.5 seconds.\nIf Restoration is active, then it will extend its duration by the corresponding duration.",
 					"descriptionSegments": [
 						{
 							"source": {
@@ -249133,7 +249419,7 @@
 								"column": 2
 							},
 							"start": 0,
-							"length": 747
+							"length": 745
 						}
 					],
 					"annotations": [
@@ -249399,115 +249685,115 @@
 							"color": "rgb(164, 194, 244)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:2:545:545",
-							"start": 545,
-							"end": 547,
+							"keywordId": "sheet-color:Exotic Armors:132:2:543:543",
+							"start": 543,
+							"end": 545,
 							"text": "x1",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:2:550:550",
-							"start": 550,
-							"end": 553,
+							"keywordId": "sheet-color:Exotic Armors:132:2:548:548",
+							"start": 548,
+							"end": 551,
 							"text": "x3 ",
 							"color": "rgb(221, 126, 107)"
 						},
 						{
 							"keywordId": "cure",
-							"start": 553,
-							"end": 557,
+							"start": 551,
+							"end": 555,
 							"text": "Cure"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:2:559:559",
-							"start": 559,
-							"end": 562,
+							"keywordId": "sheet-color:Exotic Armors:132:2:557:557",
+							"start": 557,
+							"end": 560,
 							"text": "x2 ",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:2:564:564",
-							"start": 564,
-							"end": 567,
+							"keywordId": "sheet-color:Exotic Armors:132:2:562:562",
+							"start": 562,
+							"end": 565,
 							"text": "x1 ",
 							"color": "rgb(221, 126, 107)"
 						},
 						{
 							"keywordId": "cure",
-							"start": 567,
-							"end": 571,
+							"start": 565,
+							"end": 569,
 							"text": "Cure"
 						},
 						{
 							"keywordId": "restoration",
-							"start": 574,
-							"end": 585,
+							"start": 572,
+							"end": 583,
 							"text": "Restoration"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:2:574:585",
-							"start": 585,
-							"end": 588,
+							"keywordId": "sheet-color:Exotic Armors:132:2:572:583",
+							"start": 583,
+							"end": 586,
 							"text": " x1",
 							"color": "rgb(221, 126, 107)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:2:594:594",
-							"start": 594,
-							"end": 598,
+							"keywordId": "sheet-color:Exotic Armors:132:2:592:592",
+							"start": 592,
+							"end": 596,
 							"text": "+1.5",
 							"color": "rgb(224, 162, 97)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:2:609:609",
-							"start": 609,
-							"end": 611,
+							"keywordId": "sheet-color:Exotic Armors:132:2:607:607",
+							"start": 607,
+							"end": 609,
 							"text": "x3",
 							"color": "rgb(255, 217, 102)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:2:614:614",
-							"start": 614,
-							"end": 617,
+							"keywordId": "sheet-color:Exotic Armors:132:2:612:612",
+							"start": 612,
+							"end": 615,
 							"text": "x2 ",
 							"color": "rgb(221, 126, 107)"
 						},
 						{
 							"keywordId": "cure",
-							"start": 617,
-							"end": 621,
+							"start": 615,
+							"end": 619,
 							"text": "Cure"
 						},
 						{
 							"keywordId": "restoration",
-							"start": 624,
-							"end": 635,
+							"start": 622,
+							"end": 633,
 							"text": "Restoration"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:2:624:635",
-							"start": 635,
-							"end": 638,
+							"keywordId": "sheet-color:Exotic Armors:132:2:622:633",
+							"start": 633,
+							"end": 636,
 							"text": " x1",
 							"color": "rgb(221, 126, 107)"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:2:644:644",
-							"start": 644,
-							"end": 648,
+							"keywordId": "sheet-color:Exotic Armors:132:2:642:642",
+							"start": 642,
+							"end": 646,
 							"text": "+2.5",
 							"color": "rgb(224, 162, 97)"
 						},
 						{
 							"keywordId": "restoration",
-							"start": 661,
-							"end": 672,
+							"start": 659,
+							"end": 670,
 							"text": "Restoration"
 						},
 						{
-							"keywordId": "sheet-color:Exotic Armors:132:2:661:672",
-							"start": 672,
-							"end": 673,
+							"keywordId": "sheet-color:Exotic Armors:132:2:659:670",
+							"start": 670,
+							"end": 671,
 							"text": " ",
 							"color": "rgb(221, 126, 107)"
 						}

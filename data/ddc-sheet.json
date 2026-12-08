@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-12-01T18:08:43.313Z",
+	"generatedAt": "2026-12-08T18:06:24.118Z",
 	"sheetId": "1WaxvbLx7UoSZaBqdFr1u32F2uWVLo-CJunJB4nlGUE4",
 	"tabIds": {
 		"Weapon Perks": 1662574278,
@@ -56,7 +56,7 @@
 			[
 				"Adaptive Munitions",
 				"",
-				"Scoring hits against Non-Matching Combatant Shields or Barrier Champion Shields grants a stacking Shield Damage Buff.\nShield Damage Buff scales up to 50% ↑70% at 15 stacks, with each Weapon Archetype granting different stacks per hit.\nBuff is removed upon hitting a Matching Shield or an Unshielded Combatant.\n\nDamage Buff per Hit | Stacking Behavior | Weapon Archetypes\n10% ↑14% | x3 Stacks or 5 Hits to Max | Auto Rifles, Machine Guns, Pulse Rifles, Trace Rifles\nFusion Rifles.\n10% ↑14% per hit, up to 50% ↑69.5%:  22% ↑31% per hit, up to 44.5% ↑61.5%: Linear Fusion Rifles.\n25% ↑34.5% per hit, up to 50% ↑69.5%: Bows, Glaives, Hand Cannons, and Scout Rifles."
+				"Scoring hits against Non-Matching Combatant Shields or Barrier Champion Shields grants a stacking Shield Damage Buff.\nShield Damage Buff scales up to 50% ↑70% at 15 stacks, with each Weapon Archetype granting different stacks per hit.\nBuff is removed upon hitting a Matching Shield or an Unshielded Combatant.\n\nDamage Buff per Hit | Stacking Behavior | Weapon Archetypes\n10% ↑14% | 5 Hits to Max | Auto Rifles, Fusion Rifles, Machine Guns, Pulse Rifles, Sidearm, Shotgun, SMG, Trace Rifles\n25% ↑35% | 2 Hits to Max | Bow, Glaive, Hand Cannon, Linear Fusion Rifle, Scout Rifle, Sniper Rifle, Sword"
 			],
 			[
 				"Adhesive Ordnance",
@@ -331,7 +331,7 @@
 			[
 				"Delicate Tuning",
 				"",
-				"Grants up to +20 ↑+22 Range, +50 ↑+55 Handling, 0.8x Handling Duration Multiplier, and -10% ↑-11% Accuracy Cone Size, and -10% ↑-11% Hipfire Accuracy Cone Size at 0% Heat.\nPerk strength decreases in steps of 10% for every 10% Heat generated, providing NO EFFECT at 50% Heat.\n\nSpecial Weapons receive halved benefits."
+				"Grants up to +20 ↑+22 Range, +50 ↑+55 Handling, 0.8x Handling Duration Multiplier, and -10% ↑-11% Accuracy Cone Size, and -10% ↑-11% Accuracy Cone Growth at 0% Heat.\nPerk strength decreases as Heat is generated, providing NO EFFECT beyond 50% Heat.\n0% = 1x | 10% = 1x | 15% = 0.76x | 20% = 0.723x | 25% = 0.686x | 30% = 0.648x | 35% = 0.611x | 40% = 0.574x | 45% = 0.537x | 49% = 0.5x\n\nSpecial Weapons receive halved benefits."
 			],
 			[
 				"Demolitionist",
@@ -446,7 +446,7 @@
 			[
 				"Enlightened Action",
 				"",
-				"Upon scoring a hit:\nGrants stacks of Enlightened Action for 2 seconds, up to a maximum of 12 stacks.\nEnlightened Action grants +4.2 Handling, 0.95x Handling Duration Multipliers, and +4.2 Reload Speed per stack.\nScales up to +50 Handling and +50 Reload Speed at 12 stacks.\n\nHand Cannon hits grant 3 stacks. Bow hits grant ? stacks.\nAutomatic Weapons grant 1 stack per hit."
+				"Upon scoring a hit:\nGrants stacks of Enlightened Action for 2 seconds, up to a maximum of 12 stacks.\n\nEnlightened Action grants +4.2 Handling, 0.95x Handling Duration Multipliers, and +4.2 Reload Speed per stack.\nGrants up to +50 Handling and +50 Reload Speed at 12 stacks.\n\nStacking per Weapon Archetype:\n1 Stack x Hit = Auto Rifle, SMG, Machine Gun, Trace Rifle, Fusion Rifle.\n2 Stacks x Hit = Pulse Rifle, Sidearm\n3 Stacks x Hit = Bow, Glaive, Grenade Launcher, Hand Cannon, Linear Fusion Rifle, Rocket Launcher, Sniper Rifle, Shotgun "
 			],
 			[
 				"Ensemble",
@@ -486,7 +486,7 @@
 			[
 				"Feeding Frenzy",
 				"",
-				"On Weapon Kill:\nGrants Reload Speed and Reload Duration Multiplier per stack for 3.5 seconds, up to a maximum of 5 stacks.\nBuff persist through stow.\n\n+8 ↑+13 | +50 ↑+55 | +60 ↑+65 | +75 ↑+85 | +100 ↑+100 Reload Speed.\n0.975x | 0.9x | 0.87x | 0.84x | 0.8x Reload Duration Multiplier."
+				"On Weapon Kill:\nGrants Reload Speed and Reload Duration Multiplier per stack for 3.5 seconds, up to a maximum of 5 stacks.\nBuff persist through stow.\n\n+10 ↑+15 | +50 ↑+55 | +63 ↑+65 | +79 ↑+85 | +100 ↑+100 Reload Speed.\n0.975x | 0.9x | 0.87x | 0.84x | 0.8x Reload Duration Multiplier."
 			],
 			[
 				"Field Prep",
@@ -751,7 +751,7 @@
 			[
 				"Mega Kill Clip",
 				"",
-				"Passively grants +10 Reload Speed.\n\nUpon finishing a reload within 10 seconds of a Weapon Kill:\n40% Increased damage for (2 x Kills) +2 ↑+3 seconds, up to a maximum of 17 seconds by scoring 7 Kills.\n\nFinishing a reload within 10 seconds of the last Weapon Kill extends the buff duration by (2 x Kills) + 2 ↑+3 seconds to the timer, up to 20 seconds.\nKill counter persists through stows. Kill counter is reset upon finishing a reload. \nDuration extension can be triggered multiple times for +2 ↑+3 second extensions as long as the reload finishes within 10 seconds of the last kill."
+				"Passively grants +10 Reload Speed.\n\nUpon finishing a reload within 10 seconds of a Weapon Kill:\n40% Increased damage for (2 x Kills) +2 ↑+3 seconds, up to a maximum of 17 seconds by scoring 7 Kills.\n\nFinishing a reload within 10 seconds of the last Weapon Kill extends the buff duration by (2 x Kills) + 2 ↑+3 seconds to the timer, up to 20 seconds.\nKill Counter is reset upon initially triggering Mega Kill Clip or extending its effect.\n\nKill-Reload condition persists through stow, with the kill counter being reset. \nDuration extension can be triggered multiple times for +2 ↑+3 second extensions as long as the reload finishes within 10 seconds of the last kill."
 			],
 			[
 				"Meganeura",
@@ -2017,7 +2017,7 @@
 			[
 				"Nail, Meet Hammer\n\nRenegades\nArms Week Event",
 				"",
-				"Passively grants 8% increased damage towards Combatant Shields.\n\nUpon breaking a Combatant Shield:\nPrimary and Power Weapons grant 6% ↑8% Special Ammo Progress.\nSpecial Weapons grant 6% ↑8% Heavy Ammo Progress."
+				"Passively grants 10% increased damage towards Combatant Shields.\n\nUpon breaking a Combatant Shield:\nPrimary and Power Weapons grant 6% ↑8% Special Ammo Progress.\nSpecial Weapons grant 6% ↑8% Heavy Ammo Progress."
 			],
 			[
 				"Nano-Munitions\n\nSeason of the Wish\r\nUndying Reprises",
@@ -2192,7 +2192,7 @@
 			[
 				"Willing Vessel \n\nEpisode: Heresy",
 				"",
-				"Dealing damage or scoring kills increments a Damage based counter towards stat bonuses.\n100% Counter is displayed as x5 Willing Vessel. Counter constantly decreases by 2.2% every 0.5 seconds.\n\nVisual Buff Stacks to Damage Thresholds:\nAuto: ? | ? | ? | ? | ?\nBow: ~180 | ~750 | ? | ? | ?\nSidearm: ? | ? | ? | ? | ?\nSMG : ? | ? | ? | ? | ?\nFusion Rifle: ? | ? | ? | ? | ?\nGlaive: ? | ? | ? | ? | ?\nGL: I | don't | think | so | lmao\nLFR: ~380 | ~1750 | ~3450 | ~4150 | ~6200\nMG: ~385 | ? | ? | ? | ?\nSword: ? | ? | ? | ? | ?\n\nGrants a continuously increasing Stability, Handling, Reload Speed, and Charge Rate stat bonus as more damage/kills are scored.\nStat Bonuses (at the start of the stack):\nx1 = +? Stability, +? Handling, +2? Reload Speed, 0.?x Draw/Charge Time Multiplier, and +20 Charge Rate\nx2 = +? Stability, +? Handling, +5 Reload Speed, 0.?x Draw/Charge Time Multiplier, and +40 Charge Rate\nx3 = +? Stability, +? Handling, +10 Reload Speed, 0.?x Draw/Charge Time Multiplier, and +50 Charge Rate\nx4 = +? Stability, +? Handling, +25 Reload Speed, 0.?x Draw/Charge Time Multiplier, and +70 Charge Rate\nx5 = +30 ↑+35 Stability, +30 ↑+35 Handling, +30 ↑+35 Reload Speed, 0.85x ↑0.8x Draw/Charge Time Multiplier, and +60 ↑+65 Charge Rate\n\nThis is basically Target Lock's S Curve mixed with Field-Tested on top of being actually damage based, so it is much harder to test, sorry!"
+				"Dealing damage or scoring kills increments a 90-point counter that grants various stat bonuses.\nReaching the 72 point threshold displays as x5 Willing Vessel and maximizes the stat bonuses.\nCounter constantly decays at a rate of -1 point every 0.5 seconds (-2/s), fully emptying after 45 seconds. \nReaching 90 points allows a grace period of 9 seconds before decaying under x5.\n\nPrimary/Special Weapon Kills grant +3 [+30] Points. Heavy Weapon Kills grant +12 [+30] Points.\nx1 = >4.5 points | x2 = 18 points | x3 = 36 points | x4 = 54 points | x5 = 72 points.\nGrants +1 Point for every 35 Primary | 45 Special | 65 Heavy damage dealt. Ignores Power Level Delta.\nCounter Progress for Kills and Damage are both increased by 50% while an ally is within 15 meters, and by 100% while 2+ allies are within 15 meters.\n\nWilling Vessel:\nScales up to +30 ↑+35 Stability, +30 ↑+35 Handling, +30 ↑+35 Reload Speed, 0.85x ↑0.8x Draw/Charge Time Multiplier, and +60 ↑+65 Charge Rate at x5 stacks (72 Points).\n\nWilling Vessel x1 = Up to +6 ↑+7 Stability, Handling, Reload Speed, 0.97x ↑0.96x Draw/Charge Time Multiplier, and +12 ↑+13 Charge Time.\nWilling Vessel x2 = Up to +14 ↑+17 Stability, Handling, Reload Speed, 0.93x ↑0.91x Draw/Charge Time Multiplier, and +28 ↑+31Charge Time.\nWilling Vessel x3 = Up to +22 ↑+26 Stability, Handling, Reload Speed, 0.89x ↑0.85x Draw/Charge Time Multiplier, and +44 ↑+48 Charge Time.\nWilling Vessel x4 = Up to +30 ↑+35 Stability, Handling, Reload Speed, 0.85x ↑0.8x Draw/Charge Time Multiplier, and +60 ↑+65 Charge Time."
 			],
 			[
 				"Winterized Gear\n\nEuropa\nDestination",
@@ -2292,7 +2292,7 @@
 			[
 				"Crota's Memory\n\nCrota's End\nRaid",
 				"",
-				"2 Piece | Cursed Fist\n\nPassively grants 50% Damage Resist against Cursed Thrall.\n\nOn Melee Kill:\nCauses the enemy to explode, dealing up to ? [?] Arc? Damage over a 6 meter radius.\nGlaive Melees also trigger it.\nIncurs a 0.5? second cooldown between triggers."
+				"2 Piece | Cursed Fist\n\nPassively grants 50% Damage Resist against Cursed Thrall.\n\nOn Melee Kill:\nCauses the enemy to explode, dealing up to ? [?] Arc? Damage over a 6 meter radius.\nGlaive Melees also trigger it."
 			],
 			[
 				"",
@@ -2302,7 +2302,7 @@
 			[
 				"Cruel Electrum\n\nTrials",
 				"",
-				"2 Piece | Primary Survivor\n\nOn Ally Death:\nGrants a stack of Primary Survivor for 7 seconds.\nSwapping to a Non-Primary Weapon removes all stacks.\n\nPrimary Survivor x2 is always active while solo.\n\nPrimary Survivor x1 | Primary Weapons are granted +? Handling, +? Reload Speed, +? Aim Assist, and ?% Flinch Resist.\nPrimary Survivor x2 | Primary Weapons are granted +100 Handling, +40 Reload Speed, +80 Aim Assist, 80% Flinch Resist, and -20% Spreadshot HC Pellet Spread. "
+				"2 Piece | Primary Survivor\n\nOn Ally Death:\nGrants a stack of Primary Survivor for 7 seconds.\nSwapping to a Non-Primary Weapon removes all stacks.\n\nPrimary Survivor x2 is always active while solo.\n\nPrimary Survivor x1 | Primary Weapons are granted +25 Handling, +10 Reload Speed, +20 Aim Assist, 20% Flinch Resist, and -5% Spreadshot HC Pellet Spread.\nPrimary Survivor x2 | Primary Weapons are granted +100 Handling, +40 Reload Speed, +80 Aim Assist, 80% Flinch Resist, and -20% Spreadshot HC Pellet Spread. "
 			],
 			[
 				"",
@@ -2327,7 +2327,7 @@
 			[
 				"",
 				"",
-				"4 Piece | Bountiful Munitions\n>>DISABLED IN CRUCIBLE<<\n\nWhile Adrenal Rush is active:\nRank-and-File Combatant Kills grant +3% Special Ammo Progress.\nElite+ Combatants Kills grant +16% Special Ammo Progress.\nElite+ Taken Combatant Kills grant +24% Special Ammo Progress.\nGuardian Kills grant +?% Special Ammo Progress.\nBuff can be triggered by destroying \"destroyable entities\" as well as Constructs, granting +16% Special Ammo Progress."
+				"4 Piece | Bountiful Munitions\n>>DISABLED IN CRUCIBLE<<\n\nWhile Adrenal Rush is active:\nRank-and-File Combatant Kills grant +6% Special Ammo Progress.\nElite+ Combatants Kills grant +16% Special Ammo Progress.\nElite+ Taken Combatant Kills grant +24% Special Ammo Progress.\nGuardian Kills grant +24% Special Ammo Progress.\n\nBuff can be triggered by destroying \"destroyable entities\" as well as Constructs, granting +16% Special Ammo Progress."
 			],
 			[
 				"Dark Age\n\nWarlord's Ruin\nDungeon",
@@ -2387,7 +2387,7 @@
 			[
 				"",
 				"",
-				"4 Piece | Repurposed Charge\n\nGaining, losing, or consuming Armor Charges restores 5? HP and grants stacks of Repurposed Charge.\n\nRepurposed Charge stacks are based on the amount of simultaneously(!) gained/lost/consumed Armor charges + 1.\nMaxes out at x7 with 6 Armor Charges simultaneously lost/spent through Kickstart or Finisher Mods.\n\nInitial Buff duration as well as Buff Extensions are equal to (3 seconds X Repurposed Charge Stacks gained/lost/consumed)\n Buff can be extended to a maximum of 30 seconds, maintaining the highest stack.\nExamples: Orb Pickups grant x2 (13% DR) for +6 seconds.\n Special Finisher will grant x4 (29.5% DR) for +12 seconds. Picking up an Orb afterwards will maintain x4 stacks and add +6 seconds.\n\nRepurposed Charge:\nGrant Damage Resist per Repurposed Charge stack, up to 35% [?%] DR at 7 stacks.\nx1 = 0% [0%] | x2 = 13.1% [?%] | x3 = 21% [?%] | x4 = 29.8% [?%] | x5 = 31% [?%] | x6 = 33% [?%] | x7 = 35% [?%]"
+				"4 Piece | Repurposed Charge\n\nGaining, losing, or consuming Armor Charges grants stacks of Repurposed Charge.\n\nRepurposed Charge stacks are based on the amount of simultaneously(!) gained/lost/consumed Armor charges + 1.\nMaxes out at x7 with 6 Armor Charges simultaneously lost/spent through Kickstart or Finisher Mods.\n\nInitial Buff duration as well as Buff Extensions are equal to (3 seconds X Repurposed Charge Stacks gained/lost/consumed)\n Buff can be extended to a maximum of 30 seconds, maintaining the highest stack.\nExamples: Orb Pickups grant x2 (13% DR) for +6 seconds.\n Special Finisher will grant x4 (29.5% DR) for +12 seconds. Picking up an Orb afterwards will maintain x4 stacks and add +6 seconds.\n\nRepurposed Charge:\nGrant Damage Resist per Repurposed Charge stack, up to 35% [?%] DR at 7 stacks.\nx1 = 0% [0%] | x2 = 13.1% [?%] | x3 = 21.5% [?%] | x4 = 29.8% [?%] | x5 = 31.5% [?%] | x6 = 33.25% [?%] | x7 = 35% [3%]"
 			],
 			[
 				"Ferropotent \n\nSolo/Fireteam Ops",
@@ -2437,7 +2437,7 @@
 			[
 				"",
 				"",
-				"4 Piece | Supercyclical\n\nUpon scoring kills while in a Super Ability:\nUp to 33% Super Ability Energy after 6 kills once it ends.\n\nUpon scoring kills with Super Damage while NOT in a Super Ability:\n5.5% Super Energy per Kill, up to 33% Super Ability Energy.\n\nSuper Ability Refund Cap is reset on Super Ability Cast or upon swaping off of Supercyclical and then reacquiring the 4 Piece Perk by changing gear."
+				"4 Piece | Supercyclical\n\nUpon scoring kills while in a Super Ability:\n5.5% Super Energy per Kill, up to 33% Super Ability Energy once Super Ability ends.\n\nUpon scoring kills with Super Damage while NOT in a Super Ability:\n5.5% Super Energy per Kill, up to 33% Super Ability Energy.\n\nSuper Ability Refund Cap is reset on Super Ability Cast or upon swaping off of Supercyclical and then reacquiring the 4 Piece Perk by changing gear."
 			],
 			[
 				"Iron Panoply\n\nIron Banner",
@@ -3910,7 +3910,7 @@
 				"While at Critical Health or Amplified:\n\n30% increased Arc Super Damage.\n\nOnly affects damage while in the Super Animation, resulting in lowered bonuses for Thundercrash and Gathering Storm.",
 				"",
 				"",
-				"Every 3 Elite+ Void Weapon Kills:\n\n35% Heavy Ammo Progress to the user and allies within 15 meters.",
+				"Every 3 Elite+ Void Weapon Kills:\n\n35% Heavy Ammo Progress to the user and allies within 15 meters.\nIncurs a 1 second cooldown per trigger.",
 				"",
 				"",
 				"On Arc Grenade Ability Usage:\n\n130% Additional Grenade Base Recharge Rate for 5 seconds.\n\nArc Kills increase the buff duration by +3 seconds, up to 20 seconds."
@@ -4919,7 +4919,7 @@
 				"",
 				"Jolted",
 				"",
-				"Jolted Enemies will release chain lightning for 10 [5] seconds, dealing 119 [51] Arc Damage to all enemies within 12 meters upon taking 115 [45] damage. \nDuration can be refreshed by reinflicting Jolt.\n The damage from the hit that applies Jolt counts towards the damage threshold. Jolt has a 0.8 second cooldown between chain lightning activations.\n\nGuardians that release Chain Lightning do not receive chain damage unless it deals damage to other Guardians.\n\nOverload Champions become Stunned upon receiving Jolt damage."
+				"Jolted Enemies will release chain lightning for 10 [5] seconds, dealing 119 [50] Arc Damage to all enemies within 12 meters upon taking 115 [45] damage. \nDuration can be refreshed by reinflicting Jolt.\n The damage from the hit that applies Jolt counts towards the damage threshold. Jolt has a 0.8 second cooldown between chain lightning activations.\n\nGuardians that release Chain Lightning do not receive chain damage unless it deals damage to other Guardians.\n\nOverload Champions become Stunned upon receiving Jolt damage."
 			],
 			[],
 			[
@@ -7950,7 +7950,7 @@
 				"",
 				"Shatter",
 				"",
-				"Frozen Enemies can be shattered through damage or directly through specific Stasis Aspects, dealing up to 361 [?] damage to enemies within 6 metres.\n\nUnstoppable Champions become Stunned upon receiving shatter damage. "
+				"Frozen Enemies can be shattered through damage or directly through specific Stasis Aspects, dealing up to 361 [?] damage to enemies within 7 metres.\n\nUnstoppable Champions become Stunned upon receiving shatter damage. "
 			],
 			[],
 			[
@@ -8691,13 +8691,13 @@
 				"",
 				"Sever",
 				"",
-				"Decreases the enemy's outgoing damage dealt by 40% [15%] for 10+5 [5+2.5] seconds."
+				"Decreases the enemy's outgoing damage dealt by 40% [15%] for 10+5 [5+2] seconds."
 			],
 			[
 				"",
 				"Suspend",
 				"",
-				"Suspended Combatants are unable to move, shoot, or use abilities.\nRank-and-File and Elite Combatants are suspended for up to 6+2 seconds. Minibosses are only suspended for up to 3+1 seconds.\nBoss Combatants are unimpeded by suspension's effects, snapping out of them after 1 second, receiving instead 300 Strand Damage.\nBoss Combatants still count as being afflicted by the Suspend debuff during its brief duration despite not receiving its effects.\n\nSuspended Guardians are lifted midair, being able to slowly hover horizontally with -40% Movement Speed, and hipfire their weapons for 2+1 seconds in a third-person perspective.\n\nUnstoppable Champions are stunned upon being Suspended."
+				"Suspended Combatants are unable to move, shoot, or use abilities.\nRank-and-File and Elite Combatants are suspended for up to 6+2 seconds. Minibosses are only suspended for up to 3+1 seconds.\nBoss Combatants are unimpeded by suspension's effects, snapping out of them after 1 second, receiving instead 300 Strand Damage.\nBoss Combatants still count as being afflicted by the Suspend debuff during its brief duration despite not receiving its effects.\n\nSuspended Guardians are lifted midair, being able to slowly hover horizontally with -40% Movement Speed, and hipfire their weapons for 2+0.5 seconds in a third-person perspective.\n\nUnstoppable Champions are stunned upon being Suspended."
 			],
 			[
 				"",
@@ -10887,7 +10887,7 @@
 			[
 				"Celestial Nighthawk",
 				"",
-				"Replaces Golden Gun with a modified single high-damage shot version.\nGolden Gun Supers no longer receive Roaming Super Ability Regeneration.\n\nModified Golden Gun:\nDeals 12,984 [?] Damage with a 2x Precision Multiplier. Triggers an ignition on hit.\nIgnition damage overrides other sources, always dealing 10% increased damage.\n(85% more damage on Precision Hit compared to 3 Precision Hits+Ignition from Base Marksman Golden Gun).\n\nOn Golden Gun Kill:\nRefunds 33% Super Energy \nEnemy explodes, dealing up to 400 [?] Damage to enemies within ? metres.\n\nOn Weapon Precision Kill:\nGrants additional Golden Gun Super Energy, ranging between 1.5% to 4.5%.\nRnF = 1.5% | Elite = 3% | Miniboss+ = 4.5% | Guardian = 4.5% ",
+				"Replaces Golden Gun with a modified single high-damage shot version.\nGolden Gun Supers no longer receive Roaming Super Ability Regeneration.\n\nModified Golden Gun:\nDeals 12,984 [?] Damage with a 2x Precision Multiplier. Triggers an ignition on hit.\nIgnition damage overrides other sources, always dealing 10% increased damage.\n(85% more damage on Precision Hit compared to 3 Precision Hits+Ignition from Base Marksman Golden Gun).\n\nOn Golden Gun Kill:\nRefunds 33% Super Energy \nEnemy explodes, dealing up to 400 [?] Damage to enemies within ? metres.\n\nOn Weapon Precision Kill:\nGrants additional Golden Gun Super Energy, ranging between 1.5% to 4.5%, up to once every 0.05 seconds.\nRnF = 1.5% | Elite = 3% | Miniboss+ = 4.5% | Guardian = 4.5% ",
 				"Armamentarium",
 				"",
 				"Passively grants a copy of Firepower and an extra Grenade Ability Charge.\n\nWeapon Kills grant 10% Grenade Ability Energy.\n\nOn Grenade Ability Usage:\nRefills Magazine / Dissipates 100% Heat.",
@@ -11076,7 +11076,7 @@
 			[
 				"Gwisin Vest",
 				"",
-				"On Void Invisibility End, while within 15 meters of an enemy:\nTriggers a Snare Bomb on the user that covers a 5 meter radius.\nIncurs a 5 second cooldown between activations. Does not interact with Trapper's Ambush.\n\nWhile in Spectral Blades:\nRefunds up to 28% Super Energy on Heavy Attack based on the amount of Super Kills and Hits.\n12 Point Counter System | Hits add +1, while Kills vary per Enemy Tier.\nT1 Combatant? = +1? | T2? = +1.5 | T3 = +1.75? | T4 = +2 | Guardian = +2.5? \nA hit that instantly kills will count the hit and the kill for the counter.",
+				"On Void Invisibility End, while within 15 meters of an enemy:\nTriggers a Snare Bomb on the user that covers a 5 meter radius.\nIncurs a 5 second cooldown between activations. Does not interact with Trapper's Ambush.\n\nWhile in Spectral Blades:\nGrants up to 28% Super Energy upon regaining Invisibility based on the combined amount of Spectral Blades Kills and Hits.\nA hit that instantly kills will count the hit and the kill for the counter.\n\n5% | 10% | 13% | 15% | 17% | 18% | 20% | 22% | 23% | 25% | 27% | 28%\n\nIncurs a 2 second cooldown upon refunding before counter can be progressed. \nDoes not trigger if the remaining Super Energy is <5%.",
 				"Eternal Warrior",
 				"",
 				"Arc Kills progress a 3-Point Counter, with each kill adding +1, with a 50% chance of +2 instead.\nGrants a stack of Arc Weapon Surge for 11 [6] seconds, up to a maximum of x4 Arc Surge.\nAdditional Arc Kills while at x4 Weapon Surge refresh the buff duration.\n\nOn Fists of Havoc Cast: \nGrants a 75 HP Overshield that negates Precision Damage.\nRegenerates over 7 second after 5 seconds of not receiving damage if Overshield is active.\n\nFists of Havoc Kills grant up to 13% Super Ability Energy, down to 3.25% after 14 [3] kills.\n13% | 12.8% | 12.5% | 12.2% | 11.7% | 11.2% | 10.6% | 9.8% | 9% | 8% | 7% | 5.9% | 4.6% | 3.25% \n12% | 8.7% | 3.25%\nIncurs a 0.5 second cooldown between triggers.\n\nOn Fists of Havoc End:\nGrants x4 Arc Weapon Surge for 30 [6] seconds.",
@@ -11664,7 +11664,7 @@
 			[
 				"Wormhusk Crown",
 				"",
-				"On Class Ability Usage:\nGrants x2 Cure.\n\nUpon reaching 100% Counter Progress by scoring multiple Solar Kills within 3 seconds of each: \nRank-And-File = 34% | Elite+ and Guardians = 50%\nGrants a stack of Burning Souls for 10 seconds, up to a maximum of 3 stacks.\nAll stacks expire at once. Retriggering Burning Souls refreshes the buff duration.\n\nBurning Souls:\n15% increased Solar Grenade, Melee, Class, and Super Ability Damage. Works on Prismatic for Solar too!\nClass Ability Usage healing is enhanced and spreads to allies within 15? meters:\nx1 = x3 Cure.\nx2 = x1 Cure + Restoration x1 for 3+1.5 seconds.\n x3 = x2 Cure + Restoration x1 for 5+2.5 seconds.\nIf Restoration is active, then it will extend its duration by the corresponding duration.",
+				"On Class Ability Usage:\nGrants x2 Cure.\n\nUpon reaching 100% Counter Progress by scoring multiple Solar Kills within 3 seconds of each: \nRank-And-File = 34% | Elite+ and Guardians = 50%\nGrants a stack of Burning Souls for 10 seconds, up to a maximum of 3 stacks.\nAll stacks expire at once. Retriggering Burning Souls refreshes the buff duration.\n\nBurning Souls:\n15% increased Solar Grenade, Melee, Class, and Super Ability Damage. Works on Prismatic for Solar too!\nClass Ability Usage healing is enhanced and spreads to allies within 6 meters.\nx1 = x3 Cure.\nx2 = x1 Cure + Restoration x1 for 3+1.5 seconds.\n x3 = x2 Cure + Restoration x1 for 5+2.5 seconds.\nIf Restoration is active, then it will extend its duration by the corresponding duration.",
 				"Wishful Ignorance",
 				"",
 				"Grants an additional Frenzied Blade Melee Ability Charge.\n\nUpon scoring a Frenzied Blade or Flechette Storm hit:\nGrants a stack of Wish-Dragon's Talons for 2.4 seconds, up to 3 stacks.\nCan only grant 1 stack every 0.3 seconds, preventing multihits from granting more.\n\nWish-Dragon's Talons:\n24% | 60% | 120% Increased Flechette Storm and Frenzied Blade Combatant Damage.\n20% | 50% | 100% Increased Frenzied Blade Damage.\n10% | 25% | 50% Increased Flechette Storm Damage.\n\nBanner of War's Pulses grant 5% Frenzied Blade Melee Ability Energy per ally within 10 meters.\nWearer counts as an ally.",
@@ -12302,7 +12302,7 @@
 				"Elemental Hunger",
 				"",
 				"",
-				"Grants a 🍔Hunger meter that constantly drains at a rate of 2% 🍔Hunger every second.\nScoring a Modifier-Matching Hit grants 5% 🍔Hunger meter.\n\nWhile 🍔Hunger is below 50%:\nElemental Starvation | No effect.\n\nWhile 🍔Hunger is between 50% and 99%:\nElemental Hunger | No positive or negative effects.\n\nUpon reaching 🍔100% Hunger:\nAbility Surge for 20 seconds.\n750% Additional Base Grenade, Melee, Class, and Super Ability Regeneration Rate."
+				"Grants a 🍔Hunger meter that constantly drains at a rate of 2% 🍔Hunger every second.\nScoring a Modifier-Matching Hit grants 5% 🍔Hunger meter.\n\nWhile 🍔Hunger is below 50%:\nElemental Starvation | No effect.\n\nWhile 🍔Hunger is between 50% and 99%:\nElemental Hunger | No positive or negative effects.\n\nUpon reaching 🍔100% Hunger:\nAbility Surge for 20 seconds.\n750% Additional Base Grenade, Melee, Class, and 600% Additional Base Super Ability Regeneration Rate."
 			],
 			[
 				"",
@@ -12400,7 +12400,7 @@
 				"Fury!\n▼",
 				"",
 				"",
-				"Scoring a kill progresses a Kill-based counter by 4%. Counter passively decreases by 1% every 2 seconds.\n\nUpon reaching 100% Fury:\nConsumes the counter to trigger Fury! for 15 seconds and grant 100% Heavy Ammo Reserves.\n\nFury!\nBullets trigger an Elemental-Matching Explosion on impact, dealing 40 Damage over 1 meter.\n?% Additional Base Ability Regeneration Rate.\n0.75x Handling Duration Multiplier and 0.75x Reload Duration Multiplier.\n\nFury! cannot be refreshed until it expires."
+				"Scoring a kill progresses a Kill-based counter by 4%. Counter passively decreases by 1% every 2 seconds.\n\nUpon reaching 100% Fury:\nConsumes the counter to trigger Fury! for 15 seconds and grant 100% Heavy Ammo Reserves.\n\nFury!\nBullets trigger an Elemental-Matching Explosion on impact, dealing 40 Damage over 1 meter.\n750% Additional Base Ability Regeneration Rate.\n0.75x Handling Duration Multiplier and 0.75x Reload Duration Multiplier.\n\nFury! cannot be refreshed until it expires."
 			],
 			[
 				"",
@@ -14208,7 +14208,7 @@
 			[
 				"",
 				"",
-				"Dealing and receiving damage, as well as Kills and Assist all directly contribute to charging your Super Ability.\nOverkill Damage does not count for Super Generation.\n\nPrimary Weapons have the greatest Damage to Super Ratio.\nAll other damage sources are uniquely tweaked, generally being considerably slower than Primary Weapons.\nVaries heavily between Weapon Archetype.\n\nSuper Energy Gain from kills scale based on the Enemy Rank Tier, as well as Mods and Perks. Assists are worth half a kill.\n\nSuper Tiers grant an additional multiplier to Active Generation.\nT1 = -20% | T2 = -10% | T3 = 0% | T4 = +10% | T5 = +20%"
+				"Dealing and receiving damage, as well as Kills and Assist all directly contribute to charging your Super Ability.\nOverkill Damage does not count for Super Generation.\n\nPrimary Weapons have the greatest Damage to Super Ratio.\nRoaming Supers intrinsically generate ~150% more Super Energy for each point of damage.\nAll other damage sources are uniquely tweaked, generally being considerably slower than Primary Weapons.\nVaries heavily between Weapon Archetype.\n\nSuper Energy Gain from kills scale based on the Enemy Rank Tier, as well as Mods and Perks. Assists are worth half a kill.\n\nSuper Tiers grant an additional multiplier to Active Generation.\nT1 = -20% | T2 = -10% | T3 = 0% | T4 = +10% | T5 = +20%"
 			],
 			[],
 			[
@@ -14808,7 +14808,7 @@
 		[
 			"Weapon Perks:7:2",
 			{
-				"text": "Scoring hits against Non-Matching Combatant Shields or Barrier Champion Shields grants a stacking Shield Damage Buff.\nShield Damage Buff scales up to 50% ↑70% at 15 stacks, with each Weapon Archetype granting different stacks per hit.\nBuff is removed upon hitting a Matching Shield or an Unshielded Combatant.\n\nDamage Buff per Hit | Stacking Behavior | Weapon Archetypes\n10% ↑14% | x3 Stacks or 5 Hits to Max | Auto Rifles, Machine Guns, Pulse Rifles, Trace Rifles\nFusion Rifles.\n10% ↑14% per hit, up to 50% ↑69.5%:  22% ↑31% per hit, up to 44.5% ↑61.5%: Linear Fusion Rifles.\n25% ↑34.5% per hit, up to 50% ↑69.5%: Bows, Glaives, Hand Cannons, and Scout Rifles.",
+				"text": "Scoring hits against Non-Matching Combatant Shields or Barrier Champion Shields grants a stacking Shield Damage Buff.\nShield Damage Buff scales up to 50% ↑70% at 15 stacks, with each Weapon Archetype granting different stacks per hit.\nBuff is removed upon hitting a Matching Shield or an Unshielded Combatant.\n\nDamage Buff per Hit | Stacking Behavior | Weapon Archetypes\n10% ↑14% | 5 Hits to Max | Auto Rifles, Fusion Rifles, Machine Guns, Pulse Rifles, Sidearm, Shotgun, SMG, Trace Rifles\n25% ↑35% | 2 Hits to Max | Bow, Glaive, Hand Cannon, Linear Fusion Rifle, Scout Rifle, Sniper Rifle, Sword",
 				"runs": [
 					{
 						"start": 0,
@@ -14943,140 +14943,85 @@
 					},
 					{
 						"start": 379,
-						"end": 424
+						"end": 411
+					},
+					{
+						"start": 411,
+						"end": 424,
+						"color": "rgb(99, 210, 117)"
 					},
 					{
 						"start": 424,
-						"end": 436,
+						"end": 426
+					},
+					{
+						"start": 426,
+						"end": 438,
 						"color": "rgb(164, 129, 225)"
 					},
 					{
-						"start": 436,
-						"end": 452
+						"start": 438,
+						"end": 463
 					},
 					{
-						"start": 452,
-						"end": 465,
-						"color": "rgb(147, 196, 125)"
+						"start": 463,
+						"end": 470,
+						"color": "rgb(99, 210, 117)"
 					},
 					{
-						"start": 465,
-						"end": 478,
-						"color": "rgb(147, 196, 125)"
+						"start": 470,
+						"end": 477
 					},
 					{
-						"start": 478,
-						"end": 480
+						"start": 477,
+						"end": 490,
+						"color": "rgb(99, 210, 117)"
 					},
 					{
-						"start": 480,
-						"end": 484,
-						"color": "rgb(213, 166, 189)"
+						"start": 490,
+						"end": 494,
+						"color": "rgb(164, 194, 244)"
 					},
 					{
-						"start": 484,
-						"end": 488,
+						"start": 494,
+						"end": 498,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 488,
-						"end": 508,
-						"color": "rgb(213, 166, 189)"
+						"start": 498,
+						"end": 522
 					},
 					{
-						"start": 508,
-						"end": 514,
-						"color": "rgb(255, 217, 102)"
+						"start": 522,
+						"end": 528,
+						"color": "rgb(99, 210, 117)"
 					},
 					{
-						"start": 514,
-						"end": 515,
-						"color": "rgb(213, 166, 189)"
+						"start": 528,
+						"end": 543
 					},
 					{
-						"start": 515,
-						"end": 516
-					},
-					{
-						"start": 516,
-						"end": 517,
-						"color": "rgb(213, 166, 189)"
-					},
-					{
-						"start": 517,
-						"end": 521,
-						"color": "rgb(213, 166, 189)"
-					},
-					{
-						"start": 521,
-						"end": 525,
-						"color": "rgb(255, 217, 102)"
-					},
-					{
-						"start": 525,
-						"end": 547,
-						"color": "rgb(213, 166, 189)"
-					},
-					{
-						"start": 547,
-						"end": 553,
-						"color": "rgb(255, 217, 102)"
-					},
-					{
-						"start": 553,
-						"end": 554,
-						"color": "rgb(213, 166, 189)"
-					},
-					{
-						"start": 554,
-						"end": 555
-					},
-					{
-						"start": 555,
-						"end": 575,
+						"start": 543,
+						"end": 562,
 						"color": "rgb(164, 129, 225)"
 					},
 					{
-						"start": 575,
+						"start": 562,
 						"end": 577
 					},
 					{
 						"start": 577,
-						"end": 581,
-						"color": "rgb(213, 166, 189)"
+						"end": 589,
+						"color": "rgb(99, 210, 117)"
 					},
 					{
-						"start": 581,
-						"end": 587,
-						"color": "rgb(255, 217, 102)"
+						"start": 589,
+						"end": 591
 					},
 					{
-						"start": 587,
-						"end": 607,
-						"color": "rgb(213, 166, 189)"
-					},
-					{
-						"start": 607,
-						"end": 613,
-						"color": "rgb(255, 217, 102)"
-					},
-					{
-						"start": 613,
-						"end": 614,
-						"color": "rgb(213, 166, 189)"
-					},
-					{
-						"start": 614,
-						"end": 621
-					},
-					{
-						"start": 621,
-						"end": 628,
-						"color": "rgb(147, 196, 125)"
-					},
-					{
-						"start": 628,
-						"end": 661
+						"start": 591,
+						"end": 596,
+						"color": "rgb(164, 129, 225)"
 					}
 				]
 			}
@@ -21733,7 +21678,7 @@
 		[
 			"Weapon Perks:62:2",
 			{
-				"text": "Grants up to +20 ↑+22 Range, +50 ↑+55 Handling, 0.8x Handling Duration Multiplier, and -10% ↑-11% Accuracy Cone Size, and -10% ↑-11% Hipfire Accuracy Cone Size at 0% Heat.\nPerk strength decreases in steps of 10% for every 10% Heat generated, providing NO EFFECT at 50% Heat.\n\nSpecial Weapons receive halved benefits.",
+				"text": "Grants up to +20 ↑+22 Range, +50 ↑+55 Handling, 0.8x Handling Duration Multiplier, and -10% ↑-11% Accuracy Cone Size, and -10% ↑-11% Accuracy Cone Growth at 0% Heat.\nPerk strength decreases as Heat is generated, providing NO EFFECT beyond 50% Heat.\n0% = 1x | 10% = 1x | 15% = 0.76x | 20% = 0.723x | 25% = 0.686x | 30% = 0.648x | 35% = 0.611x | 40% = 0.574x | 45% = 0.537x | 49% = 0.5x\n\nSpecial Weapons receive halved benefits.",
 				"runs": [
 					{
 						"start": 0,
@@ -21773,56 +21718,151 @@
 					},
 					{
 						"start": 132,
-						"end": 163
+						"end": 157
 					},
 					{
-						"start": 163,
-						"end": 170,
+						"start": 157,
+						"end": 164,
 						"color": "rgb(252, 229, 205)"
 					},
 					{
-						"start": 170,
-						"end": 186
+						"start": 164,
+						"end": 180
 					},
 					{
-						"start": 186,
-						"end": 195,
+						"start": 180,
+						"end": 189,
 						"color": "rgb(246, 178, 107)"
 					},
 					{
-						"start": 195,
+						"start": 189,
+						"end": 193
+					},
+					{
+						"start": 193,
+						"end": 197,
+						"color": "rgb(224, 162, 97)"
+					},
+					{
+						"start": 197,
 						"end": 222
 					},
 					{
 						"start": 222,
-						"end": 230,
-						"color": "rgb(224, 162, 97)"
-					},
-					{
-						"start": 230,
-						"end": 252
-					},
-					{
-						"start": 252,
-						"end": 261,
+						"end": 231,
 						"color": "rgb(224, 102, 102)"
 					},
 					{
-						"start": 261,
-						"end": 265
+						"start": 231,
+						"end": 239
 					},
 					{
-						"start": 265,
-						"end": 273,
+						"start": 239,
+						"end": 247,
 						"color": "rgb(255, 153, 0)"
 					},
 					{
-						"start": 273,
-						"end": 276
+						"start": 247,
+						"end": 249
 					},
 					{
-						"start": 276,
-						"end": 316,
+						"start": 249,
+						"end": 251,
+						"color": "rgb(224, 162, 97)"
+					},
+					{
+						"start": 251,
+						"end": 259
+					},
+					{
+						"start": 259,
+						"end": 262,
+						"color": "rgb(224, 162, 97)"
+					},
+					{
+						"start": 262,
+						"end": 270
+					},
+					{
+						"start": 270,
+						"end": 273,
+						"color": "rgb(224, 162, 97)"
+					},
+					{
+						"start": 273,
+						"end": 284
+					},
+					{
+						"start": 284,
+						"end": 287,
+						"color": "rgb(224, 162, 97)"
+					},
+					{
+						"start": 287,
+						"end": 299
+					},
+					{
+						"start": 299,
+						"end": 302,
+						"color": "rgb(224, 162, 97)"
+					},
+					{
+						"start": 302,
+						"end": 314
+					},
+					{
+						"start": 314,
+						"end": 317,
+						"color": "rgb(224, 162, 97)"
+					},
+					{
+						"start": 317,
+						"end": 329
+					},
+					{
+						"start": 329,
+						"end": 332,
+						"color": "rgb(224, 162, 97)"
+					},
+					{
+						"start": 332,
+						"end": 344
+					},
+					{
+						"start": 344,
+						"end": 347,
+						"color": "rgb(224, 162, 97)"
+					},
+					{
+						"start": 347,
+						"end": 359
+					},
+					{
+						"start": 359,
+						"end": 362,
+						"color": "rgb(224, 162, 97)"
+					},
+					{
+						"start": 362,
+						"end": 363,
+						"color": "rgb(246, 178, 107)"
+					},
+					{
+						"start": 363,
+						"end": 374
+					},
+					{
+						"start": 374,
+						"end": 377,
+						"color": "rgb(224, 162, 97)"
+					},
+					{
+						"start": 377,
+						"end": 386
+					},
+					{
+						"start": 386,
+						"end": 426,
 						"color": "rgb(147, 196, 125)"
 					}
 				]
@@ -23780,7 +23820,7 @@
 		[
 			"Weapon Perks:85:2",
 			{
-				"text": "Upon scoring a hit:\nGrants stacks of Enlightened Action for 2 seconds, up to a maximum of 12 stacks.\nEnlightened Action grants +4.2 Handling, 0.95x Handling Duration Multipliers, and +4.2 Reload Speed per stack.\nScales up to +50 Handling and +50 Reload Speed at 12 stacks.\n\nHand Cannon hits grant 3 stacks. Bow hits grant ? stacks.\nAutomatic Weapons grant 1 stack per hit.",
+				"text": "Upon scoring a hit:\nGrants stacks of Enlightened Action for 2 seconds, up to a maximum of 12 stacks.\n\nEnlightened Action grants +4.2 Handling, 0.95x Handling Duration Multipliers, and +4.2 Reload Speed per stack.\nGrants up to +50 Handling and +50 Reload Speed at 12 stacks.\n\nStacking per Weapon Archetype:\n1 Stack x Hit = Auto Rifle, SMG, Machine Gun, Trace Rifle, Fusion Rifle.\n2 Stacks x Hit = Pulse Rifle, Sidearm\n3 Stacks x Hit = Bow, Glaive, Grenade Launcher, Hand Cannon, Linear Fusion Rifle, Rocket Launcher, Sniper Rifle, Shotgun ",
 				"runs": [
 					{
 						"start": 0,
@@ -23805,29 +23845,142 @@
 					},
 					{
 						"start": 55,
-						"end": 100
-					},
-					{
-						"start": 100,
 						"end": 101
 					},
 					{
 						"start": 101,
-						"end": 119,
+						"end": 102
+					},
+					{
+						"start": 102,
+						"end": 120,
 						"color": "rgb(162, 196, 201)"
 					},
 					{
-						"start": 119,
-						"end": 245
-					},
-					{
-						"start": 245,
-						"end": 246,
-						"color": "rgb(255, 217, 102)"
+						"start": 120,
+						"end": 246
 					},
 					{
 						"start": 246,
-						"end": 372
+						"end": 247,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 247,
+						"end": 275
+					},
+					{
+						"start": 275,
+						"end": 284,
+						"color": "rgb(162, 196, 201)"
+					},
+					{
+						"start": 284,
+						"end": 306
+					},
+					{
+						"start": 306,
+						"end": 319,
+						"color": "rgb(162, 196, 201)"
+					},
+					{
+						"start": 319,
+						"end": 339
+					},
+					{
+						"start": 339,
+						"end": 350,
+						"color": "rgb(164, 129, 225)"
+					},
+					{
+						"start": 350,
+						"end": 352
+					},
+					{
+						"start": 352,
+						"end": 363,
+						"color": "rgb(99, 210, 117)"
+					},
+					{
+						"start": 363,
+						"end": 365
+					},
+					{
+						"start": 365,
+						"end": 377,
+						"color": "rgb(99, 210, 117)"
+					},
+					{
+						"start": 377,
+						"end": 379
+					},
+					{
+						"start": 379,
+						"end": 393,
+						"color": "rgb(162, 196, 201)"
+					},
+					{
+						"start": 393,
+						"end": 417
+					},
+					{
+						"start": 417,
+						"end": 431,
+						"color": "rgb(162, 196, 201)"
+					},
+					{
+						"start": 431,
+						"end": 439
+					},
+					{
+						"start": 439,
+						"end": 445,
+						"color": "rgb(99, 210, 117)"
+					},
+					{
+						"start": 445,
+						"end": 447
+					},
+					{
+						"start": 447,
+						"end": 463,
+						"color": "rgb(164, 129, 225)"
+					},
+					{
+						"start": 463,
+						"end": 478
+					},
+					{
+						"start": 478,
+						"end": 497,
+						"color": "rgb(164, 129, 225)"
+					},
+					{
+						"start": 497,
+						"end": 499
+					},
+					{
+						"start": 499,
+						"end": 514,
+						"color": "rgb(164, 129, 225)"
+					},
+					{
+						"start": 514,
+						"end": 516
+					},
+					{
+						"start": 516,
+						"end": 528,
+						"color": "rgb(99, 210, 117)"
+					},
+					{
+						"start": 528,
+						"end": 530
+					},
+					{
+						"start": 530,
+						"end": 538,
+						"color": "rgb(99, 210, 117)"
 					}
 				]
 			}
@@ -24567,7 +24720,7 @@
 		[
 			"Weapon Perks:93:2",
 			{
-				"text": "On Weapon Kill:\nGrants Reload Speed and Reload Duration Multiplier per stack for 3.5 seconds, up to a maximum of 5 stacks.\nBuff persist through stow.\n\n+8 ↑+13 | +50 ↑+55 | +60 ↑+65 | +75 ↑+85 | +100 ↑+100 Reload Speed.\n0.975x | 0.9x | 0.87x | 0.84x | 0.8x Reload Duration Multiplier.",
+				"text": "On Weapon Kill:\nGrants Reload Speed and Reload Duration Multiplier per stack for 3.5 seconds, up to a maximum of 5 stacks.\nBuff persist through stow.\n\n+10 ↑+15 | +50 ↑+55 | +63 ↑+65 | +79 ↑+85 | +100 ↑+100 Reload Speed.\n0.975x | 0.9x | 0.87x | 0.84x | 0.8x Reload Duration Multiplier.",
 				"runs": [
 					{
 						"start": 0,
@@ -24599,52 +24752,52 @@
 					},
 					{
 						"start": 151,
-						"end": 154
+						"end": 155
 					},
 					{
-						"start": 154,
-						"end": 159,
+						"start": 155,
+						"end": 160,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 159,
-						"end": 165
+						"start": 160,
+						"end": 166
 					},
 					{
-						"start": 165,
-						"end": 169,
+						"start": 166,
+						"end": 170,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 169,
-						"end": 176
+						"start": 170,
+						"end": 177
 					},
 					{
-						"start": 176,
-						"end": 180,
+						"start": 177,
+						"end": 181,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 180,
-						"end": 187
+						"start": 181,
+						"end": 188
 					},
 					{
-						"start": 187,
-						"end": 191,
+						"start": 188,
+						"end": 192,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 191,
-						"end": 199
+						"start": 192,
+						"end": 200
 					},
 					{
-						"start": 199,
-						"end": 204,
+						"start": 200,
+						"end": 205,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 204,
-						"end": 283
+						"start": 205,
+						"end": 284
 					}
 				]
 			}
@@ -29306,7 +29459,7 @@
 		[
 			"Weapon Perks:146:2",
 			{
-				"text": "Passively grants +10 Reload Speed.\n\nUpon finishing a reload within 10 seconds of a Weapon Kill:\n40% Increased damage for (2 x Kills) +2 ↑+3 seconds, up to a maximum of 17 seconds by scoring 7 Kills.\n\nFinishing a reload within 10 seconds of the last Weapon Kill extends the buff duration by (2 x Kills) + 2 ↑+3 seconds to the timer, up to 20 seconds.\nKill counter persists through stows. Kill counter is reset upon finishing a reload. \nDuration extension can be triggered multiple times for +2 ↑+3 second extensions as long as the reload finishes within 10 seconds of the last kill.",
+				"text": "Passively grants +10 Reload Speed.\n\nUpon finishing a reload within 10 seconds of a Weapon Kill:\n40% Increased damage for (2 x Kills) +2 ↑+3 seconds, up to a maximum of 17 seconds by scoring 7 Kills.\n\nFinishing a reload within 10 seconds of the last Weapon Kill extends the buff duration by (2 x Kills) + 2 ↑+3 seconds to the timer, up to 20 seconds.\nKill Counter is reset upon initially triggering Mega Kill Clip or extending its effect.\n\nKill-Reload condition persists through stow, with the kill counter being reset. \nDuration extension can be triggered multiple times for +2 ↑+3 second extensions as long as the reload finishes within 10 seconds of the last kill.",
 				"runs": [
 					{
 						"start": 0,
@@ -29368,20 +29521,20 @@
 					},
 					{
 						"start": 309,
-						"end": 350
+						"end": 439
 					},
 					{
-						"start": 350,
-						"end": 493
+						"start": 439,
+						"end": 578
 					},
 					{
-						"start": 493,
-						"end": 496,
+						"start": 578,
+						"end": 581,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 496,
-						"end": 581
+						"start": 581,
+						"end": 666
 					}
 				]
 			}
@@ -48838,7 +48991,7 @@
 		[
 			"Weapon Perks:404:2",
 			{
-				"text": "Passively grants 8% increased damage towards Combatant Shields.\n\nUpon breaking a Combatant Shield:\nPrimary and Power Weapons grant 6% ↑8% Special Ammo Progress.\nSpecial Weapons grant 6% ↑8% Heavy Ammo Progress.",
+				"text": "Passively grants 10% increased damage towards Combatant Shields.\n\nUpon breaking a Combatant Shield:\nPrimary and Power Weapons grant 6% ↑8% Special Ammo Progress.\nSpecial Weapons grant 6% ↑8% Heavy Ammo Progress.",
 				"runs": [
 					{
 						"start": 0,
@@ -48847,114 +49000,114 @@
 					},
 					{
 						"start": 17,
-						"end": 62,
+						"end": 63,
 						"color": "rgb(164, 194, 244)"
 					},
 					{
-						"start": 62,
-						"end": 64,
+						"start": 63,
+						"end": 65,
 						"color": "rgb(204, 204, 204)"
-					},
-					{
-						"start": 64,
-						"end": 65
 					},
 					{
 						"start": 65,
-						"end": 70,
+						"end": 66
+					},
+					{
+						"start": 66,
+						"end": 71,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 70,
-						"end": 79,
+						"start": 71,
+						"end": 80,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 79,
-						"end": 81,
+						"start": 80,
+						"end": 82,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 81,
-						"end": 97,
+						"start": 82,
+						"end": 98,
 						"color": "rgb(164, 194, 244)"
 					},
 					{
-						"start": 97,
-						"end": 99,
+						"start": 98,
+						"end": 100,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 99,
-						"end": 107,
+						"start": 100,
+						"end": 108,
 						"color": "rgb(153, 153, 153)"
 					},
 					{
-						"start": 107,
-						"end": 111,
+						"start": 108,
+						"end": 112,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 111,
-						"end": 117,
+						"start": 112,
+						"end": 118,
 						"color": "rgb(164, 129, 225)"
 					},
 					{
-						"start": 117,
-						"end": 131,
+						"start": 118,
+						"end": 132,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 131,
-						"end": 134,
+						"start": 132,
+						"end": 135,
 						"color": "rgb(99, 210, 117)"
 					},
 					{
-						"start": 134,
-						"end": 137,
+						"start": 135,
+						"end": 138,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 137,
-						"end": 159,
+						"start": 138,
+						"end": 160,
 						"color": "rgb(99, 210, 117)"
 					},
 					{
-						"start": 159,
-						"end": 161
+						"start": 160,
+						"end": 162
 					},
 					{
-						"start": 161,
-						"end": 177,
+						"start": 162,
+						"end": 178,
 						"color": "rgb(99, 210, 117)"
 					},
 					{
-						"start": 177,
-						"end": 182
-					},
-					{
-						"start": 182,
-						"end": 183,
-						"color": "rgb(204, 204, 204)"
+						"start": 178,
+						"end": 183
 					},
 					{
 						"start": 183,
-						"end": 186,
+						"end": 184,
+						"color": "rgb(204, 204, 204)"
+					},
+					{
+						"start": 184,
+						"end": 187,
 						"color": "rgb(164, 129, 225)"
 					},
 					{
-						"start": 186,
-						"end": 189,
+						"start": 187,
+						"end": 190,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 189,
-						"end": 209,
+						"start": 190,
+						"end": 210,
 						"color": "rgb(164, 129, 225)"
 					},
 					{
-						"start": 209,
-						"end": 210,
+						"start": 210,
+						"end": 211,
 						"color": "rgb(204, 204, 204)"
 					}
 				]
@@ -52689,186 +52842,473 @@
 		[
 			"Weapon Perks:439:2",
 			{
-				"text": "Dealing damage or scoring kills increments a Damage based counter towards stat bonuses.\n100% Counter is displayed as x5 Willing Vessel. Counter constantly decreases by 2.2% every 0.5 seconds.\n\nVisual Buff Stacks to Damage Thresholds:\nAuto: ? | ? | ? | ? | ?\nBow: ~180 | ~750 | ? | ? | ?\nSidearm: ? | ? | ? | ? | ?\nSMG : ? | ? | ? | ? | ?\nFusion Rifle: ? | ? | ? | ? | ?\nGlaive: ? | ? | ? | ? | ?\nGL: I | don't | think | so | lmao\nLFR: ~380 | ~1750 | ~3450 | ~4150 | ~6200\nMG: ~385 | ? | ? | ? | ?\nSword: ? | ? | ? | ? | ?\n\nGrants a continuously increasing Stability, Handling, Reload Speed, and Charge Rate stat bonus as more damage/kills are scored.\nStat Bonuses (at the start of the stack):\nx1 = +? Stability, +? Handling, +2? Reload Speed, 0.?x Draw/Charge Time Multiplier, and +20 Charge Rate\nx2 = +? Stability, +? Handling, +5 Reload Speed, 0.?x Draw/Charge Time Multiplier, and +40 Charge Rate\nx3 = +? Stability, +? Handling, +10 Reload Speed, 0.?x Draw/Charge Time Multiplier, and +50 Charge Rate\nx4 = +? Stability, +? Handling, +25 Reload Speed, 0.?x Draw/Charge Time Multiplier, and +70 Charge Rate\nx5 = +30 ↑+35 Stability, +30 ↑+35 Handling, +30 ↑+35 Reload Speed, 0.85x ↑0.8x Draw/Charge Time Multiplier, and +60 ↑+65 Charge Rate\n\nThis is basically Target Lock's S Curve mixed with Field-Tested on top of being actually damage based, so it is much harder to test, sorry!",
+				"text": "Dealing damage or scoring kills increments a 90-point counter that grants various stat bonuses.\nReaching the 72 point threshold displays as x5 Willing Vessel and maximizes the stat bonuses.\nCounter constantly decays at a rate of -1 point every 0.5 seconds (-2/s), fully emptying after 45 seconds. \nReaching 90 points allows a grace period of 9 seconds before decaying under x5.\n\nPrimary/Special Weapon Kills grant +3 [+30] Points. Heavy Weapon Kills grant +12 [+30] Points.\nx1 = >4.5 points | x2 = 18 points | x3 = 36 points | x4 = 54 points | x5 = 72 points.\nGrants +1 Point for every 35 Primary | 45 Special | 65 Heavy damage dealt. Ignores Power Level Delta.\nCounter Progress for Kills and Damage are both increased by 50% while an ally is within 15 meters, and by 100% while 2+ allies are within 15 meters.\n\nWilling Vessel:\nScales up to +30 ↑+35 Stability, +30 ↑+35 Handling, +30 ↑+35 Reload Speed, 0.85x ↑0.8x Draw/Charge Time Multiplier, and +60 ↑+65 Charge Rate at x5 stacks (72 Points).\n\nWilling Vessel x1 = Up to +6 ↑+7 Stability, Handling, Reload Speed, 0.97x ↑0.96x Draw/Charge Time Multiplier, and +12 ↑+13 Charge Time.\nWilling Vessel x2 = Up to +14 ↑+17 Stability, Handling, Reload Speed, 0.93x ↑0.91x Draw/Charge Time Multiplier, and +28 ↑+31Charge Time.\nWilling Vessel x3 = Up to +22 ↑+26 Stability, Handling, Reload Speed, 0.89x ↑0.85x Draw/Charge Time Multiplier, and +44 ↑+48 Charge Time.\nWilling Vessel x4 = Up to +30 ↑+35 Stability, Handling, Reload Speed, 0.85x ↑0.8x Draw/Charge Time Multiplier, and +60 ↑+65 Charge Time.",
 				"runs": [
 					{
 						"start": 0,
-						"end": 117
+						"end": 45
 					},
 					{
-						"start": 117,
-						"end": 134,
+						"start": 45,
+						"end": 61,
 						"color": "rgb(93, 182, 158)"
 					},
 					{
-						"start": 134,
-						"end": 193
+						"start": 61,
+						"end": 109
 					},
 					{
-						"start": 193,
-						"end": 211,
-						"color": "rgb(137, 205, 209)"
+						"start": 109,
+						"end": 127,
+						"color": "rgb(93, 182, 158)"
 					},
 					{
-						"start": 211,
-						"end": 233
+						"start": 127,
+						"end": 140
 					},
 					{
-						"start": 233,
-						"end": 234
+						"start": 140,
+						"end": 157,
+						"color": "rgb(93, 182, 158)"
 					},
 					{
-						"start": 234,
-						"end": 238,
-						"color": "rgb(99, 210, 117)"
+						"start": 157,
+						"end": 190
 					},
 					{
-						"start": 238,
-						"end": 258
+						"start": 190,
+						"end": 307,
+						"color": "rgb(224, 102, 102)"
 					},
 					{
-						"start": 258,
-						"end": 261,
-						"color": "rgb(187, 165, 243)"
+						"start": 307,
+						"end": 316,
+						"color": "rgb(93, 182, 158)"
 					},
 					{
-						"start": 261,
-						"end": 287
+						"start": 316,
+						"end": 374,
+						"color": "rgb(224, 102, 102)"
 					},
 					{
-						"start": 287,
-						"end": 294,
-						"color": "rgb(137, 205, 209)"
-					},
-					{
-						"start": 294,
-						"end": 314
-					},
-					{
-						"start": 314,
-						"end": 318,
-						"color": "rgb(99, 210, 117)"
-					},
-					{
-						"start": 318,
-						"end": 338
-					},
-					{
-						"start": 338,
-						"end": 350,
-						"color": "rgb(187, 165, 243)"
-					},
-					{
-						"start": 350,
-						"end": 370
-					},
-					{
-						"start": 370,
+						"start": 374,
 						"end": 376,
-						"color": "rgb(99, 210, 117)"
+						"color": "rgb(93, 182, 158)"
 					},
 					{
 						"start": 376,
-						"end": 396
+						"end": 379,
+						"color": "rgb(224, 102, 102)"
 					},
 					{
-						"start": 396,
-						"end": 398,
-						"color": "rgb(137, 205, 209)"
+						"start": 379,
+						"end": 386,
+						"color": "rgb(153, 153, 153)"
 					},
 					{
-						"start": 398,
-						"end": 430
+						"start": 386,
+						"end": 387
 					},
 					{
-						"start": 430,
-						"end": 433,
-						"color": "rgb(187, 165, 243)"
+						"start": 387,
+						"end": 394,
+						"color": "rgb(99, 210, 117)"
 					},
 					{
-						"start": 433,
-						"end": 472
+						"start": 394,
+						"end": 414
+					},
+					{
+						"start": 414,
+						"end": 416,
+						"color": "rgb(164, 194, 244)"
+					},
+					{
+						"start": 416,
+						"end": 417
+					},
+					{
+						"start": 417,
+						"end": 422,
+						"color": "rgb(234, 153, 153)"
+					},
+					{
+						"start": 422,
+						"end": 423
+					},
+					{
+						"start": 423,
+						"end": 429,
+						"color": "rgb(93, 182, 158)"
+					},
+					{
+						"start": 429,
+						"end": 431
+					},
+					{
+						"start": 431,
+						"end": 449,
+						"color": "rgb(164, 129, 225)"
+					},
+					{
+						"start": 449,
+						"end": 456
+					},
+					{
+						"start": 456,
+						"end": 459,
+						"color": "rgb(164, 194, 244)"
+					},
+					{
+						"start": 459,
+						"end": 460
+					},
+					{
+						"start": 460,
+						"end": 465,
+						"color": "rgb(234, 153, 153)"
+					},
+					{
+						"start": 465,
+						"end": 466
+					},
+					{
+						"start": 466,
+						"end": 472,
+						"color": "rgb(93, 182, 158)"
 					},
 					{
 						"start": 472,
-						"end": 474,
-						"color": "rgb(137, 205, 209)"
+						"end": 474
 					},
 					{
 						"start": 474,
-						"end": 497
+						"end": 560,
+						"color": "rgb(93, 182, 158)"
 					},
 					{
-						"start": 497,
-						"end": 502,
-						"color": "rgb(187, 165, 243)"
+						"start": 560,
+						"end": 567
 					},
 					{
-						"start": 502,
-						"end": 1117
+						"start": 567,
+						"end": 575,
+						"color": "rgb(93, 182, 158)"
 					},
 					{
-						"start": 1117,
-						"end": 1122,
+						"start": 575,
+						"end": 586
+					},
+					{
+						"start": 586,
+						"end": 596,
+						"color": "rgb(153, 153, 153)"
+					},
+					{
+						"start": 596,
+						"end": 599
+					},
+					{
+						"start": 599,
+						"end": 609,
+						"color": "rgb(99, 210, 117)"
+					},
+					{
+						"start": 609,
+						"end": 612
+					},
+					{
+						"start": 612,
+						"end": 620,
+						"color": "rgb(164, 129, 225)"
+					},
+					{
+						"start": 620,
+						"end": 635
+					},
+					{
+						"start": 635,
+						"end": 662,
+						"color": "rgb(224, 102, 102)"
+					},
+					{
+						"start": 662,
+						"end": 678,
+						"color": "rgb(93, 182, 158)"
+					},
+					{
+						"start": 678,
+						"end": 709
+					},
+					{
+						"start": 709,
+						"end": 719,
+						"color": "rgb(182, 215, 168)"
+					},
+					{
+						"start": 719,
+						"end": 722
+					},
+					{
+						"start": 722,
+						"end": 725,
+						"color": "rgb(93, 182, 158)"
+					},
+					{
+						"start": 725,
+						"end": 735
+					},
+					{
+						"start": 735,
+						"end": 740,
+						"color": "rgb(164, 194, 244)"
+					},
+					{
+						"start": 740,
+						"end": 768
+					},
+					{
+						"start": 768,
+						"end": 772,
+						"color": "rgb(93, 182, 158)"
+					},
+					{
+						"start": 772,
+						"end": 779
+					},
+					{
+						"start": 779,
+						"end": 788,
+						"color": "rgb(164, 194, 244)"
+					},
+					{
+						"start": 788,
+						"end": 812
+					},
+					{
+						"start": 812,
+						"end": 828,
+						"color": "rgb(93, 182, 158)"
+					},
+					{
+						"start": 828,
+						"end": 845
+					},
+					{
+						"start": 845,
+						"end": 850,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 1122,
-						"end": 1137
+						"start": 850,
+						"end": 865
 					},
 					{
-						"start": 1137,
-						"end": 1142,
+						"start": 865,
+						"end": 870,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 1142,
-						"end": 1156
+						"start": 870,
+						"end": 884
 					},
 					{
-						"start": 1156,
-						"end": 1160,
+						"start": 884,
+						"end": 888,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 1160,
-						"end": 1181
+						"start": 888,
+						"end": 909
 					},
 					{
-						"start": 1181,
-						"end": 1186,
+						"start": 909,
+						"end": 914,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 1186,
-						"end": 1224
+						"start": 914,
+						"end": 948
 					},
 					{
-						"start": 1224,
-						"end": 1228,
+						"start": 948,
+						"end": 951,
+						"color": "rgb(164, 129, 225)"
+					},
+					{
+						"start": 951,
+						"end": 952
+					},
+					{
+						"start": 952,
+						"end": 956,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 1228,
-						"end": 1293
+						"start": 956,
+						"end": 957
 					},
 					{
-						"start": 1293,
-						"end": 1305,
-						"color": "rgb(106, 168, 79)"
+						"start": 957,
+						"end": 968,
+						"color": "rgb(164, 129, 225)"
 					},
 					{
-						"start": 1305,
-						"end": 1322
+						"start": 968,
+						"end": 972
 					},
 					{
-						"start": 1322,
-						"end": 1343,
-						"color": "rgb(221, 126, 107)"
+						"start": 972,
+						"end": 993,
+						"color": "rgb(93, 182, 158)"
 					},
 					{
-						"start": 1343,
-						"end": 1381
+						"start": 993,
+						"end": 996
+					},
+					{
+						"start": 996,
+						"end": 1013,
+						"color": "rgb(93, 182, 158)"
+					},
+					{
+						"start": 1013,
+						"end": 1025
+					},
+					{
+						"start": 1025,
+						"end": 1028,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 1028,
+						"end": 1070
+					},
+					{
+						"start": 1070,
+						"end": 1076,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 1076,
+						"end": 1114
+					},
+					{
+						"start": 1114,
+						"end": 1118,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 1118,
+						"end": 1132
+					},
+					{
+						"start": 1132,
+						"end": 1149,
+						"color": "rgb(93, 182, 158)"
+					},
+					{
+						"start": 1149,
+						"end": 1162
+					},
+					{
+						"start": 1162,
+						"end": 1166,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 1166,
+						"end": 1208
+					},
+					{
+						"start": 1208,
+						"end": 1214,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 1214,
+						"end": 1252
+					},
+					{
+						"start": 1252,
+						"end": 1256,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 1256,
+						"end": 1269
+					},
+					{
+						"start": 1269,
+						"end": 1286,
+						"color": "rgb(93, 182, 158)"
+					},
+					{
+						"start": 1286,
+						"end": 1299
+					},
+					{
+						"start": 1299,
+						"end": 1303,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 1303,
+						"end": 1345
+					},
+					{
+						"start": 1345,
+						"end": 1351,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 1351,
+						"end": 1389
+					},
+					{
+						"start": 1389,
+						"end": 1393,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 1393,
+						"end": 1407
+					},
+					{
+						"start": 1407,
+						"end": 1424,
+						"color": "rgb(93, 182, 158)"
+					},
+					{
+						"start": 1424,
+						"end": 1437
+					},
+					{
+						"start": 1437,
+						"end": 1441,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 1441,
+						"end": 1483
+					},
+					{
+						"start": 1483,
+						"end": 1488,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 1488,
+						"end": 1526
+					},
+					{
+						"start": 1526,
+						"end": 1530,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 1530,
+						"end": 1543
 					}
 				]
 			}
@@ -55134,7 +55574,7 @@
 		[
 			"Armor Perks:18:2",
 			{
-				"text": "2 Piece | Cursed Fist\n\nPassively grants 50% Damage Resist against Cursed Thrall.\n\nOn Melee Kill:\nCauses the enemy to explode, dealing up to ? [?] Arc? Damage over a 6 meter radius.\nGlaive Melees also trigger it.\nIncurs a 0.5? second cooldown between triggers.",
+				"text": "2 Piece | Cursed Fist\n\nPassively grants 50% Damage Resist against Cursed Thrall.\n\nOn Melee Kill:\nCauses the enemy to explode, dealing up to ? [?] Arc? Damage over a 6 meter radius.\nGlaive Melees also trigger it.",
 				"runs": [
 					{
 						"start": 0,
@@ -55188,12 +55628,7 @@
 					},
 					{
 						"start": 194,
-						"end": 212
-					},
-					{
-						"start": 212,
-						"end": 259,
-						"color": "rgb(224, 102, 102)"
+						"end": 211
 					}
 				]
 			}
@@ -55313,7 +55748,7 @@
 		[
 			"Armor Perks:20:2",
 			{
-				"text": "2 Piece | Primary Survivor\n\nOn Ally Death:\nGrants a stack of Primary Survivor for 7 seconds.\nSwapping to a Non-Primary Weapon removes all stacks.\n\nPrimary Survivor x2 is always active while solo.\n\nPrimary Survivor x1 | Primary Weapons are granted +? Handling, +? Reload Speed, +? Aim Assist, and ?% Flinch Resist.\nPrimary Survivor x2 | Primary Weapons are granted +100 Handling, +40 Reload Speed, +80 Aim Assist, 80% Flinch Resist, and -20% Spreadshot HC Pellet Spread. ",
+				"text": "2 Piece | Primary Survivor\n\nOn Ally Death:\nGrants a stack of Primary Survivor for 7 seconds.\nSwapping to a Non-Primary Weapon removes all stacks.\n\nPrimary Survivor x2 is always active while solo.\n\nPrimary Survivor x1 | Primary Weapons are granted +25 Handling, +10 Reload Speed, +20 Aim Assist, 20% Flinch Resist, and -5% Spreadshot HC Pellet Spread.\nPrimary Survivor x2 | Primary Weapons are granted +100 Handling, +40 Reload Speed, +80 Aim Assist, 80% Flinch Resist, and -20% Spreadshot HC Pellet Spread. ",
 				"runs": [
 					{
 						"start": 0,
@@ -55381,16 +55816,16 @@
 					},
 					{
 						"start": 216,
-						"end": 314
+						"end": 351
 					},
 					{
-						"start": 314,
-						"end": 335,
+						"start": 351,
+						"end": 372,
 						"color": "rgb(199, 160, 103)"
 					},
 					{
-						"start": 335,
-						"end": 470
+						"start": 372,
+						"end": 507
 					}
 				]
 			}
@@ -55615,6 +56050,22 @@
 					},
 					{
 						"start": 24,
+						"end": 29
+					},
+					{
+						"start": 29,
+						"end": 39
+					},
+					{
+						"start": 39,
+						"end": 43
+					},
+					{
+						"start": 43,
+						"end": 55
+					},
+					{
+						"start": 55,
 						"end": 57
 					},
 					{
@@ -55659,7 +56110,7 @@
 		[
 			"Armor Perks:25:2",
 			{
-				"text": "4 Piece | Bountiful Munitions\n>>DISABLED IN CRUCIBLE<<\n\nWhile Adrenal Rush is active:\nRank-and-File Combatant Kills grant +3% Special Ammo Progress.\nElite+ Combatants Kills grant +16% Special Ammo Progress.\nElite+ Taken Combatant Kills grant +24% Special Ammo Progress.\nGuardian Kills grant +?% Special Ammo Progress.\nBuff can be triggered by destroying \"destroyable entities\" as well as Constructs, granting +16% Special Ammo Progress.",
+				"text": "4 Piece | Bountiful Munitions\n>>DISABLED IN CRUCIBLE<<\n\nWhile Adrenal Rush is active:\nRank-and-File Combatant Kills grant +6% Special Ammo Progress.\nElite+ Combatants Kills grant +16% Special Ammo Progress.\nElite+ Taken Combatant Kills grant +24% Special Ammo Progress.\nGuardian Kills grant +24% Special Ammo Progress.\n\nBuff can be triggered by destroying \"destroyable entities\" as well as Constructs, granting +16% Special Ammo Progress.",
 				"runs": [
 					{
 						"start": 0,
@@ -55761,21 +56212,21 @@
 					},
 					{
 						"start": 291,
-						"end": 316,
+						"end": 317,
 						"color": "rgb(99, 210, 117)"
 					},
 					{
-						"start": 316,
-						"end": 409
+						"start": 317,
+						"end": 411
 					},
 					{
-						"start": 409,
-						"end": 435,
+						"start": 411,
+						"end": 437,
 						"color": "rgb(99, 210, 117)"
 					},
 					{
-						"start": 435,
-						"end": 436
+						"start": 437,
+						"end": 438
 					}
 				]
 			}
@@ -57061,7 +57512,7 @@
 		[
 			"Armor Perks:37:2",
 			{
-				"text": "4 Piece | Repurposed Charge\n\nGaining, losing, or consuming Armor Charges restores 5? HP and grants stacks of Repurposed Charge.\n\nRepurposed Charge stacks are based on the amount of simultaneously(!) gained/lost/consumed Armor charges + 1.\nMaxes out at x7 with 6 Armor Charges simultaneously lost/spent through Kickstart or Finisher Mods.\n\nInitial Buff duration as well as Buff Extensions are equal to (3 seconds X Repurposed Charge Stacks gained/lost/consumed)\n Buff can be extended to a maximum of 30 seconds, maintaining the highest stack.\nExamples: Orb Pickups grant x2 (13% DR) for +6 seconds.\n Special Finisher will grant x4 (29.5% DR) for +12 seconds. Picking up an Orb afterwards will maintain x4 stacks and add +6 seconds.\n\nRepurposed Charge:\nGrant Damage Resist per Repurposed Charge stack, up to 35% [?%] DR at 7 stacks.\nx1 = 0% [0%] | x2 = 13.1% [?%] | x3 = 21% [?%] | x4 = 29.8% [?%] | x5 = 31% [?%] | x6 = 33% [?%] | x7 = 35% [?%]",
+				"text": "4 Piece | Repurposed Charge\n\nGaining, losing, or consuming Armor Charges grants stacks of Repurposed Charge.\n\nRepurposed Charge stacks are based on the amount of simultaneously(!) gained/lost/consumed Armor charges + 1.\nMaxes out at x7 with 6 Armor Charges simultaneously lost/spent through Kickstart or Finisher Mods.\n\nInitial Buff duration as well as Buff Extensions are equal to (3 seconds X Repurposed Charge Stacks gained/lost/consumed)\n Buff can be extended to a maximum of 30 seconds, maintaining the highest stack.\nExamples: Orb Pickups grant x2 (13% DR) for +6 seconds.\n Special Finisher will grant x4 (29.5% DR) for +12 seconds. Picking up an Orb afterwards will maintain x4 stacks and add +6 seconds.\n\nRepurposed Charge:\nGrant Damage Resist per Repurposed Charge stack, up to 35% [?%] DR at 7 stacks.\nx1 = 0% [0%] | x2 = 13.1% [?%] | x3 = 21.5% [?%] | x4 = 29.8% [?%] | x5 = 31.5% [?%] | x6 = 33.25% [?%] | x7 = 35% [3%]",
 				"runs": [
 					{
 						"start": 0,
@@ -57105,582 +57556,577 @@
 					},
 					{
 						"start": 73,
-						"end": 88,
-						"color": "rgb(221, 126, 107)"
-					},
-					{
-						"start": 88,
-						"end": 99,
+						"end": 80,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 99,
-						"end": 106,
+						"start": 80,
+						"end": 87,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 106,
-						"end": 109,
+						"start": 87,
+						"end": 90,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 109,
-						"end": 126,
+						"start": 90,
+						"end": 107,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 126,
-						"end": 129,
+						"start": 107,
+						"end": 110,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 129,
-						"end": 153,
+						"start": 110,
+						"end": 134,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 153,
-						"end": 181,
+						"start": 134,
+						"end": 162,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 181,
-						"end": 198,
+						"start": 162,
+						"end": 179,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 198,
-						"end": 199,
+						"start": 179,
+						"end": 180,
 						"color": "rgb(164, 129, 225)"
 					},
 					{
-						"start": 199,
-						"end": 205,
+						"start": 180,
+						"end": 186,
 						"color": "rgb(147, 196, 125)"
 					},
 					{
-						"start": 205,
-						"end": 206,
+						"start": 186,
+						"end": 187,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 206,
-						"end": 210,
+						"start": 187,
+						"end": 191,
 						"color": "rgb(224, 102, 102)"
 					},
 					{
-						"start": 210,
-						"end": 211,
+						"start": 191,
+						"end": 192,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 211,
-						"end": 220,
+						"start": 192,
+						"end": 201,
 						"color": "rgb(204, 174, 59)"
+					},
+					{
+						"start": 201,
+						"end": 214,
+						"color": "rgb(164, 194, 244)"
+					},
+					{
+						"start": 214,
+						"end": 220,
+						"color": "rgb(204, 204, 204)"
 					},
 					{
 						"start": 220,
-						"end": 233,
-						"color": "rgb(164, 194, 244)"
+						"end": 233
 					},
 					{
 						"start": 233,
-						"end": 239,
-						"color": "rgb(204, 204, 204)"
-					},
-					{
-						"start": 239,
-						"end": 252
-					},
-					{
-						"start": 252,
-						"end": 254,
+						"end": 235,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 254,
-						"end": 260
+						"start": 235,
+						"end": 241
 					},
 					{
-						"start": 260,
-						"end": 275,
+						"start": 241,
+						"end": 256,
 						"color": "rgb(164, 194, 244)"
 					},
 					{
-						"start": 275,
-						"end": 291
+						"start": 256,
+						"end": 272
 					},
 					{
-						"start": 291,
-						"end": 295,
+						"start": 272,
+						"end": 276,
 						"color": "rgb(224, 102, 102)"
 					},
 					{
-						"start": 295,
-						"end": 296
+						"start": 276,
+						"end": 277
 					},
 					{
-						"start": 296,
-						"end": 301,
+						"start": 277,
+						"end": 282,
 						"color": "rgb(199, 174, 59)"
 					},
 					{
-						"start": 301,
-						"end": 310,
+						"start": 282,
+						"end": 291,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 310,
-						"end": 320,
+						"start": 291,
+						"end": 301,
 						"color": "rgb(204, 174, 59)"
+					},
+					{
+						"start": 301,
+						"end": 304,
+						"color": "rgb(204, 204, 204)"
+					},
+					{
+						"start": 304,
+						"end": 313,
+						"color": "rgb(164, 194, 244)"
+					},
+					{
+						"start": 313,
+						"end": 320,
+						"color": "rgb(204, 204, 204)"
 					},
 					{
 						"start": 320,
-						"end": 323,
-						"color": "rgb(204, 204, 204)"
-					},
-					{
-						"start": 323,
-						"end": 332,
-						"color": "rgb(164, 194, 244)"
-					},
-					{
-						"start": 332,
-						"end": 339,
-						"color": "rgb(204, 204, 204)"
-					},
-					{
-						"start": 339,
-						"end": 360,
+						"end": 341,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 360,
-						"end": 372,
+						"start": 341,
+						"end": 353,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 372,
-						"end": 387,
+						"start": 353,
+						"end": 368,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 387,
-						"end": 414,
+						"start": 368,
+						"end": 395,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 414,
-						"end": 439,
+						"start": 395,
+						"end": 420,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 439,
-						"end": 445,
+						"start": 420,
+						"end": 426,
 						"color": "rgb(147, 196, 125)"
 					},
 					{
-						"start": 445,
-						"end": 446,
+						"start": 426,
+						"end": 427,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 446,
-						"end": 450,
+						"start": 427,
+						"end": 431,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 450,
-						"end": 451,
+						"start": 431,
+						"end": 432,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 451,
-						"end": 459,
+						"start": 432,
+						"end": 440,
 						"color": "rgb(204, 174, 59)"
 					},
 					{
-						"start": 459,
-						"end": 462,
+						"start": 440,
+						"end": 443,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 462,
-						"end": 467,
+						"start": 443,
+						"end": 448,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 467,
-						"end": 527,
+						"start": 448,
+						"end": 508,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 527,
-						"end": 540,
+						"start": 508,
+						"end": 521,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 540,
-						"end": 542,
+						"start": 521,
+						"end": 523,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 542,
-						"end": 552,
+						"start": 523,
+						"end": 533,
 						"color": "rgb(255, 242, 204)"
 					},
 					{
-						"start": 552,
-						"end": 563,
+						"start": 533,
+						"end": 544,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 563,
-						"end": 570,
+						"start": 544,
+						"end": 551,
 						"color": "rgb(255, 242, 204)"
 					},
 					{
-						"start": 570,
-						"end": 572,
+						"start": 551,
+						"end": 553,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 572,
-						"end": 573,
+						"start": 553,
+						"end": 554,
 						"color": "rgb(255, 242, 204)"
 					},
 					{
-						"start": 573,
-						"end": 581,
+						"start": 554,
+						"end": 562,
 						"color": "rgb(164, 194, 244)"
 					},
 					{
-						"start": 581,
-						"end": 586,
+						"start": 562,
+						"end": 567,
 						"color": "rgb(255, 242, 204)"
 					},
 					{
-						"start": 586,
-						"end": 598,
+						"start": 567,
+						"end": 579,
 						"color": "rgb(255, 242, 204)"
 					},
 					{
-						"start": 598,
-						"end": 599,
+						"start": 579,
+						"end": 580,
 						"color": "rgb(255, 242, 204)"
 					},
 					{
-						"start": 599,
-						"end": 615,
+						"start": 580,
+						"end": 596,
 						"color": "rgb(164, 194, 244)"
 					},
 					{
-						"start": 615,
-						"end": 627,
+						"start": 596,
+						"end": 608,
 						"color": "rgb(255, 242, 204)"
 					},
 					{
-						"start": 627,
-						"end": 629,
+						"start": 608,
+						"end": 610,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 629,
-						"end": 630,
+						"start": 610,
+						"end": 611,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 630,
-						"end": 640,
+						"start": 611,
+						"end": 621,
 						"color": "rgb(164, 194, 244)"
 					},
 					{
-						"start": 640,
-						"end": 641,
+						"start": 621,
+						"end": 622,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 641,
-						"end": 645,
+						"start": 622,
+						"end": 626,
 						"color": "rgb(255, 242, 204)"
 					},
 					{
-						"start": 645,
-						"end": 656,
+						"start": 626,
+						"end": 637,
 						"color": "rgb(255, 242, 204)"
 					},
 					{
-						"start": 656,
-						"end": 672,
+						"start": 637,
+						"end": 653,
 						"color": "rgb(255, 242, 204)"
 					},
 					{
-						"start": 672,
-						"end": 676,
+						"start": 653,
+						"end": 657,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 676,
-						"end": 701,
+						"start": 657,
+						"end": 682,
 						"color": "rgb(255, 242, 204)"
 					},
 					{
-						"start": 701,
-						"end": 711,
+						"start": 682,
+						"end": 692,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 711,
-						"end": 719,
+						"start": 692,
+						"end": 700,
 						"color": "rgb(255, 242, 204)"
 					},
 					{
-						"start": 719,
-						"end": 729,
+						"start": 700,
+						"end": 710,
 						"color": "rgb(255, 242, 204)"
 					},
 					{
-						"start": 729,
-						"end": 731,
+						"start": 710,
+						"end": 712,
 						"color": "rgb(255, 242, 204)"
 					},
 					{
-						"start": 731,
-						"end": 732,
+						"start": 712,
+						"end": 713,
 						"color": "rgb(204, 204, 204)"
 					},
 					{
-						"start": 732,
-						"end": 749,
+						"start": 713,
+						"end": 730,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 749,
-						"end": 775
+						"start": 730,
+						"end": 756
 					},
 					{
-						"start": 775,
-						"end": 798,
+						"start": 756,
+						"end": 779,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 798,
-						"end": 806
+						"start": 779,
+						"end": 787
 					},
 					{
-						"start": 806,
-						"end": 809,
+						"start": 787,
+						"end": 790,
 						"color": "rgb(164, 194, 244)"
 					},
 					{
-						"start": 809,
-						"end": 810
+						"start": 790,
+						"end": 791
 					},
 					{
-						"start": 810,
-						"end": 814,
+						"start": 791,
+						"end": 795,
 						"color": "rgb(234, 153, 153)"
 					},
 					{
-						"start": 814,
-						"end": 821
+						"start": 795,
+						"end": 802
 					},
 					{
-						"start": 821,
+						"start": 802,
+						"end": 810,
+						"color": "rgb(207, 115, 92)"
+					},
+					{
+						"start": 810,
+						"end": 812
+					},
+					{
+						"start": 812,
+						"end": 815,
+						"color": "rgb(207, 115, 92)"
+					},
+					{
+						"start": 815,
+						"end": 817
+					},
+					{
+						"start": 817,
+						"end": 819,
+						"color": "rgb(164, 194, 244)"
+					},
+					{
+						"start": 819,
+						"end": 820
+					},
+					{
+						"start": 820,
+						"end": 824,
+						"color": "rgb(234, 153, 153)"
+					},
+					{
+						"start": 824,
+						"end": 826
+					},
+					{
+						"start": 826,
+						"end": 827
+					},
+					{
+						"start": 827,
 						"end": 829,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
 						"start": 829,
-						"end": 831
+						"end": 832
 					},
 					{
-						"start": 831,
-						"end": 834,
-						"color": "rgb(207, 115, 92)"
-					},
-					{
-						"start": 834,
-						"end": 836
-					},
-					{
-						"start": 836,
-						"end": 838,
+						"start": 832,
+						"end": 837,
 						"color": "rgb(164, 194, 244)"
 					},
 					{
-						"start": 838,
-						"end": 839
+						"start": 837,
+						"end": 838
 					},
 					{
-						"start": 839,
-						"end": 843,
+						"start": 838,
+						"end": 842,
 						"color": "rgb(234, 153, 153)"
 					},
 					{
-						"start": 843,
+						"start": 842,
 						"end": 845
 					},
 					{
 						"start": 845,
-						"end": 846
-					},
-					{
-						"start": 846,
-						"end": 848,
+						"end": 847,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 848,
-						"end": 851
+						"start": 847,
+						"end": 850
 					},
 					{
-						"start": 851,
-						"end": 856,
+						"start": 850,
+						"end": 855,
 						"color": "rgb(164, 194, 244)"
+					},
+					{
+						"start": 855,
+						"end": 856
 					},
 					{
 						"start": 856,
-						"end": 857
-					},
-					{
-						"start": 857,
-						"end": 861,
+						"end": 860,
 						"color": "rgb(234, 153, 153)"
 					},
 					{
-						"start": 861,
-						"end": 864
+						"start": 860,
+						"end": 863
 					},
 					{
-						"start": 864,
-						"end": 866,
+						"start": 863,
+						"end": 865,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 866,
-						"end": 869
+						"start": 865,
+						"end": 868
 					},
 					{
-						"start": 869,
-						"end": 872,
+						"start": 868,
+						"end": 873,
 						"color": "rgb(164, 194, 244)"
-					},
-					{
-						"start": 872,
-						"end": 873
 					},
 					{
 						"start": 873,
-						"end": 877,
+						"end": 874
+					},
+					{
+						"start": 874,
+						"end": 878,
 						"color": "rgb(234, 153, 153)"
 					},
 					{
-						"start": 877,
-						"end": 880
+						"start": 878,
+						"end": 881
 					},
 					{
-						"start": 880,
-						"end": 882,
+						"start": 881,
+						"end": 883,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 882,
-						"end": 885
+						"start": 883,
+						"end": 886
 					},
 					{
-						"start": 885,
-						"end": 890,
+						"start": 886,
+						"end": 891,
 						"color": "rgb(164, 194, 244)"
-					},
-					{
-						"start": 890,
-						"end": 891
 					},
 					{
 						"start": 891,
-						"end": 895,
+						"end": 892
+					},
+					{
+						"start": 892,
+						"end": 896,
 						"color": "rgb(234, 153, 153)"
 					},
 					{
-						"start": 895,
-						"end": 898
+						"start": 896,
+						"end": 899
 					},
 					{
-						"start": 898,
-						"end": 900,
+						"start": 899,
+						"end": 902,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 900,
-						"end": 903
+						"start": 902,
+						"end": 904
 					},
 					{
-						"start": 903,
-						"end": 906,
+						"start": 904,
+						"end": 910,
 						"color": "rgb(164, 194, 244)"
 					},
 					{
-						"start": 906,
-						"end": 907
-					},
-					{
-						"start": 907,
-						"end": 911,
-						"color": "rgb(234, 153, 153)"
+						"start": 910,
+						"end": 911
 					},
 					{
 						"start": 911,
-						"end": 914
+						"end": 915,
+						"color": "rgb(234, 153, 153)"
 					},
 					{
-						"start": 914,
-						"end": 917,
+						"start": 915,
+						"end": 918
+					},
+					{
+						"start": 918,
+						"end": 921,
 						"color": "rgb(207, 115, 92)"
 					},
 					{
-						"start": 917,
-						"end": 919
-					},
-					{
-						"start": 919,
-						"end": 922,
-						"color": "rgb(164, 194, 244)"
-					},
-					{
-						"start": 922,
+						"start": 921,
 						"end": 923
 					},
 					{
 						"start": 923,
-						"end": 927,
-						"color": "rgb(234, 153, 153)"
-					},
-					{
-						"start": 927,
-						"end": 930
-					},
-					{
-						"start": 930,
-						"end": 933,
-						"color": "rgb(207, 115, 92)"
-					},
-					{
-						"start": 933,
-						"end": 935
-					},
-					{
-						"start": 935,
-						"end": 938,
+						"end": 926,
 						"color": "rgb(164, 194, 244)"
 					},
 					{
-						"start": 938,
-						"end": 939
+						"start": 926,
+						"end": 927
 					},
 					{
-						"start": 939,
-						"end": 943,
+						"start": 927,
+						"end": 931,
 						"color": "rgb(234, 153, 153)"
 					}
 				]
@@ -58603,7 +59049,7 @@
 		[
 			"Armor Perks:47:2",
 			{
-				"text": "4 Piece | Supercyclical\n\nUpon scoring kills while in a Super Ability:\nUp to 33% Super Ability Energy after 6 kills once it ends.\n\nUpon scoring kills with Super Damage while NOT in a Super Ability:\n5.5% Super Energy per Kill, up to 33% Super Ability Energy.\n\nSuper Ability Refund Cap is reset on Super Ability Cast or upon swaping off of Supercyclical and then reacquiring the 4 Piece Perk by changing gear.",
+				"text": "4 Piece | Supercyclical\n\nUpon scoring kills while in a Super Ability:\n5.5% Super Energy per Kill, up to 33% Super Ability Energy once Super Ability ends.\n\nUpon scoring kills with Super Damage while NOT in a Super Ability:\n5.5% Super Energy per Kill, up to 33% Super Ability Energy.\n\nSuper Ability Refund Cap is reset on Super Ability Cast or upon swaping off of Supercyclical and then reacquiring the 4 Piece Perk by changing gear.",
 				"runs": [
 					{
 						"start": 0,
@@ -58641,106 +59087,115 @@
 					},
 					{
 						"start": 70,
-						"end": 114,
+						"end": 128,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 114,
-						"end": 130
+						"start": 128,
+						"end": 134
 					},
 					{
-						"start": 130,
-						"end": 142
-					},
-					{
-						"start": 142,
-						"end": 143,
+						"start": 134,
+						"end": 147,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 143,
-						"end": 154
+						"start": 147,
+						"end": 155
 					},
 					{
-						"start": 154,
-						"end": 166,
+						"start": 155,
+						"end": 167
+					},
+					{
+						"start": 167,
+						"end": 168,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 166,
-						"end": 173
+						"start": 168,
+						"end": 179
 					},
 					{
-						"start": 173,
-						"end": 176,
+						"start": 179,
+						"end": 191,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 191,
+						"end": 198
+					},
+					{
+						"start": 198,
+						"end": 201,
 						"color": "rgb(224, 102, 102)"
 					},
 					{
-						"start": 176,
-						"end": 177
+						"start": 201,
+						"end": 202
 					},
 					{
-						"start": 177,
-						"end": 181
+						"start": 202,
+						"end": 206
 					},
 					{
-						"start": 181,
-						"end": 182,
+						"start": 206,
+						"end": 207,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 182,
-						"end": 195,
+						"start": 207,
+						"end": 220,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 195,
-						"end": 197
+						"start": 220,
+						"end": 222
 					},
 					{
-						"start": 197,
-						"end": 257,
-						"color": "rgb(255, 217, 102)"
-					},
-					{
-						"start": 257,
-						"end": 258
-					},
-					{
-						"start": 258,
+						"start": 222,
 						"end": 282,
-						"color": "rgb(241, 194, 50)"
+						"color": "rgb(255, 217, 102)"
 					},
 					{
 						"start": 282,
-						"end": 295
+						"end": 283
 					},
 					{
-						"start": 295,
-						"end": 313,
+						"start": 283,
+						"end": 307,
+						"color": "rgb(241, 194, 50)"
+					},
+					{
+						"start": 307,
+						"end": 320
+					},
+					{
+						"start": 320,
+						"end": 338,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 313,
-						"end": 337
+						"start": 338,
+						"end": 362
 					},
 					{
-						"start": 337,
-						"end": 351,
+						"start": 362,
+						"end": 376,
 						"color": "rgb(255, 217, 102)"
-					},
-					{
-						"start": 351,
-						"end": 376
 					},
 					{
 						"start": 376,
-						"end": 388,
+						"end": 401
+					},
+					{
+						"start": 401,
+						"end": 413,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 388,
-						"end": 406
+						"start": 413,
+						"end": 431
 					}
 				]
 			}
@@ -78897,7 +79352,7 @@
 		[
 			"Artifact Perks:166:4",
 			{
-				"text": "Every 3 Elite+ Void Weapon Kills:\n\n35% Heavy Ammo Progress to the user and allies within 15 meters.",
+				"text": "Every 3 Elite+ Void Weapon Kills:\n\n35% Heavy Ammo Progress to the user and allies within 15 meters.\nIncurs a 1 second cooldown per trigger.",
 				"runs": [
 					{
 						"start": 0,
@@ -78938,7 +79393,12 @@
 					},
 					{
 						"start": 82,
-						"end": 99
+						"end": 100
+					},
+					{
+						"start": 100,
+						"end": 139,
+						"color": "rgb(224, 102, 102)"
 					}
 				]
 			}
@@ -86889,7 +87349,7 @@
 		[
 			"Arc:9:3",
 			{
-				"text": "Jolted Enemies will release chain lightning for 10 [5] seconds, dealing 119 [51] Arc Damage to all enemies within 12 meters upon taking 115 [45] damage. \nDuration can be refreshed by reinflicting Jolt.\n The damage from the hit that applies Jolt counts towards the damage threshold. Jolt has a 0.8 second cooldown between chain lightning activations.\n\nGuardians that release Chain Lightning do not receive chain damage unless it deals damage to other Guardians.\n\nOverload Champions become Stunned upon receiving Jolt damage.",
+				"text": "Jolted Enemies will release chain lightning for 10 [5] seconds, dealing 119 [50] Arc Damage to all enemies within 12 meters upon taking 115 [45] damage. \nDuration can be refreshed by reinflicting Jolt.\n The damage from the hit that applies Jolt counts towards the damage threshold. Jolt has a 0.8 second cooldown between chain lightning activations.\n\nGuardians that release Chain Lightning do not receive chain damage unless it deals damage to other Guardians.\n\nOverload Champions become Stunned upon receiving Jolt damage.",
 				"runs": [
 					{
 						"start": 0,
@@ -115933,7 +116393,7 @@
 		[
 			"Stasis:10:3",
 			{
-				"text": "Frozen Enemies can be shattered through damage or directly through specific Stasis Aspects, dealing up to 361 [?] damage to enemies within 6 metres.\n\nUnstoppable Champions become Stunned upon receiving shatter damage. ",
+				"text": "Frozen Enemies can be shattered through damage or directly through specific Stasis Aspects, dealing up to 361 [?] damage to enemies within 7 metres.\n\nUnstoppable Champions become Stunned upon receiving shatter damage. ",
 				"runs": [
 					{
 						"start": 0,
@@ -122098,7 +122558,7 @@
 		[
 			"Strand:9:3",
 			{
-				"text": "Decreases the enemy's outgoing damage dealt by 40% [15%] for 10+5 [5+2.5] seconds.",
+				"text": "Decreases the enemy's outgoing damage dealt by 40% [15%] for 10+5 [5+2] seconds.",
 				"runs": [
 					{
 						"start": 0,
@@ -122143,17 +122603,17 @@
 					},
 					{
 						"start": 68,
-						"end": 72,
+						"end": 70,
 						"color": "rgb(147, 196, 125)"
 					},
 					{
-						"start": 72,
-						"end": 74,
+						"start": 70,
+						"end": 72,
 						"color": "rgb(234, 153, 153)"
 					},
 					{
-						"start": 74,
-						"end": 82
+						"start": 72,
+						"end": 80
 					}
 				]
 			}
@@ -122161,7 +122621,7 @@
 		[
 			"Strand:10:3",
 			{
-				"text": "Suspended Combatants are unable to move, shoot, or use abilities.\nRank-and-File and Elite Combatants are suspended for up to 6+2 seconds. Minibosses are only suspended for up to 3+1 seconds.\nBoss Combatants are unimpeded by suspension's effects, snapping out of them after 1 second, receiving instead 300 Strand Damage.\nBoss Combatants still count as being afflicted by the Suspend debuff during its brief duration despite not receiving its effects.\n\nSuspended Guardians are lifted midair, being able to slowly hover horizontally with -40% Movement Speed, and hipfire their weapons for 2+1 seconds in a third-person perspective.\n\nUnstoppable Champions are stunned upon being Suspended.",
+				"text": "Suspended Combatants are unable to move, shoot, or use abilities.\nRank-and-File and Elite Combatants are suspended for up to 6+2 seconds. Minibosses are only suspended for up to 3+1 seconds.\nBoss Combatants are unimpeded by suspension's effects, snapping out of them after 1 second, receiving instead 300 Strand Damage.\nBoss Combatants still count as being afflicted by the Suspend debuff during its brief duration despite not receiving its effects.\n\nSuspended Guardians are lifted midair, being able to slowly hover horizontally with -40% Movement Speed, and hipfire their weapons for 2+0.5 seconds in a third-person perspective.\n\nUnstoppable Champions are stunned upon being Suspended.",
 				"runs": [
 					{
 						"start": 0,
@@ -122307,44 +122767,44 @@
 					},
 					{
 						"start": 587,
-						"end": 589,
+						"end": 591,
 						"color": "rgb(147, 196, 125)"
 					},
 					{
-						"start": 589,
-						"end": 629
+						"start": 591,
+						"end": 631
 					},
 					{
-						"start": 629,
-						"end": 630,
+						"start": 631,
+						"end": 632,
 						"color": "rgb(234, 153, 153)"
 					},
 					{
-						"start": 630,
-						"end": 651,
+						"start": 632,
+						"end": 653,
 						"color": "rgb(198, 118, 118)"
 					},
 					{
-						"start": 651,
-						"end": 656
+						"start": 653,
+						"end": 658
 					},
 					{
-						"start": 656,
-						"end": 664,
+						"start": 658,
+						"end": 666,
 						"color": "rgb(164, 194, 244)"
 					},
 					{
-						"start": 664,
-						"end": 675
+						"start": 666,
+						"end": 677
 					},
 					{
-						"start": 675,
-						"end": 684,
+						"start": 677,
+						"end": 686,
 						"color": "rgb(106, 168, 79)"
 					},
 					{
-						"start": 684,
-						"end": 685
+						"start": 686,
+						"end": 687
 					}
 				]
 			}
@@ -142259,7 +142719,7 @@
 		[
 			"Exotic Armors:21:2",
 			{
-				"text": "Replaces Golden Gun with a modified single high-damage shot version.\nGolden Gun Supers no longer receive Roaming Super Ability Regeneration.\n\nModified Golden Gun:\nDeals 12,984 [?] Damage with a 2x Precision Multiplier. Triggers an ignition on hit.\nIgnition damage overrides other sources, always dealing 10% increased damage.\n(85% more damage on Precision Hit compared to 3 Precision Hits+Ignition from Base Marksman Golden Gun).\n\nOn Golden Gun Kill:\nRefunds 33% Super Energy \nEnemy explodes, dealing up to 400 [?] Damage to enemies within ? metres.\n\nOn Weapon Precision Kill:\nGrants additional Golden Gun Super Energy, ranging between 1.5% to 4.5%.\nRnF = 1.5% | Elite = 3% | Miniboss+ = 4.5% | Guardian = 4.5% ",
+				"text": "Replaces Golden Gun with a modified single high-damage shot version.\nGolden Gun Supers no longer receive Roaming Super Ability Regeneration.\n\nModified Golden Gun:\nDeals 12,984 [?] Damage with a 2x Precision Multiplier. Triggers an ignition on hit.\nIgnition damage overrides other sources, always dealing 10% increased damage.\n(85% more damage on Precision Hit compared to 3 Precision Hits+Ignition from Base Marksman Golden Gun).\n\nOn Golden Gun Kill:\nRefunds 33% Super Energy \nEnemy explodes, dealing up to 400 [?] Damage to enemies within ? metres.\n\nOn Weapon Precision Kill:\nGrants additional Golden Gun Super Energy, ranging between 1.5% to 4.5%, up to once every 0.05 seconds.\nRnF = 1.5% | Elite = 3% | Miniboss+ = 4.5% | Guardian = 4.5% ",
 				"runs": [
 					{
 						"start": 0,
@@ -142456,79 +142916,79 @@
 					},
 					{
 						"start": 648,
-						"end": 650
+						"end": 681
 					},
 					{
-						"start": 650,
-						"end": 654,
-						"color": "rgb(164, 194, 244)"
-					},
-					{
-						"start": 654,
-						"end": 656
-					},
-					{
-						"start": 656,
-						"end": 660,
-						"color": "rgb(255, 217, 102)"
-					},
-					{
-						"start": 660,
-						"end": 663
-					},
-					{
-						"start": 663,
-						"end": 668,
-						"color": "rgb(164, 194, 244)"
-					},
-					{
-						"start": 668,
-						"end": 671
-					},
-					{
-						"start": 671,
-						"end": 673,
-						"color": "rgb(255, 217, 102)"
-					},
-					{
-						"start": 673,
-						"end": 676
-					},
-					{
-						"start": 676,
+						"start": 681,
 						"end": 685,
 						"color": "rgb(164, 194, 244)"
 					},
 					{
 						"start": 685,
-						"end": 688
+						"end": 687
 					},
 					{
-						"start": 688,
-						"end": 692,
+						"start": 687,
+						"end": 691,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 692,
-						"end": 695
+						"start": 691,
+						"end": 694
 					},
 					{
-						"start": 695,
+						"start": 694,
+						"end": 699,
+						"color": "rgb(164, 194, 244)"
+					},
+					{
+						"start": 699,
+						"end": 702
+					},
+					{
+						"start": 702,
 						"end": 704,
-						"color": "rgb(234, 153, 153)"
+						"color": "rgb(255, 217, 102)"
 					},
 					{
 						"start": 704,
-						"end": 705
+						"end": 707
 					},
 					{
-						"start": 705,
-						"end": 706,
+						"start": 707,
+						"end": 716,
+						"color": "rgb(164, 194, 244)"
+					},
+					{
+						"start": 716,
+						"end": 719
+					},
+					{
+						"start": 719,
+						"end": 723,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 723,
+						"end": 726
+					},
+					{
+						"start": 726,
+						"end": 735,
+						"color": "rgb(234, 153, 153)"
+					},
+					{
+						"start": 735,
+						"end": 736
+					},
+					{
+						"start": 736,
+						"end": 737,
 						"color": "rgb(221, 126, 107)"
 					},
 					{
-						"start": 706,
-						"end": 711,
+						"start": 737,
+						"end": 742,
 						"color": "rgb(255, 217, 102)"
 					}
 				]
@@ -147073,7 +147533,7 @@
 		[
 			"Exotic Armors:48:2",
 			{
-				"text": "On Void Invisibility End, while within 15 meters of an enemy:\nTriggers a Snare Bomb on the user that covers a 5 meter radius.\nIncurs a 5 second cooldown between activations. Does not interact with Trapper's Ambush.\n\nWhile in Spectral Blades:\nRefunds up to 28% Super Energy on Heavy Attack based on the amount of Super Kills and Hits.\n12 Point Counter System | Hits add +1, while Kills vary per Enemy Tier.\nT1 Combatant? = +1? | T2? = +1.5 | T3 = +1.75? | T4 = +2 | Guardian = +2.5? \nA hit that instantly kills will count the hit and the kill for the counter.",
+				"text": "On Void Invisibility End, while within 15 meters of an enemy:\nTriggers a Snare Bomb on the user that covers a 5 meter radius.\nIncurs a 5 second cooldown between activations. Does not interact with Trapper's Ambush.\n\nWhile in Spectral Blades:\nGrants up to 28% Super Energy upon regaining Invisibility based on the combined amount of Spectral Blades Kills and Hits.\nA hit that instantly kills will count the hit and the kill for the counter.\n\n5% | 10% | 13% | 15% | 17% | 18% | 20% | 22% | 23% | 25% | 27% | 28%\n\nIncurs a 2 second cooldown upon refunding before counter can be progressed. \nDoes not trigger if the remaining Super Energy is <5%.",
 				"runs": [
 					{
 						"start": 0,
@@ -147157,151 +147617,57 @@
 					},
 					{
 						"start": 242,
-						"end": 256
+						"end": 255
 					},
 					{
-						"start": 256,
-						"end": 272,
+						"start": 255,
+						"end": 271,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 272,
-						"end": 273,
+						"start": 271,
+						"end": 272,
 						"color": "rgb(253, 210, 77)"
 					},
 					{
-						"start": 273,
-						"end": 276
+						"start": 272,
+						"end": 287
 					},
 					{
-						"start": 276,
-						"end": 288,
-						"color": "rgb(142, 124, 195)"
+						"start": 287,
+						"end": 300,
+						"color": "rgb(180, 167, 214)"
 					},
 					{
-						"start": 288,
-						"end": 312
-					},
-					{
-						"start": 312,
-						"end": 332,
-						"color": "rgb(255, 217, 102)"
+						"start": 300,
+						"end": 332
 					},
 					{
 						"start": 332,
-						"end": 334
-					},
-					{
-						"start": 334,
-						"end": 358,
+						"end": 362,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 358,
-						"end": 369
+						"start": 362,
+						"end": 364
 					},
 					{
-						"start": 369,
-						"end": 371,
+						"start": 364,
+						"end": 441
+					},
+					{
+						"start": 441,
+						"end": 510,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 371,
-						"end": 406
+						"start": 510,
+						"end": 511
 					},
 					{
-						"start": 406,
-						"end": 419,
-						"color": "rgb(164, 194, 244)"
-					},
-					{
-						"start": 419,
-						"end": 422
-					},
-					{
-						"start": 422,
-						"end": 425,
-						"color": "rgb(255, 217, 102)"
-					},
-					{
-						"start": 425,
-						"end": 428
-					},
-					{
-						"start": 428,
-						"end": 432,
-						"color": "rgb(164, 194, 244)"
-					},
-					{
-						"start": 432,
-						"end": 434
-					},
-					{
-						"start": 434,
-						"end": 438,
-						"color": "rgb(255, 217, 102)"
-					},
-					{
-						"start": 438,
-						"end": 440
-					},
-					{
-						"start": 440,
-						"end": 443,
-						"color": "rgb(164, 194, 244)"
-					},
-					{
-						"start": 443,
-						"end": 446
-					},
-					{
-						"start": 446,
-						"end": 452,
-						"color": "rgb(255, 217, 102)"
-					},
-					{
-						"start": 452,
-						"end": 455
-					},
-					{
-						"start": 455,
-						"end": 458,
-						"color": "rgb(164, 194, 244)"
-					},
-					{
-						"start": 458,
-						"end": 460
-					},
-					{
-						"start": 460,
-						"end": 462,
-						"color": "rgb(255, 217, 102)"
-					},
-					{
-						"start": 462,
-						"end": 465
-					},
-					{
-						"start": 465,
-						"end": 473,
-						"color": "rgb(234, 153, 153)"
-					},
-					{
-						"start": 473,
-						"end": 476
-					},
-					{
-						"start": 476,
-						"end": 481,
-						"color": "rgb(234, 153, 153)"
-					},
-					{
-						"start": 481,
-						"end": 483
-					},
-					{
-						"start": 483,
-						"end": 558
+						"start": 511,
+						"end": 642,
+						"color": "rgb(224, 102, 102)"
 					}
 				]
 			}
@@ -163008,7 +163374,7 @@
 		[
 			"Exotic Armors:132:2",
 			{
-				"text": "On Class Ability Usage:\nGrants x2 Cure.\n\nUpon reaching 100% Counter Progress by scoring multiple Solar Kills within 3 seconds of each: \nRank-And-File = 34% | Elite+ and Guardians = 50%\nGrants a stack of Burning Souls for 10 seconds, up to a maximum of 3 stacks.\nAll stacks expire at once. Retriggering Burning Souls refreshes the buff duration.\n\nBurning Souls:\n15% increased Solar Grenade, Melee, Class, and Super Ability Damage. Works on Prismatic for Solar too!\nClass Ability Usage healing is enhanced and spreads to allies within 15? meters:\nx1 = x3 Cure.\nx2 = x1 Cure + Restoration x1 for 3+1.5 seconds.\n x3 = x2 Cure + Restoration x1 for 5+2.5 seconds.\nIf Restoration is active, then it will extend its duration by the corresponding duration.",
+				"text": "On Class Ability Usage:\nGrants x2 Cure.\n\nUpon reaching 100% Counter Progress by scoring multiple Solar Kills within 3 seconds of each: \nRank-And-File = 34% | Elite+ and Guardians = 50%\nGrants a stack of Burning Souls for 10 seconds, up to a maximum of 3 stacks.\nAll stacks expire at once. Retriggering Burning Souls refreshes the buff duration.\n\nBurning Souls:\n15% increased Solar Grenade, Melee, Class, and Super Ability Damage. Works on Prismatic for Solar too!\nClass Ability Usage healing is enhanced and spreads to allies within 6 meters.\nx1 = x3 Cure.\nx2 = x1 Cure + Restoration x1 for 3+1.5 seconds.\n x3 = x2 Cure + Restoration x1 for 5+2.5 seconds.\nIf Restoration is active, then it will extend its duration by the corresponding duration.",
 				"runs": [
 					{
 						"start": 0,
@@ -163248,106 +163614,106 @@
 					},
 					{
 						"start": 526,
-						"end": 545
+						"end": 543
+					},
+					{
+						"start": 543,
+						"end": 545,
+						"color": "rgb(255, 217, 102)"
 					},
 					{
 						"start": 545,
-						"end": 547,
-						"color": "rgb(255, 217, 102)"
+						"end": 548
 					},
 					{
-						"start": 547,
-						"end": 550
-					},
-					{
-						"start": 550,
-						"end": 557,
+						"start": 548,
+						"end": 555,
 						"color": "rgb(221, 126, 107)"
+					},
+					{
+						"start": 555,
+						"end": 557
 					},
 					{
 						"start": 557,
-						"end": 559
+						"end": 560,
+						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 559,
-						"end": 562,
-						"color": "rgb(255, 217, 102)"
+						"start": 560,
+						"end": 562
 					},
 					{
 						"start": 562,
-						"end": 564
-					},
-					{
-						"start": 564,
-						"end": 571,
+						"end": 569,
 						"color": "rgb(221, 126, 107)"
 					},
 					{
-						"start": 571,
-						"end": 574
+						"start": 569,
+						"end": 572
 					},
 					{
-						"start": 574,
-						"end": 588,
+						"start": 572,
+						"end": 586,
 						"color": "rgb(221, 126, 107)"
 					},
 					{
-						"start": 588,
-						"end": 594
+						"start": 586,
+						"end": 592
 					},
 					{
-						"start": 594,
-						"end": 598,
+						"start": 592,
+						"end": 596,
 						"color": "rgb(224, 162, 97)"
 					},
 					{
-						"start": 598,
-						"end": 609
+						"start": 596,
+						"end": 607
 					},
 					{
-						"start": 609,
-						"end": 611,
+						"start": 607,
+						"end": 609,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 611,
-						"end": 614
+						"start": 609,
+						"end": 612
 					},
 					{
-						"start": 614,
-						"end": 621,
+						"start": 612,
+						"end": 619,
 						"color": "rgb(221, 126, 107)"
 					},
 					{
-						"start": 621,
-						"end": 624
+						"start": 619,
+						"end": 622
 					},
 					{
-						"start": 624,
-						"end": 638,
+						"start": 622,
+						"end": 636,
 						"color": "rgb(221, 126, 107)"
 					},
 					{
-						"start": 638,
-						"end": 644
+						"start": 636,
+						"end": 642
 					},
 					{
-						"start": 644,
-						"end": 648,
+						"start": 642,
+						"end": 646,
 						"color": "rgb(224, 162, 97)"
 					},
 					{
-						"start": 648,
-						"end": 661
+						"start": 646,
+						"end": 659
 					},
 					{
-						"start": 661,
-						"end": 673,
+						"start": 659,
+						"end": 671,
 						"color": "rgb(221, 126, 107)"
 					},
 					{
-						"start": 673,
-						"end": 747
+						"start": 671,
+						"end": 745
 					}
 				]
 			}
@@ -168746,7 +169112,7 @@
 		[
 			"Game Mechanics:77:5",
 			{
-				"text": "Grants a 🍔Hunger meter that constantly drains at a rate of 2% 🍔Hunger every second.\nScoring a Modifier-Matching Hit grants 5% 🍔Hunger meter.\n\nWhile 🍔Hunger is below 50%:\nElemental Starvation | No effect.\n\nWhile 🍔Hunger is between 50% and 99%:\nElemental Hunger | No positive or negative effects.\n\nUpon reaching 🍔100% Hunger:\nAbility Surge for 20 seconds.\n750% Additional Base Grenade, Melee, Class, and Super Ability Regeneration Rate.",
+				"text": "Grants a 🍔Hunger meter that constantly drains at a rate of 2% 🍔Hunger every second.\nScoring a Modifier-Matching Hit grants 5% 🍔Hunger meter.\n\nWhile 🍔Hunger is below 50%:\nElemental Starvation | No effect.\n\nWhile 🍔Hunger is between 50% and 99%:\nElemental Hunger | No positive or negative effects.\n\nUpon reaching 🍔100% Hunger:\nAbility Surge for 20 seconds.\n750% Additional Base Grenade, Melee, Class, and 600% Additional Base Super Ability Regeneration Rate.",
 				"runs": [
 					{
 						"start": 0,
@@ -168946,16 +169312,25 @@
 					},
 					{
 						"start": 402,
-						"end": 408
+						"end": 407
 					},
 					{
-						"start": 408,
-						"end": 414,
+						"start": 407,
+						"end": 428,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 414,
-						"end": 440
+						"start": 428,
+						"end": 429
+					},
+					{
+						"start": 429,
+						"end": 435,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 435,
+						"end": 461
 					}
 				]
 			}
@@ -169623,7 +169998,7 @@
 		[
 			"Game Mechanics:90:5",
 			{
-				"text": "Scoring a kill progresses a Kill-based counter by 4%. Counter passively decreases by 1% every 2 seconds.\n\nUpon reaching 100% Fury:\nConsumes the counter to trigger Fury! for 15 seconds and grant 100% Heavy Ammo Reserves.\n\nFury!\nBullets trigger an Elemental-Matching Explosion on impact, dealing 40 Damage over 1 meter.\n?% Additional Base Ability Regeneration Rate.\n0.75x Handling Duration Multiplier and 0.75x Reload Duration Multiplier.\n\nFury! cannot be refreshed until it expires.",
+				"text": "Scoring a kill progresses a Kill-based counter by 4%. Counter passively decreases by 1% every 2 seconds.\n\nUpon reaching 100% Fury:\nConsumes the counter to trigger Fury! for 15 seconds and grant 100% Heavy Ammo Reserves.\n\nFury!\nBullets trigger an Elemental-Matching Explosion on impact, dealing 40 Damage over 1 meter.\n750% Additional Base Ability Regeneration Rate.\n0.75x Handling Duration Multiplier and 0.75x Reload Duration Multiplier.\n\nFury! cannot be refreshed until it expires.",
 				"runs": [
 					{
 						"start": 0,
@@ -169698,16 +170073,16 @@
 					},
 					{
 						"start": 304,
-						"end": 438
+						"end": 440
 					},
 					{
-						"start": 438,
-						"end": 444,
+						"start": 440,
+						"end": 446,
 						"color": "rgb(204, 65, 37)"
 					},
 					{
-						"start": 444,
-						"end": 481
+						"start": 446,
+						"end": 483
 					}
 				]
 			}
@@ -180799,38 +181174,10 @@
 		[
 			"Game Mechanics:336:2",
 			{
-				"text": "Dealing and receiving damage, as well as Kills and Assist all directly contribute to charging your Super Ability.\nOverkill Damage does not count for Super Generation.\n\nPrimary Weapons have the greatest Damage to Super Ratio.\nAll other damage sources are uniquely tweaked, generally being considerably slower than Primary Weapons.\nVaries heavily between Weapon Archetype.\n\nSuper Energy Gain from kills scale based on the Enemy Rank Tier, as well as Mods and Perks. Assists are worth half a kill.\n\nSuper Tiers grant an additional multiplier to Active Generation.\nT1 = -20% | T2 = -10% | T3 = 0% | T4 = +10% | T5 = +20%",
+				"text": "Dealing and receiving damage, as well as Kills and Assist all directly contribute to charging your Super Ability.\nOverkill Damage does not count for Super Generation.\n\nPrimary Weapons have the greatest Damage to Super Ratio.\nRoaming Supers intrinsically generate ~150% more Super Energy for each point of damage.\nAll other damage sources are uniquely tweaked, generally being considerably slower than Primary Weapons.\nVaries heavily between Weapon Archetype.\n\nSuper Energy Gain from kills scale based on the Enemy Rank Tier, as well as Mods and Perks. Assists are worth half a kill.\n\nSuper Tiers grant an additional multiplier to Active Generation.\nT1 = -20% | T2 = -10% | T3 = 0% | T4 = +10% | T5 = +20%",
 				"runs": [
 					{
 						"start": 0,
-						"end": 8
-					},
-					{
-						"start": 8,
-						"end": 12
-					},
-					{
-						"start": 12,
-						"end": 28
-					},
-					{
-						"start": 28,
-						"end": 41
-					},
-					{
-						"start": 41,
-						"end": 47
-					},
-					{
-						"start": 47,
-						"end": 51
-					},
-					{
-						"start": 51,
-						"end": 58
-					},
-					{
-						"start": 58,
 						"end": 99
 					},
 					{
@@ -180875,50 +181222,68 @@
 					},
 					{
 						"start": 218,
-						"end": 313
+						"end": 225
 					},
 					{
-						"start": 313,
-						"end": 328,
+						"start": 225,
+						"end": 239,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 239,
+						"end": 263
+					},
+					{
+						"start": 263,
+						"end": 286,
+						"color": "rgb(255, 217, 102)"
+					},
+					{
+						"start": 286,
+						"end": 401
+					},
+					{
+						"start": 401,
+						"end": 416,
 						"color": "rgb(153, 153, 153)"
 					},
 					{
-						"start": 328,
-						"end": 329
+						"start": 416,
+						"end": 417
 					},
 					{
-						"start": 329,
-						"end": 330
+						"start": 417,
+						"end": 418
 					},
 					{
-						"start": 330,
-						"end": 370
+						"start": 418,
+						"end": 458
 					},
 					{
-						"start": 370,
-						"end": 372
+						"start": 458,
+						"end": 460
 					},
 					{
-						"start": 372,
-						"end": 389,
+						"start": 460,
+						"end": 477,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 389,
-						"end": 464
+						"start": 477,
+						"end": 552
 					},
 					{
-						"start": 464,
-						"end": 495
+						"start": 552,
+						"end": 583
 					},
 					{
-						"start": 495,
-						"end": 496,
+						"start": 583,
+						"end": 584,
 						"color": "rgb(255, 217, 102)"
 					},
 					{
-						"start": 496,
-						"end": 616,
+						"start": 584,
+						"end": 704,
 						"color": "rgb(255, 217, 102)"
 					}
 				]
@@ -191382,88 +191747,52 @@
 		],
 		"Game Mechanics": [
 			{
-				"startRow": 221,
-				"endRow": 222,
+				"startRow": 153,
+				"endRow": 154,
 				"startColumn": 2,
 				"endColumn": 13
 			},
 			{
-				"startRow": 222,
-				"endRow": 223,
+				"startRow": 154,
+				"endRow": 155,
+				"startColumn": 2,
+				"endColumn": 8
+			},
+			{
+				"startRow": 154,
+				"endRow": 155,
+				"startColumn": 8,
+				"endColumn": 13
+			},
+			{
+				"startRow": 155,
+				"endRow": 156,
 				"startColumn": 2,
 				"endColumn": 13
 			},
 			{
-				"startRow": 223,
-				"endRow": 224,
-				"startColumn": 2,
-				"endColumn": 5
+				"startRow": 157,
+				"endRow": 158,
+				"startColumn": 6,
+				"endColumn": 9
 			},
 			{
-				"startRow": 223,
-				"endRow": 224,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 224,
-				"endRow": 225,
-				"startColumn": 2,
-				"endColumn": 5
-			},
-			{
-				"startRow": 224,
-				"endRow": 225,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 225,
-				"endRow": 226,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 226,
-				"endRow": 227,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 227,
-				"endRow": 228,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 228,
-				"endRow": 229,
-				"startColumn": 5,
-				"endColumn": 10
-			},
-			{
-				"startRow": 228,
-				"endRow": 229,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 230,
-				"endRow": 231,
+				"startRow": 158,
+				"endRow": 159,
 				"startColumn": 2,
 				"endColumn": 13
 			},
 			{
-				"startRow": 231,
-				"endRow": 232,
-				"startColumn": 2,
-				"endColumn": 13
+				"startRow": 158,
+				"endRow": 159,
+				"startColumn": 13,
+				"endColumn": 15
 			},
 			{
-				"startRow": 232,
-				"endRow": 233,
-				"startColumn": 10,
-				"endColumn": 14
+				"startRow": 160,
+				"endRow": 161,
+				"startColumn": 2,
+				"endColumn": 13
 			},
 			{
 				"startRow": 161,
@@ -191502,154 +191831,256 @@
 				"endColumn": 13
 			},
 			{
-				"startRow": 195,
-				"endRow": 196,
+				"startRow": 103,
+				"endRow": 104,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 104,
+				"endRow": 105,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 105,
+				"endRow": 106,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 106,
+				"endRow": 107,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 107,
+				"endRow": 108,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 108,
+				"endRow": 109,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 109,
+				"endRow": 110,
 				"startColumn": 4,
 				"endColumn": 13
 			},
 			{
-				"startRow": 210,
-				"endRow": 211,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 211,
-				"endRow": 212,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 212,
-				"endRow": 213,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 213,
-				"endRow": 214,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 214,
-				"endRow": 215,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 215,
-				"endRow": 216,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 216,
-				"endRow": 217,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 197,
-				"endRow": 198,
+				"startRow": 110,
+				"endRow": 111,
 				"startColumn": 4,
 				"endColumn": 13
 			},
 			{
-				"startRow": 204,
-				"endRow": 205,
+				"startRow": 111,
+				"endRow": 112,
 				"startColumn": 4,
 				"endColumn": 13
 			},
 			{
-				"startRow": 206,
-				"endRow": 207,
+				"startRow": 112,
+				"endRow": 113,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 113,
+				"endRow": 114,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 114,
+				"endRow": 115,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 115,
+				"endRow": 116,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 116,
+				"endRow": 117,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 117,
+				"endRow": 118,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 118,
+				"endRow": 119,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 119,
+				"endRow": 120,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 120,
+				"endRow": 121,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 121,
+				"endRow": 122,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 122,
+				"endRow": 123,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 123,
+				"endRow": 124,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 124,
+				"endRow": 125,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 125,
+				"endRow": 126,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 126,
+				"endRow": 127,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 127,
+				"endRow": 128,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 128,
+				"endRow": 129,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 129,
+				"endRow": 130,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 130,
+				"endRow": 131,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 131,
+				"endRow": 132,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 132,
+				"endRow": 133,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 133,
+				"endRow": 134,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 134,
+				"endRow": 135,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 135,
+				"endRow": 136,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 136,
+				"endRow": 137,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 137,
+				"endRow": 138,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 139,
+				"endRow": 140,
 				"startColumn": 2,
 				"endColumn": 13
 			},
 			{
-				"startRow": 208,
-				"endRow": 209,
+				"startRow": 141,
+				"endRow": 142,
 				"startColumn": 2,
 				"endColumn": 13
 			},
 			{
-				"startRow": 209,
-				"endRow": 210,
+				"startRow": 142,
+				"endRow": 143,
 				"startColumn": 2,
 				"endColumn": 13
 			},
 			{
-				"startRow": 210,
-				"endRow": 211,
+				"startRow": 144,
+				"endRow": 145,
 				"startColumn": 2,
-				"endColumn": 5
+				"endColumn": 13
 			},
 			{
-				"startRow": 211,
-				"endRow": 212,
+				"startRow": 145,
+				"endRow": 146,
 				"startColumn": 2,
-				"endColumn": 5
+				"endColumn": 13
 			},
 			{
-				"startRow": 212,
-				"endRow": 213,
+				"startRow": 147,
+				"endRow": 148,
+				"startColumn": 6,
+				"endColumn": 9
+			},
+			{
+				"startRow": 148,
+				"endRow": 149,
 				"startColumn": 2,
-				"endColumn": 5
-			},
-			{
-				"startRow": 213,
-				"endRow": 214,
-				"startColumn": 2,
-				"endColumn": 5
-			},
-			{
-				"startRow": 214,
-				"endRow": 215,
-				"startColumn": 2,
-				"endColumn": 5
-			},
-			{
-				"startRow": 215,
-				"endRow": 216,
-				"startColumn": 2,
-				"endColumn": 5
-			},
-			{
-				"startRow": 215,
-				"endRow": 216,
-				"startColumn": 5,
-				"endColumn": 10
-			},
-			{
-				"startRow": 216,
-				"endRow": 217,
-				"startColumn": 2,
-				"endColumn": 5
-			},
-			{
-				"startRow": 216,
-				"endRow": 217,
-				"startColumn": 5,
-				"endColumn": 10
-			},
-			{
-				"startRow": 217,
-				"endRow": 218,
-				"startColumn": 2,
-				"endColumn": 5
-			},
-			{
-				"startRow": 217,
-				"endRow": 218,
-				"startColumn": 5,
-				"endColumn": 10
-			},
-			{
-				"startRow": 217,
-				"endRow": 218,
-				"startColumn": 10,
-				"endColumn": 14
+				"endColumn": 13
 			},
 			{
 				"startRow": 218,
@@ -191658,44 +192089,44 @@
 				"endColumn": 5
 			},
 			{
-				"startRow": 218,
-				"endRow": 219,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
 				"startRow": 219,
 				"endRow": 220,
 				"startColumn": 2,
 				"endColumn": 5
 			},
 			{
-				"startRow": 219,
-				"endRow": 220,
+				"startRow": 230,
+				"endRow": 231,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 231,
+				"endRow": 232,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 232,
+				"endRow": 233,
+				"startColumn": 2,
+				"endColumn": 5
+			},
+			{
+				"startRow": 232,
+				"endRow": 233,
 				"startColumn": 10,
 				"endColumn": 14
 			},
 			{
-				"startRow": 225,
-				"endRow": 226,
+				"startRow": 233,
+				"endRow": 234,
 				"startColumn": 2,
 				"endColumn": 5
 			},
 			{
-				"startRow": 226,
-				"endRow": 227,
-				"startColumn": 2,
-				"endColumn": 5
-			},
-			{
-				"startRow": 227,
-				"endRow": 228,
-				"startColumn": 2,
-				"endColumn": 5
-			},
-			{
-				"startRow": 228,
-				"endRow": 229,
+				"startRow": 234,
+				"endRow": 235,
 				"startColumn": 2,
 				"endColumn": 5
 			},
@@ -191710,6 +192141,546 @@
 				"endRow": 237,
 				"startColumn": 2,
 				"endColumn": 5
+			},
+			{
+				"startRow": 236,
+				"endRow": 237,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 238,
+				"endRow": 239,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 240,
+				"endRow": 241,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 241,
+				"endRow": 242,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 243,
+				"endRow": 244,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 245,
+				"endRow": 247,
+				"startColumn": 2,
+				"endColumn": 3
+			},
+			{
+				"startRow": 216,
+				"endRow": 217,
+				"startColumn": 2,
+				"endColumn": 5
+			},
+			{
+				"startRow": 216,
+				"endRow": 217,
+				"startColumn": 5,
+				"endColumn": 10
+			},
+			{
+				"startRow": 216,
+				"endRow": 217,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 217,
+				"endRow": 218,
+				"startColumn": 2,
+				"endColumn": 5
+			},
+			{
+				"startRow": 217,
+				"endRow": 218,
+				"startColumn": 5,
+				"endColumn": 10
+			},
+			{
+				"startRow": 217,
+				"endRow": 218,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 218,
+				"endRow": 219,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 224,
+				"endRow": 225,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 225,
+				"endRow": 226,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 219,
+				"endRow": 220,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 221,
+				"endRow": 222,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 222,
+				"endRow": 223,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 223,
+				"endRow": 224,
+				"startColumn": 2,
+				"endColumn": 5
+			},
+			{
+				"startRow": 223,
+				"endRow": 224,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 224,
+				"endRow": 225,
+				"startColumn": 2,
+				"endColumn": 5
+			},
+			{
+				"startRow": 225,
+				"endRow": 226,
+				"startColumn": 2,
+				"endColumn": 5
+			},
+			{
+				"startRow": 226,
+				"endRow": 227,
+				"startColumn": 2,
+				"endColumn": 5
+			},
+			{
+				"startRow": 226,
+				"endRow": 227,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 227,
+				"endRow": 228,
+				"startColumn": 2,
+				"endColumn": 5
+			},
+			{
+				"startRow": 227,
+				"endRow": 228,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 228,
+				"endRow": 229,
+				"startColumn": 2,
+				"endColumn": 5
+			},
+			{
+				"startRow": 228,
+				"endRow": 229,
+				"startColumn": 5,
+				"endColumn": 10
+			},
+			{
+				"startRow": 228,
+				"endRow": 229,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 234,
+				"endRow": 235,
+				"startColumn": 5,
+				"endColumn": 10
+			},
+			{
+				"startRow": 234,
+				"endRow": 235,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 233,
+				"endRow": 234,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 235,
+				"endRow": 236,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 245,
+				"endRow": 247,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 247,
+				"endRow": 251,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 251,
+				"endRow": 252,
+				"startColumn": 2,
+				"endColumn": 14
+			},
+			{
+				"startRow": 253,
+				"endRow": 254,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 254,
+				"endRow": 255,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 256,
+				"endRow": 257,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 257,
+				"endRow": 258,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 326,
+				"endRow": 327,
+				"startColumn": 5,
+				"endColumn": 7
+			},
+			{
+				"startRow": 327,
+				"endRow": 328,
+				"startColumn": 5,
+				"endColumn": 7
+			},
+			{
+				"startRow": 328,
+				"endRow": 329,
+				"startColumn": 5,
+				"endColumn": 7
+			},
+			{
+				"startRow": 329,
+				"endRow": 330,
+				"startColumn": 5,
+				"endColumn": 7
+			},
+			{
+				"startRow": 330,
+				"endRow": 331,
+				"startColumn": 5,
+				"endColumn": 7
+			},
+			{
+				"startRow": 331,
+				"endRow": 332,
+				"startColumn": 5,
+				"endColumn": 7
+			},
+			{
+				"startRow": 327,
+				"endRow": 328,
+				"startColumn": 2,
+				"endColumn": 4
+			},
+			{
+				"startRow": 328,
+				"endRow": 329,
+				"startColumn": 2,
+				"endColumn": 4
+			},
+			{
+				"startRow": 329,
+				"endRow": 330,
+				"startColumn": 2,
+				"endColumn": 4
+			},
+			{
+				"startRow": 330,
+				"endRow": 331,
+				"startColumn": 2,
+				"endColumn": 4
+			},
+			{
+				"startRow": 331,
+				"endRow": 332,
+				"startColumn": 2,
+				"endColumn": 4
+			},
+			{
+				"startRow": 328,
+				"endRow": 329,
+				"startColumn": 8,
+				"endColumn": 10
+			},
+			{
+				"startRow": 329,
+				"endRow": 330,
+				"startColumn": 8,
+				"endColumn": 10
+			},
+			{
+				"startRow": 330,
+				"endRow": 331,
+				"startColumn": 8,
+				"endColumn": 10
+			},
+			{
+				"startRow": 324,
+				"endRow": 325,
+				"startColumn": 2,
+				"endColumn": 7
+			},
+			{
+				"startRow": 325,
+				"endRow": 326,
+				"startColumn": 2,
+				"endColumn": 4
+			},
+			{
+				"startRow": 325,
+				"endRow": 326,
+				"startColumn": 5,
+				"endColumn": 7
+			},
+			{
+				"startRow": 325,
+				"endRow": 326,
+				"startColumn": 8,
+				"endColumn": 10
+			},
+			{
+				"startRow": 326,
+				"endRow": 327,
+				"startColumn": 2,
+				"endColumn": 4
+			},
+			{
+				"startRow": 326,
+				"endRow": 327,
+				"startColumn": 8,
+				"endColumn": 10
+			},
+			{
+				"startRow": 327,
+				"endRow": 328,
+				"startColumn": 8,
+				"endColumn": 10
+			},
+			{
+				"startRow": 259,
+				"endRow": 260,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 260,
+				"endRow": 261,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 262,
+				"endRow": 263,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 263,
+				"endRow": 264,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 265,
+				"endRow": 266,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 266,
+				"endRow": 267,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 267,
+				"endRow": 268,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 269,
+				"endRow": 270,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 271,
+				"endRow": 272,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 273,
+				"endRow": 274,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 275,
+				"endRow": 276,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 277,
+				"endRow": 278,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 279,
+				"endRow": 280,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 281,
+				"endRow": 282,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 283,
+				"endRow": 284,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 285,
+				"endRow": 286,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 287,
+				"endRow": 288,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 289,
+				"endRow": 290,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 291,
+				"endRow": 292,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 293,
+				"endRow": 294,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 295,
+				"endRow": 296,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 297,
+				"endRow": 298,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 299,
+				"endRow": 300,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 301,
+				"endRow": 302,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 303,
+				"endRow": 304,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 305,
+				"endRow": 306,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 307,
+				"endRow": 308,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 309,
+				"endRow": 310,
+				"startColumn": 4,
+				"endColumn": 13
+			},
+			{
+				"startRow": 311,
+				"endRow": 312,
+				"startColumn": 4,
+				"endColumn": 13
 			},
 			{
 				"startRow": 313,
@@ -191754,84 +192725,6 @@
 				"endColumn": 13
 			},
 			{
-				"startRow": 326,
-				"endRow": 327,
-				"startColumn": 2,
-				"endColumn": 4
-			},
-			{
-				"startRow": 327,
-				"endRow": 328,
-				"startColumn": 2,
-				"endColumn": 4
-			},
-			{
-				"startRow": 328,
-				"endRow": 329,
-				"startColumn": 2,
-				"endColumn": 4
-			},
-			{
-				"startRow": 329,
-				"endRow": 330,
-				"startColumn": 2,
-				"endColumn": 4
-			},
-			{
-				"startRow": 330,
-				"endRow": 331,
-				"startColumn": 2,
-				"endColumn": 4
-			},
-			{
-				"startRow": 331,
-				"endRow": 332,
-				"startColumn": 2,
-				"endColumn": 4
-			},
-			{
-				"startRow": 326,
-				"endRow": 327,
-				"startColumn": 11,
-				"endColumn": 13
-			},
-			{
-				"startRow": 327,
-				"endRow": 328,
-				"startColumn": 11,
-				"endColumn": 13
-			},
-			{
-				"startRow": 327,
-				"endRow": 328,
-				"startColumn": 5,
-				"endColumn": 7
-			},
-			{
-				"startRow": 328,
-				"endRow": 329,
-				"startColumn": 5,
-				"endColumn": 7
-			},
-			{
-				"startRow": 329,
-				"endRow": 330,
-				"startColumn": 5,
-				"endColumn": 7
-			},
-			{
-				"startRow": 330,
-				"endRow": 331,
-				"startColumn": 5,
-				"endColumn": 7
-			},
-			{
-				"startRow": 331,
-				"endRow": 332,
-				"startColumn": 5,
-				"endColumn": 7
-			},
-			{
 				"startRow": 322,
 				"endRow": 323,
 				"startColumn": 2,
@@ -191844,36 +192737,6 @@
 				"endColumn": 8
 			},
 			{
-				"startRow": 323,
-				"endRow": 324,
-				"startColumn": 2,
-				"endColumn": 7
-			},
-			{
-				"startRow": 324,
-				"endRow": 325,
-				"startColumn": 2,
-				"endColumn": 7
-			},
-			{
-				"startRow": 325,
-				"endRow": 326,
-				"startColumn": 2,
-				"endColumn": 4
-			},
-			{
-				"startRow": 325,
-				"endRow": 326,
-				"startColumn": 5,
-				"endColumn": 7
-			},
-			{
-				"startRow": 326,
-				"endRow": 327,
-				"startColumn": 5,
-				"endColumn": 7
-			},
-			{
 				"startRow": 322,
 				"endRow": 323,
 				"startColumn": 8,
@@ -191882,6 +192745,12 @@
 			{
 				"startRow": 323,
 				"endRow": 324,
+				"startColumn": 2,
+				"endColumn": 7
+			},
+			{
+				"startRow": 323,
+				"endRow": 324,
 				"startColumn": 8,
 				"endColumn": 13
 			},
@@ -191894,32 +192763,20 @@
 			{
 				"startRow": 325,
 				"endRow": 326,
-				"startColumn": 8,
-				"endColumn": 10
-			},
-			{
-				"startRow": 325,
-				"endRow": 326,
 				"startColumn": 11,
 				"endColumn": 13
 			},
 			{
 				"startRow": 326,
 				"endRow": 327,
-				"startColumn": 8,
-				"endColumn": 10
+				"startColumn": 11,
+				"endColumn": 13
 			},
 			{
 				"startRow": 327,
 				"endRow": 328,
-				"startColumn": 8,
-				"endColumn": 10
-			},
-			{
-				"startRow": 328,
-				"endRow": 329,
-				"startColumn": 8,
-				"endColumn": 10
+				"startColumn": 11,
+				"endColumn": 13
 			},
 			{
 				"startRow": 328,
@@ -191930,20 +192787,8 @@
 			{
 				"startRow": 329,
 				"endRow": 330,
-				"startColumn": 8,
-				"endColumn": 10
-			},
-			{
-				"startRow": 329,
-				"endRow": 330,
 				"startColumn": 11,
 				"endColumn": 13
-			},
-			{
-				"startRow": 330,
-				"endRow": 331,
-				"startColumn": 8,
-				"endColumn": 10
 			},
 			{
 				"startRow": 330,
@@ -192720,6 +193565,12 @@
 				"endColumn": 13
 			},
 			{
+				"startRow": 104,
+				"endRow": 105,
+				"startColumn": 2,
+				"endColumn": 4
+			},
+			{
 				"startRow": 105,
 				"endRow": 106,
 				"startColumn": 2,
@@ -192734,6 +193585,12 @@
 			{
 				"startRow": 107,
 				"endRow": 108,
+				"startColumn": 2,
+				"endColumn": 4
+			},
+			{
+				"startRow": 97,
+				"endRow": 98,
 				"startColumn": 2,
 				"endColumn": 4
 			},
@@ -192770,12 +193627,6 @@
 			{
 				"startRow": 103,
 				"endRow": 104,
-				"startColumn": 2,
-				"endColumn": 4
-			},
-			{
-				"startRow": 104,
-				"endRow": 105,
 				"startColumn": 2,
 				"endColumn": 4
 			},
@@ -192888,20 +193739,8 @@
 				"endColumn": 4
 			},
 			{
-				"startRow": 65,
-				"endRow": 66,
-				"startColumn": 2,
-				"endColumn": 4
-			},
-			{
 				"startRow": 62,
 				"endRow": 63,
-				"startColumn": 2,
-				"endColumn": 4
-			},
-			{
-				"startRow": 64,
-				"endRow": 65,
 				"startColumn": 2,
 				"endColumn": 4
 			},
@@ -192912,32 +193751,20 @@
 				"endColumn": 4
 			},
 			{
-				"startRow": 72,
-				"endRow": 73,
+				"startRow": 64,
+				"endRow": 65,
 				"startColumn": 2,
 				"endColumn": 4
 			},
 			{
-				"startRow": 73,
-				"endRow": 74,
+				"startRow": 65,
+				"endRow": 66,
 				"startColumn": 2,
 				"endColumn": 4
 			},
 			{
 				"startRow": 66,
 				"endRow": 67,
-				"startColumn": 2,
-				"endColumn": 4
-			},
-			{
-				"startRow": 70,
-				"endRow": 71,
-				"startColumn": 2,
-				"endColumn": 4
-			},
-			{
-				"startRow": 69,
-				"endRow": 70,
 				"startColumn": 2,
 				"endColumn": 4
 			},
@@ -192950,6 +193777,30 @@
 			{
 				"startRow": 68,
 				"endRow": 69,
+				"startColumn": 2,
+				"endColumn": 4
+			},
+			{
+				"startRow": 69,
+				"endRow": 70,
+				"startColumn": 2,
+				"endColumn": 4
+			},
+			{
+				"startRow": 70,
+				"endRow": 71,
+				"startColumn": 2,
+				"endColumn": 4
+			},
+			{
+				"startRow": 72,
+				"endRow": 73,
+				"startColumn": 2,
+				"endColumn": 4
+			},
+			{
+				"startRow": 73,
+				"endRow": 74,
 				"startColumn": 2,
 				"endColumn": 4
 			},
@@ -193074,612 +193925,6 @@
 				"endColumn": 4
 			},
 			{
-				"startRow": 97,
-				"endRow": 98,
-				"startColumn": 2,
-				"endColumn": 4
-			},
-			{
-				"startRow": 104,
-				"endRow": 105,
-				"startColumn": 5,
-				"endColumn": 13
-			},
-			{
-				"startRow": 105,
-				"endRow": 106,
-				"startColumn": 5,
-				"endColumn": 13
-			},
-			{
-				"startRow": 106,
-				"endRow": 107,
-				"startColumn": 5,
-				"endColumn": 13
-			},
-			{
-				"startRow": 107,
-				"endRow": 108,
-				"startColumn": 5,
-				"endColumn": 13
-			},
-			{
-				"startRow": 108,
-				"endRow": 109,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 109,
-				"endRow": 110,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 110,
-				"endRow": 111,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 111,
-				"endRow": 112,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 112,
-				"endRow": 113,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 113,
-				"endRow": 114,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 114,
-				"endRow": 115,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 115,
-				"endRow": 116,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 116,
-				"endRow": 117,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 117,
-				"endRow": 118,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 118,
-				"endRow": 119,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 119,
-				"endRow": 120,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 120,
-				"endRow": 121,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 121,
-				"endRow": 122,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 122,
-				"endRow": 123,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 123,
-				"endRow": 124,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 124,
-				"endRow": 125,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 125,
-				"endRow": 126,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 126,
-				"endRow": 127,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 127,
-				"endRow": 128,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 128,
-				"endRow": 129,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 129,
-				"endRow": 130,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 130,
-				"endRow": 131,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 131,
-				"endRow": 132,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 132,
-				"endRow": 133,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 133,
-				"endRow": 134,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 134,
-				"endRow": 135,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 135,
-				"endRow": 136,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 136,
-				"endRow": 137,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 137,
-				"endRow": 138,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 139,
-				"endRow": 140,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 141,
-				"endRow": 142,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 142,
-				"endRow": 143,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 144,
-				"endRow": 145,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 145,
-				"endRow": 146,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 147,
-				"endRow": 148,
-				"startColumn": 6,
-				"endColumn": 9
-			},
-			{
-				"startRow": 148,
-				"endRow": 149,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 153,
-				"endRow": 154,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 154,
-				"endRow": 155,
-				"startColumn": 2,
-				"endColumn": 8
-			},
-			{
-				"startRow": 154,
-				"endRow": 155,
-				"startColumn": 8,
-				"endColumn": 13
-			},
-			{
-				"startRow": 155,
-				"endRow": 156,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 157,
-				"endRow": 158,
-				"startColumn": 6,
-				"endColumn": 9
-			},
-			{
-				"startRow": 158,
-				"endRow": 159,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 158,
-				"endRow": 159,
-				"startColumn": 13,
-				"endColumn": 15
-			},
-			{
-				"startRow": 160,
-				"endRow": 161,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 232,
-				"endRow": 233,
-				"startColumn": 2,
-				"endColumn": 5
-			},
-			{
-				"startRow": 233,
-				"endRow": 234,
-				"startColumn": 2,
-				"endColumn": 5
-			},
-			{
-				"startRow": 233,
-				"endRow": 234,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 234,
-				"endRow": 235,
-				"startColumn": 2,
-				"endColumn": 5
-			},
-			{
-				"startRow": 234,
-				"endRow": 235,
-				"startColumn": 5,
-				"endColumn": 10
-			},
-			{
-				"startRow": 234,
-				"endRow": 235,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 235,
-				"endRow": 236,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 236,
-				"endRow": 237,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 238,
-				"endRow": 239,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 240,
-				"endRow": 241,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 241,
-				"endRow": 242,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 243,
-				"endRow": 244,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 245,
-				"endRow": 247,
-				"startColumn": 2,
-				"endColumn": 3
-			},
-			{
-				"startRow": 245,
-				"endRow": 247,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 247,
-				"endRow": 251,
-				"startColumn": 10,
-				"endColumn": 14
-			},
-			{
-				"startRow": 251,
-				"endRow": 252,
-				"startColumn": 2,
-				"endColumn": 14
-			},
-			{
-				"startRow": 253,
-				"endRow": 254,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 254,
-				"endRow": 255,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 256,
-				"endRow": 257,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 257,
-				"endRow": 258,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 259,
-				"endRow": 260,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 260,
-				"endRow": 261,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 262,
-				"endRow": 263,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 263,
-				"endRow": 264,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 265,
-				"endRow": 266,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 266,
-				"endRow": 267,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 267,
-				"endRow": 268,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 269,
-				"endRow": 270,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 271,
-				"endRow": 272,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 273,
-				"endRow": 274,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 275,
-				"endRow": 276,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 277,
-				"endRow": 278,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 279,
-				"endRow": 280,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 281,
-				"endRow": 282,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 283,
-				"endRow": 284,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 285,
-				"endRow": 286,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 287,
-				"endRow": 288,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 289,
-				"endRow": 290,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 291,
-				"endRow": 292,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 293,
-				"endRow": 294,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 295,
-				"endRow": 296,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 297,
-				"endRow": 298,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 299,
-				"endRow": 300,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 301,
-				"endRow": 302,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 303,
-				"endRow": 304,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 305,
-				"endRow": 306,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 307,
-				"endRow": 308,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 309,
-				"endRow": 310,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 311,
-				"endRow": 312,
-				"startColumn": 4,
-				"endColumn": 13
-			},
-			{
-				"startRow": 61,
-				"endRow": 62,
-				"startColumn": 2,
-				"endColumn": 13
-			},
-			{
-				"startRow": 62,
-				"endRow": 63,
-				"startColumn": 5,
-				"endColumn": 13
-			},
-			{
 				"startRow": 54,
 				"endRow": 55,
 				"startColumn": 2,
@@ -193718,6 +193963,96 @@
 			{
 				"startRow": 60,
 				"endRow": 61,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 61,
+				"endRow": 62,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 62,
+				"endRow": 63,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 63,
+				"endRow": 64,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 64,
+				"endRow": 65,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 65,
+				"endRow": 66,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 66,
+				"endRow": 67,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 67,
+				"endRow": 68,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 68,
+				"endRow": 69,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 69,
+				"endRow": 70,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 70,
+				"endRow": 71,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 71,
+				"endRow": 72,
+				"startColumn": 2,
+				"endColumn": 13
+			},
+			{
+				"startRow": 72,
+				"endRow": 73,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 73,
+				"endRow": 74,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 74,
+				"endRow": 75,
+				"startColumn": 5,
+				"endColumn": 13
+			},
+			{
+				"startRow": 75,
+				"endRow": 76,
 				"startColumn": 5,
 				"endColumn": 13
 			},
@@ -193884,88 +194219,118 @@
 				"endColumn": 13
 			},
 			{
-				"startRow": 103,
-				"endRow": 104,
-				"startColumn": 5,
+				"startRow": 210,
+				"endRow": 211,
+				"startColumn": 2,
+				"endColumn": 5
+			},
+			{
+				"startRow": 211,
+				"endRow": 212,
+				"startColumn": 2,
+				"endColumn": 5
+			},
+			{
+				"startRow": 212,
+				"endRow": 213,
+				"startColumn": 2,
+				"endColumn": 5
+			},
+			{
+				"startRow": 195,
+				"endRow": 196,
+				"startColumn": 4,
 				"endColumn": 13
 			},
 			{
-				"startRow": 66,
-				"endRow": 67,
-				"startColumn": 5,
+				"startRow": 197,
+				"endRow": 198,
+				"startColumn": 4,
 				"endColumn": 13
 			},
 			{
-				"startRow": 67,
-				"endRow": 68,
-				"startColumn": 5,
+				"startRow": 204,
+				"endRow": 205,
+				"startColumn": 4,
 				"endColumn": 13
 			},
 			{
-				"startRow": 65,
-				"endRow": 66,
-				"startColumn": 5,
-				"endColumn": 13
-			},
-			{
-				"startRow": 64,
-				"endRow": 65,
-				"startColumn": 5,
-				"endColumn": 13
-			},
-			{
-				"startRow": 68,
-				"endRow": 69,
-				"startColumn": 5,
-				"endColumn": 13
-			},
-			{
-				"startRow": 63,
-				"endRow": 64,
-				"startColumn": 5,
-				"endColumn": 13
-			},
-			{
-				"startRow": 71,
-				"endRow": 72,
+				"startRow": 206,
+				"endRow": 207,
 				"startColumn": 2,
 				"endColumn": 13
 			},
 			{
-				"startRow": 72,
-				"endRow": 73,
-				"startColumn": 5,
+				"startRow": 208,
+				"endRow": 209,
+				"startColumn": 2,
 				"endColumn": 13
 			},
 			{
-				"startRow": 73,
-				"endRow": 74,
-				"startColumn": 5,
+				"startRow": 209,
+				"endRow": 210,
+				"startColumn": 2,
 				"endColumn": 13
 			},
 			{
-				"startRow": 74,
-				"endRow": 75,
-				"startColumn": 5,
-				"endColumn": 13
+				"startRow": 210,
+				"endRow": 211,
+				"startColumn": 10,
+				"endColumn": 14
 			},
 			{
-				"startRow": 75,
-				"endRow": 76,
+				"startRow": 215,
+				"endRow": 216,
 				"startColumn": 5,
-				"endColumn": 13
+				"endColumn": 10
 			},
 			{
-				"startRow": 70,
-				"endRow": 71,
-				"startColumn": 5,
-				"endColumn": 13
+				"startRow": 215,
+				"endRow": 216,
+				"startColumn": 10,
+				"endColumn": 14
 			},
 			{
-				"startRow": 69,
-				"endRow": 70,
-				"startColumn": 5,
-				"endColumn": 13
+				"startRow": 211,
+				"endRow": 212,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 212,
+				"endRow": 213,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 213,
+				"endRow": 214,
+				"startColumn": 2,
+				"endColumn": 5
+			},
+			{
+				"startRow": 213,
+				"endRow": 214,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 214,
+				"endRow": 215,
+				"startColumn": 2,
+				"endColumn": 5
+			},
+			{
+				"startRow": 214,
+				"endRow": 215,
+				"startColumn": 10,
+				"endColumn": 14
+			},
+			{
+				"startRow": 215,
+				"endRow": 216,
+				"startColumn": 2,
+				"endColumn": 5
 			}
 		]
 	},

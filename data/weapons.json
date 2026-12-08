@@ -1,7 +1,7 @@
 {
-	"generatedAt": "2026-12-01T18:08:54.723Z",
-	"endgameGeneratedAt": "2026-12-01T18:08:43.694Z",
-	"damageGeneratedAt": "2026-12-01T18:08:44.154Z",
+	"generatedAt": "2026-12-08T18:06:37.625Z",
+	"endgameGeneratedAt": "2026-12-08T18:06:24.812Z",
+	"damageGeneratedAt": "2026-12-08T18:06:25.466Z",
 	"categories": [
 		{
 			"slug": "auto-rifles",
@@ -92900,7 +92900,7 @@
 				"raw": "1709",
 				"value": 1709
 			},
-			"onePhaseDescription": "bottom floor damage",
+			"onePhaseDescription": "bottom floor damage (\"cheese\")",
 			"mods": [
 				"Transcendent Blessing",
 				"Riven's Curse"
@@ -93079,7 +93079,7 @@
 			"setup": "None",
 			"adds": "No",
 			"range": "Medium",
-			"phase": "14",
+			"phase": "42",
 			"clearableDps": {
 				"raw": "",
 				"value": null
@@ -93088,7 +93088,7 @@
 				"raw": "919",
 				"value": 919
 			},
-			"onePhaseDescription": "four core",
+			"onePhaseDescription": "four core, two boop (three mini-phases)",
 			"mods": [
 				"No"
 			],
@@ -93125,7 +93125,7 @@
 				"raw": "2029",
 				"value": 2029
 			},
-			"onePhaseDescription": "no teleport",
+			"onePhaseDescription": "no teleport from first break",
 			"mods": [
 				"No"
 			],
@@ -93302,15 +93302,16 @@
 			"setup": "Long",
 			"adds": "Many\nVaries",
 			"range": "Close to medium",
-			"phase": "120",
+			"phase": "114",
 			"clearableDps": {
 				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "568",
-				"value": 568
+				"raw": "598",
+				"value": 598
 			},
+			"onePhaseDescription": "assumes almost perfect gaze transfer",
 			"mods": [
 				"No"
 			],
@@ -93421,6 +93422,7 @@
 				"raw": "4189",
 				"value": 4189
 			},
+			"onePhaseDescription": "constant pace one phase",
 			"mods": [
 				"Focused Light",
 				"Focused Darkness"
@@ -93778,14 +93780,14 @@
 			"setup": "Long",
 			"adds": "Many\nVaries",
 			"range": "Close to far",
-			"phase": "?",
+			"phase": "90.15",
 			"clearableDps": {
 				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "N/A",
-				"value": null
+				"raw": "546",
+				"value": 546
 			},
 			"mods": [
 				"No"
@@ -93814,14 +93816,14 @@
 			"setup": "Medium",
 			"adds": "Many\nClose",
 			"range": "Medium",
-			"phase": "?",
+			"phase": "145.9",
 			"clearableDps": {
 				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "N/A",
-				"value": null
+				"raw": "634",
+				"value": 634
 			},
 			"mods": [
 				"No"
@@ -93850,14 +93852,14 @@
 			"setup": "Medium",
 			"adds": "Few\nVaries",
 			"range": "Close",
-			"phase": "?",
+			"phase": "45.083",
 			"clearableDps": {
 				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "N/A",
-				"value": null
+				"raw": "1009",
+				"value": 1009
 			},
 			"mods": [
 				"No"
@@ -93887,14 +93889,14 @@
 			"setup": "Long",
 			"adds": "No",
 			"range": "Close",
-			"phase": "?",
+			"phase": "41.683",
 			"clearableDps": {
 				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "N/A",
-				"value": null
+				"raw": "2739",
+				"value": 2739
 			},
 			"mods": [
 				"No"
@@ -93923,14 +93925,14 @@
 			"setup": "Medium",
 			"adds": "Few\nMedium",
 			"range": "Medium to far",
-			"phase": "?",
+			"phase": "38.6",
 			"clearableDps": {
 				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "N/A",
-				"value": null
+				"raw": "2359",
+				"value": 2359
 			},
 			"mods": [
 				"No"
@@ -93959,14 +93961,14 @@
 			"setup": "Short",
 			"adds": "Many\nMedium",
 			"range": "Medium",
-			"phase": "?",
+			"phase": "76.6",
 			"clearableDps": {
 				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "N/A",
-				"value": null
+				"raw": "1889",
+				"value": 1889
 			},
 			"mods": [
 				"No"
@@ -93995,14 +93997,14 @@
 			"setup": "Short",
 			"adds": "Few\nClose",
 			"range": "Medium",
-			"phase": "?",
+			"phase": "29.183",
 			"clearableDps": {
 				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "N/A",
-				"value": null
+				"raw": "2824",
+				"value": 2824
 			},
 			"mods": [
 				"No"
@@ -94031,14 +94033,14 @@
 			"setup": "Short",
 			"adds": "No",
 			"range": "Medium to far",
-			"phase": "?",
+			"phase": "23.883",
 			"clearableDps": {
 				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "N/A",
-				"value": null
+				"raw": "2701",
+				"value": 2701
 			},
 			"mods": [
 				"No"
@@ -94067,19 +94069,19 @@
 			"setup": "Short",
 			"adds": "Few\nClose",
 			"range": "Medium",
-			"phase": "?",
+			"phase": "69.133",
 			"clearableDps": {
 				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "N/A",
-				"value": null
+				"raw": "1977",
+				"value": 1977
 			},
 			"mods": [
 				"No"
 			],
-			"notes": "20x damage buff at 101 stacks",
+			"notes": "2x impact damage to head hitbox, 20x damage buff at 101 stacks, surges/certain perks/buffs don't work",
 			"ref": {
 				"tab": "Bosses",
 				"row": 37,
@@ -94104,17 +94106,17 @@
 			"setup": "Long",
 			"adds": "Many\nClose",
 			"range": "Close to medium",
-			"phase": "?",
+			"phase": "42.2",
 			"clearableDps": {
 				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "N/A",
-				"value": null
+				"raw": "2511",
+				"value": 2511
 			},
 			"mods": [
-				"?"
+				"No"
 			],
 			"ref": {
 				"tab": "Bosses",
@@ -94140,18 +94142,19 @@
 			"setup": "Long",
 			"adds": "Few\nMedium",
 			"range": "Medium to far",
-			"phase": "?",
+			"phase": "38.8",
 			"clearableDps": {
 				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "N/A",
-				"value": null
+				"raw": "2215",
+				"value": 2215
 			},
 			"mods": [
 				"No"
 			],
+			"notes": "does not have splash immunity, just has hitbox issues",
 			"ref": {
 				"tab": "Bosses",
 				"row": 39,
@@ -94199,14 +94202,14 @@
 			"id": "boss:41",
 			"rank": 40,
 			"activity": "The Shattered Throne",
-			"boss": "Dul Incaru",
+			"boss": "Dûl Incaru",
 			"ingameHealth": {
 				"raw": "214,959",
 				"value": 214959
 			},
 			"effectiveHealth": {
-				"raw": "214,959",
-				"value": 214959
+				"raw": "10,354",
+				"value": 10354
 			},
 			"species": "Taken",
 			"mechanics": "Finite Thought",
@@ -94219,14 +94222,14 @@
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "1592",
-				"value": 1592
+				"raw": "77",
+				"value": 77
 			},
 			"mods": [
 				"Transcendent Blessing",
 				"Riven's Curse"
 			],
-			"notes": "takes elite scaling (see: Wardcliff)",
+			"notes": "takes elite scaling (see: Wardcliff), Finite Thought buff: 5.19x / 10.38x / 20.76x",
 			"ref": {
 				"tab": "Bosses",
 				"row": 41,
@@ -94506,16 +94509,15 @@
 			"setup": "Short",
 			"adds": "Few\nVaries",
 			"range": "Close",
-			"phase": "12",
+			"phase": "36",
 			"clearableDps": {
 				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "3264",
-				"value": 3264
+				"raw": "1088",
+				"value": 1088
 			},
-			"onePhaseDescription": "one bell",
 			"mods": [
 				"No"
 			],
@@ -94726,16 +94728,15 @@
 			"setup": "Medium",
 			"adds": "Many\nClose",
 			"range": "Close to medium",
-			"phase": "15",
+			"phase": "60",
 			"clearableDps": {
 				"raw": "",
 				"value": null
 			},
 			"onePhaseDps": {
-				"raw": "5313",
-				"value": 5313
+				"raw": "1328",
+				"value": 1328
 			},
-			"onePhaseDescription": "one flame",
 			"mods": [
 				"No"
 			],
@@ -94941,7 +94942,7 @@
 				"raw": "206,963",
 				"value": 206963
 			},
-			"species": "Cabal?",
+			"species": "Cabal",
 			"mechanics": "Fuse extension",
 			"setup": "Long",
 			"adds": "Many\nClose",
@@ -95008,17 +95009,12 @@
 			"tab": "Shopping List",
 			"updated": "2026-08-19",
 			"status": "updated",
-			"news": "Taking a break to work on damage rotations."
+			"news": "Mostly done, doing exotic armor soon."
 		},
 		{
 			"tab": "Archetypes",
 			"updated": "2026-07-20",
 			"status": "updated"
-		},
-		{
-			"tab": "Experimental",
-			"updated": "2024-09-09",
-			"status": "future"
 		},
 		{
 			"tab": "Autos",
@@ -95131,11 +95127,6 @@
 			"status": "future"
 		},
 		{
-			"tab": "Builds",
-			"updated": "pre-TFS",
-			"status": "future"
-		},
-		{
 			"tab": "Perks",
 			"updated": "2026-08-27",
 			"status": "updated"
@@ -95173,17 +95164,7 @@
 		{
 			"tab": "Encounters",
 			"updated": "2026-01-12",
-			"status": "in progress"
-		},
-		{
-			"tab": "Transitions",
-			"updated": "TBA",
-			"status": "in progress"
-		},
-		{
-			"tab": "Raid Mods",
-			"updated": "TBA",
-			"status": "in progress"
+			"status": "updated"
 		}
 	],
 	"tierLegend": [
